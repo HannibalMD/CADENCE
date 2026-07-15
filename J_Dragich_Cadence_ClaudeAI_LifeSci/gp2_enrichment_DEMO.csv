@@ -1,0 +1,7 @@
+gene,variant,ancestry,pop_af,ancestry_matched,case_af_gp2,enrichment,case_enriched
+LRRK2,G2019S,Ashkenazi Jewish,0.02,True,0.1,5.0,True
+GBA1,N409S,European,0.002,True,0.008,4.0,True
+LRRK2,G2385R,East Asian,0.04,True,0.08,2.0,True
+GBA1,E326K,European,0.0123,True,0.02,1.63,True
+GBA1,T408M,European,0.007,True,0.011,1.57,True
+LRRK2,R1628P,East Asian,0.02,True,0.03,1.5,True

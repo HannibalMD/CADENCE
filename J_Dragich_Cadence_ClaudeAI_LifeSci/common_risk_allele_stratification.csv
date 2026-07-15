@@ -1,0 +1,19 @@
+gene,variant,class,allele_freq,revel,polyphen,population
+GBA1,E365K,common risk,0.0123121854268529,0.595,0.027,European
+GBA1,T408M,common risk,0.0069801375076551,0.731,0.089,European
+PRKN,R275W,Mendelian pathogenic,0.0030092638486855,0.747,1.0,pan-population
+GBA1,N409S,Mendelian pathogenic,0.001997008514704,0.673,0.191,Ashkenazi/European
+LRRK2,R1628P,common risk,0.0009673172117934,0.546,0.972,East Asian
+LRRK2,G2385R,common risk,0.0007873351342564,0.044,0.013,East Asian
+LRRK2,G2019S,Mendelian pathogenic,0.0004114502132848,0.97,1.0,Ashkenazi/Berber
+PRKN,G430D,Mendelian pathogenic,0.0002239795899374,0.965,1.0,pan-population
+SNCA,H50Q,Mendelian pathogenic,0.0001816319850826,0.433,0.019,rare
+PRKN,R42P,Mendelian pathogenic,4.15316886784e-05,0.74,0.967,pan-population
+LRRK2,R1441C,Mendelian pathogenic,2.41792088562e-05,0.727,0.997,European
+PINK1,L347P,Mendelian pathogenic,1.61089260798e-05,0.824,1.0,
+LRRK2,R1441H,Mendelian pathogenic,6.8205718367e-06,0.635,0.994,European
+SNCA,A53V,Mendelian pathogenic,3.7213964167e-06,0.536,0.005,rare
+PINK1,E240K,Mendelian pathogenic,3.7191865395e-06,0.894,0.973,
+LRRK2,R1441G,Mendelian pathogenic,3.0998985713e-06,0.705,0.986,European (Basque)
+SNCA,A30G,Mendelian pathogenic,1.2390621786e-06,0.812,0.963,rare
+PRKN,K161N,Mendelian pathogenic,6.196040234606868e-07,0.76,,pan-population

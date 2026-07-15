@@ -1,0 +1,533 @@
+gene,variant,position,domain,known_pathogenic,known_risk,alphamissense_score,alphamissense_class,revel,cadd,polyphen,sift,clinvar,allele_freq,ac_total,gnomad_id
+GBA1,N409S,409,glucocerebrosidase (catalytic),True,False,,PENDING,0.673,24.1,0.191,0.02,Pathogenic/Likely pathogenic; risk factor,0.001997008514704,3223,1-155235843-T-C
+GBA1,S463C,463,glucocerebrosidase (catalytic),False,False,,PENDING,0.979,33.0,1.0,0.0,,2.5003563007e-06,4,1-155235682-T-A
+GBA1,H461Y,461,glucocerebrosidase (catalytic),False,False,,PENDING,0.977,26.7,1.0,0.0,,1.2472264801e-06,2,1-155235688-G-A
+GBA1,F456V,456,glucocerebrosidase (catalytic),False,False,,PENDING,0.976,28.3,0.999,0.0,,6.209783887101161e-07,1,1-155235703-A-C
+GBA1,E274K,274,glucocerebrosidase (catalytic),False,False,,PENDING,0.976,27.8,0.997,0.0,Pathogenic,6.195763832352544e-07,1,1-155237520-C-T
+GBA1,L424P,424,glucocerebrosidase (catalytic),False,False,,PENDING,0.975,23.9,1.0,0.0,Likely pathogenic,6.194819644020884e-07,1,1-155235798-A-G
+GBA1,D354H,354,glucocerebrosidase (catalytic),False,False,,PENDING,0.972,26.9,0.999,0.0,Conflicting classifications of pathogenicity,1.54881045162e-05,25,1-155236409-C-G
+GBA1,P430L,430,glucocerebrosidase (catalytic),False,False,,PENDING,0.97,28.5,1.0,0.0,Pathogenic,1.8584827346e-06,3,1-155235780-G-A
+GBA1,D419A,419,glucocerebrosidase (catalytic),False,False,,PENDING,0.968,25.0,1.0,0.0,Likely pathogenic,4.9560583476e-06,8,1-155235813-T-G
+GBA1,Y457S,457,glucocerebrosidase (catalytic),False,False,,PENDING,0.967,31.0,1.0,0.0,,1.2430374365e-06,2,1-155235699-T-G
+GBA1,R159Q,159,glucocerebrosidase (catalytic),False,False,,PENDING,0.964,25.1,0.996,0.0,Pathogenic/Likely pathogenic,8.0574283911e-06,13,1-155238629-C-T
+GBA1,T270R,270,glucocerebrosidase (catalytic),False,False,,PENDING,0.961,26.5,0.999,0.0,Uncertain significance,6.195802220079852e-07,1,1-155237531-G-C
+GBA1,G416C,416,glucocerebrosidase (catalytic),False,False,,PENDING,0.96,22.4,1.0,0.0,Likely pathogenic,6.195042231602893e-07,1,1-155235823-C-A
+GBA1,P221T,221,glucocerebrosidase (catalytic),False,False,,PENDING,0.958,25.2,0.999,0.0,Pathogenic/Likely pathogenic,9.2943482926e-06,15,1-155238234-G-T
+GBA1,G416S,416,glucocerebrosidase (catalytic),False,False,,PENDING,0.957,22.4,0.997,0.01,Pathogenic/Likely pathogenic,2.23037824736e-05,36,1-155235823-C-T
+GBA1,G416R,416,glucocerebrosidase (catalytic),False,False,,PENDING,0.956,22.2,1.0,0.0,Conflicting classifications of pathogenicity,2.4780168926e-06,4,1-155235823-C-G
+GBA1,Q453R,453,glucocerebrosidase (catalytic),False,False,,PENDING,0.955,27.1,1.0,0.0,,6.202650516618762e-07,1,1-155235711-T-C
+GBA1,T291I,291,glucocerebrosidase (catalytic),False,False,,PENDING,0.955,25.9,0.816,0.0,,6.195687058324959e-07,1,1-155237468-G-A
+GBA1,G122R,122,glucocerebrosidase (catalytic),False,False,,PENDING,0.954,25.6,0.93,0.03,,1.2390621786e-06,2,1-155239706-C-T
+GBA1,G383A,383,glucocerebrosidase (catalytic),False,False,,PENDING,0.953,25.7,0.993,0.0,,1.2390099814e-06,2,1-155236321-C-G
+GBA1,A380T,380,glucocerebrosidase (catalytic),False,False,,PENDING,0.952,26.8,0.999,0.0,Conflicting classifications of pathogenicity,1.8585287886e-06,3,1-155236331-C-T
+GBA1,Y352H,352,glucocerebrosidase (catalytic),False,False,,PENDING,0.952,27.5,1.0,0.0,Pathogenic,6.195149693402042e-07,1,1-155236415-A-G
+GBA1,H350R,350,glucocerebrosidase (catalytic),False,False,,PENDING,0.952,25.4,0.999,0.0,Pathogenic/Likely pathogenic,6.195640994821683e-07,1,1-155236420-T-C
+GBA1,A249S,249,glucocerebrosidase (catalytic),False,False,,PENDING,0.952,25.4,0.964,0.0,,6.195249482696668e-07,1,1-155238150-C-A
+GBA1,N435H,435,glucocerebrosidase (catalytic),False,False,,PENDING,0.951,26.1,0.977,0.0,,6.19492709809791e-07,1,1-155235766-T-G
+GBA1,G121A,121,glucocerebrosidase (catalytic),False,False,,PENDING,0.951,24.7,1.0,0.0,,6.195472101169581e-07,1,1-155239708-C-G
+GBA1,W417G,417,glucocerebrosidase (catalytic),False,False,,PENDING,0.95,25.6,1.0,0.0,Pathogenic/Likely pathogenic,1.8584666163e-06,3,1-155235820-A-C
+GBA1,I406N,406,glucocerebrosidase (catalytic),False,False,,PENDING,0.948,27.5,0.999,0.0,,6.196186123517253e-07,1,1-155236252-A-T
+GBA1,P305A,305,glucocerebrosidase (catalytic),False,False,,PENDING,0.948,25.3,0.994,0.0,Conflicting classifications of pathogenicity,6.195871319187746e-07,1,1-155237427-G-C
+GBA1,D166V,166,glucocerebrosidase (catalytic),False,False,,PENDING,0.948,29.0,1.0,0.0,Likely pathogenic,4.3387282319e-06,7,1-155238608-T-A
+GBA1,W432R,432,glucocerebrosidase (catalytic),False,False,,PENDING,0.947,29.7,0.993,0.0,Likely pathogenic,6.194965475457405e-07,1,1-155235775-A-T
+GBA1,R398G,398,glucocerebrosidase (catalytic),False,False,,PENDING,0.947,27.3,1.0,0.0,,6.195364628185191e-07,1,1-155236277-G-C
+GBA1,P430A,430,glucocerebrosidase (catalytic),False,False,,PENDING,0.946,25.5,1.0,0.0,,6.19491942268307e-07,1,1-155235781-G-C
+GBA1,N421H,421,glucocerebrosidase (catalytic),False,False,,PENDING,0.946,24.3,1.0,0.0,Uncertain significance,6.194811968872308e-07,1,1-155235808-T-G
+GBA1,W417R,417,glucocerebrosidase (catalytic),False,False,,PENDING,0.946,26.5,1.0,0.0,,6.194888721213901e-07,1,1-155235820-A-T
+GBA1,W417R,417,glucocerebrosidase (catalytic),False,False,,PENDING,0.946,25.0,1.0,0.0,,6.194888721213901e-07,1,1-155235820-A-G
+GBA1,I347S,347,glucocerebrosidase (catalytic),False,False,,PENDING,0.946,28.2,0.985,0.0,,6.195065258817436e-07,1,1-155236429-A-C
+GBA1,G304S,304,glucocerebrosidase (catalytic),False,False,,PENDING,0.945,26.0,0.998,0.0,,6.195871319187746e-07,1,1-155237430-C-T
+GBA1,G232W,232,glucocerebrosidase (catalytic),False,False,,PENDING,0.945,27.4,0.993,0.0,Likely pathogenic,6.19498850210134e-07,1,1-155238201-C-A
+GBA1,G428R,428,glucocerebrosidase (catalytic),False,False,,PENDING,0.944,25.7,1.0,0.0,,1.238993095e-06,2,1-155235787-C-T
+GBA1,D444V,444,glucocerebrosidase (catalytic),False,False,,PENDING,0.942,28.5,0.942,0.0,Likely pathogenic,6.19577150985995e-07,1,1-155235738-T-A
+GBA1,D419N,419,glucocerebrosidase (catalytic),False,False,,PENDING,0.942,24.4,0.999,0.0,Pathogenic/Likely pathogenic,3.0974750622e-06,5,1-155235814-C-T
+GBA1,V414G,414,glucocerebrosidase (catalytic),False,False,,PENDING,0.942,25.1,0.836,0.0,,6.194750568368365e-07,1,1-155235828-A-C
+GBA1,R324H,324,glucocerebrosidase (catalytic),False,False,,PENDING,0.942,25.5,0.998,0.0,Likely pathogenic,2.4785389508e-06,4,1-155237369-C-T
+GBA1,R296Q,296,glucocerebrosidase (catalytic),False,False,,PENDING,0.942,27.1,0.995,0.0,Pathogenic,7.43569057117e-05,120,1-155237453-C-T
+GBA1,C62R,62,glucocerebrosidase (catalytic),False,False,,PENDING,0.942,27.9,1.0,0.0,,6.195664026487703e-07,1,1-155240009-A-G
+GBA1,K464T,464,glucocerebrosidase (catalytic),False,False,,PENDING,0.941,27.3,1.0,0.0,,6.20595324683062e-07,1,1-155235309-T-G
+GBA1,D321A,321,glucocerebrosidase (catalytic),False,False,,PENDING,0.941,26.5,1.0,0.01,,1.2391819416e-06,2,1-155237378-T-G
+GBA1,G232E,232,glucocerebrosidase (catalytic),False,False,,PENDING,0.941,25.7,1.0,0.0,Conflicting classifications of pathogenicity,1.05324591805e-05,17,1-155238200-C-T
+GBA1,G232R,232,glucocerebrosidase (catalytic),False,False,,PENDING,0.94,26.3,1.0,0.0,Uncertain significance,6.19498850210134e-07,1,1-155238201-C-G
+GBA1,W432S,432,glucocerebrosidase (catalytic),False,False,,PENDING,0.937,28.3,0.988,0.0,Uncertain significance,6.195026880221633e-07,1,1-155235774-C-G
+GBA1,F290S,290,glucocerebrosidase (catalytic),False,False,,PENDING,0.937,29.3,0.994,0.0,,6.195725445100916e-07,1,1-155237471-A-G
+GBA1,P454L,454,glucocerebrosidase (catalytic),False,False,,PENDING,0.936,28.9,1.0,0.0,Pathogenic,1.2410735782e-06,2,1-155235708-G-A
+GBA1,I442T,442,glucocerebrosidase (catalytic),False,False,,PENDING,0.936,26.6,1.0,0.0,Likely pathogenic,6.195203425699686e-07,1,1-155235744-A-G
+GBA1,F120L,120,glucocerebrosidase (catalytic),False,False,,PENDING,0.936,27.0,0.999,0.0,Likely pathogenic,6.195594932003346e-07,1,1-155239712-A-G
+GBA1,L363P,363,glucocerebrosidase (catalytic),False,False,,PENDING,0.933,27.4,1.0,0.0,Likely pathogenic,8.6741123594e-06,14,1-155236381-A-G
+GBA1,D354G,354,glucocerebrosidase (catalytic),False,False,,PENDING,0.932,31.0,0.97,0.0,Uncertain significance,6.195395334371682e-07,1,1-155236408-T-C
+GBA1,I299T,299,glucocerebrosidase (catalytic),False,False,,PENDING,0.932,26.2,0.767,0.0,Likely pathogenic,3.7174905451e-06,6,1-155237444-A-G
+GBA1,A215D,215,glucocerebrosidase (catalytic),False,False,,PENDING,0.932,25.7,0.99,0.0,Uncertain significance,1.240473166e-06,2,1-155238251-G-T
+GBA1,C381R,381,glucocerebrosidase (catalytic),False,False,,PENDING,0.93,28.4,1.0,0.01,Likely pathogenic,1.2390038409e-06,2,1-155236328-A-G
+GBA1,R398Q,398,glucocerebrosidase (catalytic),False,False,,PENDING,0.929,27.2,0.998,0.0,Pathogenic/Likely pathogenic,2.4782717524e-06,4,1-155236276-C-T
+GBA1,H350L,350,glucocerebrosidase (catalytic),False,False,,PENDING,0.928,26.3,0.999,0.0,,6.195188073519536e-07,1,1-155236420-T-A
+GBA1,Y251H,251,glucocerebrosidase (catalytic),False,False,,PENDING,0.928,27.2,0.997,0.02,Conflicting classifications of pathogenicity,1.2389854196e-06,2,1-155238144-A-G
+GBA1,C43Y,43,glucocerebrosidase (catalytic),False,False,,PENDING,0.927,26.5,1.0,0.0,Uncertain significance,6.197192176168821e-07,1,1-155240065-C-T
+GBA1,Y155H,155,glucocerebrosidase (catalytic),False,False,,PENDING,0.926,25.1,1.0,0.0,,1.2394829868e-06,2,1-155238642-A-G
+GBA1,I441T,441,glucocerebrosidase (catalytic),False,False,,PENDING,0.925,25.7,0.871,0.0,Likely pathogenic,6.195172721415473e-07,1,1-155235747-A-G
+GBA1,L236F,236,glucocerebrosidase (catalytic),False,False,,PENDING,0.925,24.9,0.979,0.0,Conflicting classifications of pathogenicity,1.8584873399e-06,3,1-155238189-G-A
+GBA1,I197T,197,glucocerebrosidase (catalytic),False,False,,PENDING,0.923,26.8,0.999,0.0,,1.2715689889e-06,2,1-155238305-A-G
+GBA1,M162T,162,glucocerebrosidase (catalytic),False,False,,PENDING,0.922,25.5,0.976,0.0,Conflicting classifications of pathogenicity,1.8590516605e-06,3,1-155238620-A-G
+GBA1,R159W,159,glucocerebrosidase (catalytic),False,False,,PENDING,0.922,24.4,0.934,0.02,Pathogenic,2.66499412461e-05,43,1-155238630-G-A
+GBA1,G122E,122,glucocerebrosidase (catalytic),False,False,,PENDING,0.922,25.3,0.993,0.0,,6.196040234606868e-07,1,1-155239705-C-T
+GBA1,S395F,395,glucocerebrosidase (catalytic),False,False,,PENDING,0.921,26.9,0.998,0.01,Pathogenic,3.7171128441e-06,6,1-155236285-G-A
+GBA1,W351S,351,glucocerebrosidase (catalytic),False,False,,PENDING,0.92,27.7,0.999,0.0,Likely pathogenic,6.195157369387497e-07,1,1-155236417-C-G
+GBA1,D337G,337,glucocerebrosidase (catalytic),False,False,,PENDING,0.919,29.7,,,,6.196347377148118e-07,1,1-155236459-T-C
+GBA1,A268T,268,glucocerebrosidase (catalytic),False,False,,PENDING,0.917,26.2,0.975,0.0,Uncertain significance,6.196163087969406e-07,1,1-155237538-C-T
+GBA1,G238R,238,glucocerebrosidase (catalytic),False,False,,PENDING,0.917,25.1,0.999,0.0,,6.195234130288251e-07,1,1-155238183-C-T
+GBA1,S164R,164,glucocerebrosidase (catalytic),False,False,,PENDING,0.917,25.1,1.0,0.0,Likely pathogenic,4.3379700035e-06,7,1-155238613-G-C
+GBA1,T125I,125,glucocerebrosidase (catalytic),False,False,,PENDING,0.916,25.9,0.999,0.0,,6.195126665559804e-07,1,1-155239696-G-A
+GBA1,L213H,213,glucocerebrosidase (catalytic),False,False,,PENDING,0.915,25.2,1.0,0.0,,6.20620744869018e-07,1,1-155238257-A-T
+GBA1,P198L,198,glucocerebrosidase (catalytic),False,False,,PENDING,0.915,26.3,0.928,0.0,Conflicting classifications of pathogenicity,1.2698348198e-06,2,1-155238302-G-A
+GBA1,G460S,460,glucocerebrosidase (catalytic),False,False,,PENDING,0.914,27.9,0.947,0.0,,2.4913891362e-06,4,1-155235691-C-T
+GBA1,I407T,407,glucocerebrosidase (catalytic),False,False,,PENDING,0.913,25.3,0.997,0.0,Uncertain significance,6.1975071147e-06,10,1-155236249-A-G
+GBA1,N425K,425,glucocerebrosidase (catalytic),False,False,,PENDING,0.912,22.7,0.989,0.0,Uncertain significance,6.194873370593432e-07,1,1-155235794-G-T
+GBA1,Y259C,259,glucocerebrosidase (catalytic),False,False,,PENDING,0.912,27.2,1.0,0.0,Likely pathogenic,3.0984616757e-06,5,1-155237564-T-C
+GBA1,S378L,378,glucocerebrosidase (catalytic),False,False,,PENDING,0.911,28.8,0.809,0.0,,1.2389838845e-06,2,1-155236336-G-A
+GBA1,P358L,358,glucocerebrosidase (catalytic),False,False,,PENDING,0.911,28.0,0.992,0.0,Likely pathogenic,1.2390284034e-06,2,1-155236396-G-A
+GBA1,D166E,166,glucocerebrosidase (catalytic),False,False,,PENDING,0.911,25.0,1.0,0.0,Likely pathogenic,6.197100005081622e-07,1,1-155238607-G-T
+GBA1,C62G,62,glucocerebrosidase (catalytic),False,False,,PENDING,0.909,27.4,1.0,0.0,,6.8152304291e-06,11,1-155240009-A-C
+GBA1,D257V,257,glucocerebrosidase (catalytic),False,False,,PENDING,0.905,24.8,0.981,0.0,Likely pathogenic,2.478972119e-06,4,1-155237570-T-A
+GBA1,D419E,419,glucocerebrosidase (catalytic),False,False,,PENDING,0.903,23.5,0.912,0.0,,6.194788943540694e-07,1,1-155235812-G-T
+GBA1,C55S,55,glucocerebrosidase (catalytic),False,False,,PENDING,0.903,25.3,1.0,0.03,,2.4783945951e-06,4,1-155240029-C-G
+GBA1,W396R,396,glucocerebrosidase (catalytic),False,False,,PENDING,0.901,29.4,1.0,0.0,,6.195111313760086e-07,1,1-155236283-A-G
+GBA1,I441S,441,glucocerebrosidase (catalytic),False,False,,PENDING,0.9,27.0,0.959,0.01,,1.2390345442e-06,2,1-155235747-A-C
+GBA1,L375F,375,glucocerebrosidase (catalytic),False,False,,PENDING,0.9,26.9,0.995,0.01,,6.194950124456548e-07,1,1-155236346-G-A
+GBA1,L318P,318,glucocerebrosidase (catalytic),False,False,,PENDING,0.9,25.2,0.914,0.0,,6.195786864931847e-07,1,1-155237387-A-G
+GBA1,L144R,144,glucocerebrosidase (catalytic),False,False,,PENDING,0.9,27.8,1.0,0.0,Conflicting classifications of pathogenicity,1.23909442023e-05,20,1-155239639-A-C
+GBA1,R324L,324,glucocerebrosidase (catalytic),False,False,,PENDING,0.898,25.3,0.994,0.0,,1.8587683057e-06,3,1-155237369-C-A
+GBA1,E379D,379,glucocerebrosidase (catalytic),False,False,,PENDING,0.896,23.8,0.927,0.02,,6.194957799947467e-07,1,1-155236332-C-G
+GBA1,S463T,463,glucocerebrosidase (catalytic),False,False,,PENDING,0.895,32.0,0.912,0.02,Uncertain significance,6.253462855055987e-07,1,1-155235681-C-G
+GBA1,F298L,298,glucocerebrosidase (catalytic),False,False,,PENDING,0.895,28.8,,,Likely pathogenic,6.196424167541396e-07,1,1-155237448-A-G
+GBA1,L144P,144,glucocerebrosidase (catalytic),False,False,,PENDING,0.895,28.3,1.0,0.0,,6.195019204559534e-07,1,1-155239639-A-G
+GBA1,K196Q,196,glucocerebrosidase (catalytic),False,False,,PENDING,0.892,23.5,0.867,0.02,Likely pathogenic,0.0022292540127202,3538,1-155238519-T-G
+GBA1,N501K,501,glucocerebrosidase (catalytic),False,False,,PENDING,0.891,25.1,1.0,0.0,Likely pathogenic,4.3407299371e-06,7,1-155235197-G-C
+GBA1,G234E,234,glucocerebrosidase (catalytic),False,False,,PENDING,0.891,25.3,0.999,0.0,Pathogenic,8.0537544744e-06,13,1-155238194-C-T
+GBA1,G152E,152,glucocerebrosidase (catalytic),False,False,,PENDING,0.89,26.7,1.0,0.0,Likely pathogenic,1.2394461163e-06,2,1-155238650-C-T
+GBA1,F148C,148,glucocerebrosidase (catalytic),False,False,,PENDING,0.89,29.4,0.93,0.0,,6.195003853292397e-07,1,1-155239627-A-C
+GBA1,L307F,307,glucocerebrosidase (catalytic),False,False,,PENDING,0.889,25.3,0.991,0.0,,1.8587567891e-06,3,1-155237421-G-A
+GBA1,K452R,452,glucocerebrosidase (catalytic),False,False,,PENDING,0.887,27.7,,,Uncertain significance,6.201719612814241e-07,1,1-155235714-T-C
+GBA1,P328L,328,glucocerebrosidase (catalytic),False,False,,PENDING,0.887,27.9,0.999,0.02,Pathogenic,6.195902030397095e-07,1,1-155237357-G-A
+GBA1,I157N,157,glucocerebrosidase (catalytic),False,False,,PENDING,0.883,25.6,0.988,0.0,,6.197053920566163e-07,1,1-155238635-A-T
+GBA1,V54M,54,glucocerebrosidase (catalytic),False,False,,PENDING,0.882,25.6,0.985,0.0,Pathogenic/Likely pathogenic,6.195763832352544e-07,1,1-155240033-C-T
+GBA1,R170L,170,glucocerebrosidase (catalytic),False,False,,PENDING,0.878,25.2,0.906,0.01,Pathogenic/Likely pathogenic,6.198144771307052e-07,1,1-155238596-C-A
+GBA1,S527T,527,glucocerebrosidase (catalytic),False,False,,PENDING,0.873,24.1,0.803,0.06,Uncertain significance,3.2477163141e-06,3,1-155235027-A-T
+GBA1,G152R,152,glucocerebrosidase (catalytic),False,False,,PENDING,0.873,35.0,0.999,0.0,,6.19525715892941e-07,1,1-155239616-C-T
+GBA1,F436S,436,glucocerebrosidase (catalytic),False,False,,PENDING,0.872,27.9,0.97,0.0,Uncertain significance,1.238993095e-06,2,1-155235762-A-G
+GBA1,V414L,414,glucocerebrosidase (catalytic),False,False,,PENDING,0.871,23.7,0.786,0.01,Pathogenic/Likely pathogenic,1.2389746741e-06,2,1-155235829-C-A
+GBA1,G85E,85,glucocerebrosidase (catalytic),False,False,,PENDING,0.868,25.1,0.999,0.0,Pathogenic,1.2390744609e-06,2,1-155239939-C-T
+GBA1,S310C,310,glucocerebrosidase (catalytic),False,False,,PENDING,0.867,27.0,0.991,0.0,,6.195809897682395e-07,1,1-155237412-T-A
+GBA1,D337H,337,glucocerebrosidase (catalytic),False,False,,PENDING,0.866,25.4,0.946,0.0,,6.197292031274014e-07,1,1-155236460-C-G
+GBA1,R324C,324,glucocerebrosidase (catalytic),False,False,,PENDING,0.866,24.8,0.973,0.01,Conflicting classifications of pathogenicity,1.85884662284e-05,30,1-155237370-G-A
+GBA1,D337E,337,glucocerebrosidase (catalytic),False,False,,PENDING,0.864,24.8,0.975,0.0,,1.8588166773e-06,3,1-155236458-G-T
+GBA1,F255Y,255,glucocerebrosidase (catalytic),False,False,,PENDING,0.864,24.6,0.987,0.0,Pathogenic/Likely pathogenic,2.41721053903e-05,39,1-155237576-A-T
+GBA1,L335R,335,glucocerebrosidase (catalytic),False,False,,PENDING,0.863,28.7,0.998,0.0,,6.198190872048266e-07,1,1-155236465-A-C
+GBA1,Y61N,61,glucocerebrosidase (catalytic),False,False,,PENDING,0.863,25.6,0.94,0.01,,1.239125128e-06,2,1-155240012-A-T
+GBA1,D492H,492,glucocerebrosidase (catalytic),False,False,,PENDING,0.862,23.1,0.997,0.0,Uncertain significance,1.30150714527e-05,21,1-155235226-C-G
+GBA1,N435K,435,glucocerebrosidase (catalytic),False,False,,PENDING,0.862,23.9,0.998,0.0,Uncertain significance,6.194865695311726e-07,1,1-155235764-G-C
+GBA1,T247N,247,glucocerebrosidase (catalytic),False,False,,PENDING,0.862,24.6,0.928,0.0,,6.195088286203166e-07,1,1-155238155-G-T
+GBA1,V54L,54,glucocerebrosidase (catalytic),False,False,,PENDING,0.862,25.0,0.801,0.0,Likely pathogenic,6.195763832352544e-07,1,1-155240033-C-A
+GBA1,V391L,391,glucocerebrosidase (catalytic),False,False,,PENDING,0.86,25.2,0.815,0.0,Pathogenic/Likely pathogenic,1.2390038409e-06,2,1-155236298-C-G
+GBA1,P467S,467,glucocerebrosidase (catalytic),False,False,,PENDING,0.858,24.5,0.757,0.05,Uncertain significance,1.2400901297e-06,2,1-155235301-G-A
+GBA1,P292L,292,glucocerebrosidase (catalytic),False,False,,PENDING,0.858,27.2,0.974,0.0,,6.195825252944566e-07,1,1-155237465-G-A
+GBA1,T366A,366,glucocerebrosidase (catalytic),False,False,,PENDING,0.857,25.9,0.866,0.05,,1.2391389471e-06,2,1-155236373-T-C
+GBA1,V499A,499,glucocerebrosidase (catalytic),False,False,,PENDING,0.856,23.9,0.597,0.02,,6.199789455150103e-07,1,1-155235204-A-G
+GBA1,D492V,492,glucocerebrosidase (catalytic),False,False,,PENDING,0.856,24.1,0.982,0.0,Uncertain significance,1.30158297281e-05,21,1-155235225-T-A
+GBA1,Y259F,259,glucocerebrosidase (catalytic),False,False,,PENDING,0.855,25.4,1.0,0.0,,3.0984616757e-06,5,1-155237564-T-A
+GBA1,S403R,403,glucocerebrosidase (catalytic),False,False,,PENDING,0.854,27.5,0.985,0.0,,1.8588351052e-06,3,1-155236262-T-G
+GBA1,N58Y,58,glucocerebrosidase (catalytic),False,False,,PENDING,0.854,26.8,0.998,0.0,,3.0981429731e-06,5,1-155240021-T-A
+GBA1,H245R,245,glucocerebrosidase (catalytic),False,False,,PENDING,0.853,24.8,0.618,0.0,,6.195295540378459e-07,1,1-155238161-T-C
+GBA1,C381S,381,glucocerebrosidase (catalytic),False,False,,PENDING,0.852,23.8,0.925,0.09,,6.194896396552664e-07,1,1-155236327-C-G
+GBA1,A331T,331,glucocerebrosidase (catalytic),False,False,,PENDING,0.852,25.0,0.739,0.04,,1.23920344e-06,2,1-155237349-C-T
+GBA1,R170H,170,glucocerebrosidase (catalytic),False,False,,PENDING,0.852,21.8,0.075,0.29,Conflicting classifications of pathogenicity,6.8179592484e-06,11,1-155238596-C-T
+GBA1,V433L,433,glucocerebrosidase (catalytic),False,False,,PENDING,0.851,24.5,0.492,0.01,Pathogenic/Likely pathogenic,9.9125219934e-06,16,1-155235772-C-A
+GBA1,S439N,439,glucocerebrosidase (catalytic),False,False,,PENDING,0.85,25.4,,,Uncertain significance,6.195587254933546e-07,1,1-155235753-C-T
+GBA1,A341V,341,glucocerebrosidase (catalytic),False,False,,PENDING,0.847,27.5,0.729,0.0,,1.8585379996e-06,3,1-155236447-G-A
+GBA1,C381S,381,glucocerebrosidase (catalytic),False,False,,PENDING,0.844,24.8,0.925,0.09,,6.195019204559534e-07,1,1-155236328-A-T
+GBA1,G241A,241,glucocerebrosidase (catalytic),False,False,,PENDING,0.843,23.2,0.719,0.0,,6.195072934593659e-07,1,1-155238173-C-G
+GBA1,K237E,237,glucocerebrosidase (catalytic),False,False,,PENDING,0.843,25.9,0.754,0.03,Pathogenic/Likely pathogenic,6.195525839e-06,10,1-155238186-T-C
+GBA1,A258D,258,glucocerebrosidase (catalytic),False,False,,PENDING,0.842,23.2,0.939,0.1,,6.197123047596383e-07,1,1-155237567-G-T
+GBA1,A123T,123,glucocerebrosidase (catalytic),False,False,,PENDING,0.841,24.8,0.952,0.02,,6.195464424404182e-07,1,1-155239703-C-T
+GBA1,R502H,502,glucocerebrosidase (catalytic),False,False,,PENDING,0.84,34.0,0.847,0.0,Pathogenic/Likely pathogenic,3.1009444236e-06,5,1-155235195-C-T
+GBA1,R301C,301,glucocerebrosidase (catalytic),False,False,,PENDING,0.838,24.3,0.79,0.18,Conflicting classifications of pathogenicity,2.04478196427e-05,33,1-155237439-G-A
+GBA1,F48S,48,glucocerebrosidase (catalytic),False,False,,PENDING,0.837,29.2,0.983,0.0,,1.2392111182e-06,2,1-155240050-A-G
+GBA1,M124R,124,glucocerebrosidase (catalytic),False,False,,PENDING,0.832,25.1,0.465,0.01,Likely pathogenic,6.195249482696668e-07,1,1-155239699-A-C
+GBA1,F298L,298,glucocerebrosidase (catalytic),False,False,,PENDING,0.831,23.8,0.987,0.0,Likely pathogenic,4.9566110658e-06,8,1-155237446-G-T
+GBA1,R209C,209,glucocerebrosidase (catalytic),False,False,,PENDING,0.831,25.4,0.871,0.01,Pathogenic/Likely pathogenic,7.4757319053e-06,12,1-155238270-G-A
+GBA1,R170C,170,glucocerebrosidase (catalytic),False,False,,PENDING,0.831,26.8,0.601,0.03,Pathogenic,1.36354114113e-05,22,1-155238597-G-A
+GBA1,V333M,333,glucocerebrosidase (catalytic),False,False,,PENDING,0.829,24.7,0.806,0.0,,1.2392848335e-06,2,1-155237343-C-T
+GBA1,T219I,219,glucocerebrosidase (catalytic),False,False,,PENDING,0.826,25.5,0.986,0.0,Likely pathogenic,6.197069281995159e-07,1,1-155238239-G-A
+GBA1,L130P,130,glucocerebrosidase (catalytic),False,False,,PENDING,0.826,27.1,0.977,0.02,,1.2390145869e-06,2,1-155239681-A-G
+GBA1,T173N,173,glucocerebrosidase (catalytic),False,False,,PENDING,0.825,24.6,0.996,0.0,Likely pathogenic,1.8592290892e-06,3,1-155238587-G-T
+GBA1,C165S,165,glucocerebrosidase (catalytic),False,False,,PENDING,0.825,22.8,0.282,0.18,,6.196915671132164e-07,1,1-155238612-A-T
+GBA1,T60I,60,glucocerebrosidase (catalytic),False,False,,PENDING,0.825,25.9,0.856,0.0,,6.195518162161492e-07,1,1-155240014-G-A
+GBA1,G469D,469,glucocerebrosidase (catalytic),False,False,,PENDING,0.824,23.7,0.536,0.12,,2.4793562599e-06,4,1-155235294-C-T
+GBA1,Q286E,286,glucocerebrosidase (catalytic),False,False,,PENDING,0.822,25.4,0.757,0.03,,6.195802220079852e-07,1,1-155237484-G-C
+GBA1,T226I,226,glucocerebrosidase (catalytic),False,False,,PENDING,0.82,25.0,0.591,0.01,,6.195241806482949e-07,1,1-155238218-G-A
+GBA1,L213F,213,glucocerebrosidase (catalytic),False,False,,PENDING,0.82,23.5,0.743,0.06,Uncertain significance,1.2415527852e-06,2,1-155238258-G-A
+GBA1,A377T,377,glucocerebrosidase (catalytic),False,False,,PENDING,0.819,24.8,0.877,0.04,Conflicting classifications of pathogenicity,6.194973150986364e-07,1,1-155236340-C-T
+GBA1,P217S,217,glucocerebrosidase (catalytic),False,False,,PENDING,0.819,25.1,0.92,0.02,,6.199481971286479e-07,1,1-155238246-G-A
+GBA1,V499M,499,glucocerebrosidase (catalytic),False,False,,PENDING,0.818,23.7,0.744,0.0,Uncertain significance,2.72760297011e-05,44,1-155235205-C-T
+GBA1,R502C,502,glucocerebrosidase (catalytic),False,False,,PENDING,0.817,31.0,0.925,0.0,Pathogenic,0.0002294747261498,370,1-155235196-G-A
+GBA1,E468D,468,glucocerebrosidase (catalytic),False,False,,PENDING,0.817,22.9,0.467,0.08,,6.198390649851672e-07,1,1-155235296-C-G
+GBA1,V498L,498,glucocerebrosidase (catalytic),False,False,,PENDING,0.815,23.1,0.843,0.0,,6.198582756038659e-07,1,1-155235208-C-G
+GBA1,A380S,380,glucocerebrosidase (catalytic),False,False,,PENDING,0.814,24.0,0.991,0.06,,1.2391097739e-06,2,1-155236331-C-A
+GBA1,I153F,153,glucocerebrosidase (catalytic),False,False,,PENDING,0.814,23.8,0.986,0.0,,6.197084643500311e-07,1,1-155238648-T-A
+GBA1,T60P,60,glucocerebrosidase (catalytic),False,False,,PENDING,0.811,25.6,0.882,0.01,,1.2391742638e-06,2,1-155240015-T-G
+GBA1,V269A,269,glucocerebrosidase (catalytic),False,False,,PENDING,0.807,27.1,0.972,0.0,,6.195978809752471e-07,1,1-155237534-A-G
+GBA1,V117A,117,glucocerebrosidase (catalytic),False,False,,PENDING,0.807,24.4,0.469,0.0,Uncertain significance,1.2392955843e-06,2,1-155239720-A-G
+GBA1,G74D,74,glucocerebrosidase (catalytic),False,False,,PENDING,0.807,23.4,0.655,0.06,,6.195594932003346e-07,1,1-155239972-C-T
+GBA1,I441F,441,glucocerebrosidase (catalytic),False,False,,PENDING,0.806,23.6,0.964,0.0,Likely pathogenic,1.8585472108e-06,3,1-155235748-T-A
+GBA1,D438N,438,glucocerebrosidase (catalytic),False,False,,PENDING,0.805,27.5,0.987,0.0,Pathogenic,4.9566847709e-06,8,1-155235757-C-T
+GBA1,R434C,434,glucocerebrosidase (catalytic),False,False,,PENDING,0.805,29.0,0.647,0.0,Likely pathogenic,7.4346402191e-06,12,1-155235769-G-A
+GBA1,K196R,196,glucocerebrosidase (catalytic),False,False,,PENDING,0.804,25.4,0.52,0.06,,6.202442770060561e-07,1,1-155238518-T-C
+GBA1,N431S,431,glucocerebrosidase (catalytic),False,False,,PENDING,0.801,25.3,0.767,0.01,Likely pathogenic,5.5759801643e-06,9,1-155235777-T-C
+GBA1,P358S,358,glucocerebrosidase (catalytic),False,False,,PENDING,0.798,23.9,0.46,0.05,Uncertain significance,6.195095962036452e-07,1,1-155236397-G-A
+GBA1,G241R,241,glucocerebrosidase (catalytic),False,False,,PENDING,0.798,21.0,0.424,0.04,Pathogenic,3.09785504516e-05,50,1-155238174-C-T
+GBA1,Q246H,246,glucocerebrosidase (catalytic),False,False,,PENDING,0.794,24.4,0.681,0.0,,1.2390038409e-06,2,1-155238157-C-A
+GBA1,N409H,409,glucocerebrosidase (catalytic),False,False,,PENDING,0.792,25.9,0.969,0.01,,1.2390974909e-06,2,1-155235844-T-G
+GBA1,P217T,217,glucocerebrosidase (catalytic),False,False,,PENDING,0.792,24.7,0.987,0.0,,6.199481971286479e-07,1,1-155238246-G-T
+GBA1,V437L,437,glucocerebrosidase (catalytic),False,False,,PENDING,0.791,23.3,0.063,0.0,Uncertain significance,6.195003853292397e-07,1,1-155235760-C-G
+GBA1,R87Q,87,glucocerebrosidase (catalytic),False,False,,PENDING,0.789,27.7,0.998,0.0,Pathogenic,2.4782011233e-06,4,1-155239933-C-T
+GBA1,H201P,201,glucocerebrosidase (catalytic),False,False,,PENDING,0.788,24.8,0.587,0.04,,6.311593260733179e-07,1,1-155238293-T-G
+GBA1,W223R,223,glucocerebrosidase (catalytic),False,False,,PENDING,0.787,27.3,0.928,0.03,Conflicting classifications of pathogenicity,1.23922493915e-05,20,1-155238228-A-G
+GBA1,R392W,392,glucocerebrosidase (catalytic),False,False,,PENDING,0.786,29.3,0.993,0.02,Pathogenic/Likely pathogenic,6.8152810993e-06,11,1-155236295-G-A
+GBA1,F252I,252,glucocerebrosidase (catalytic),False,False,,PENDING,0.786,21.3,0.062,0.06,Pathogenic/Likely pathogenic,2.04457419573e-05,33,1-155238141-A-T
+GBA1,F298Y,298,glucocerebrosidase (catalytic),False,False,,PENDING,0.785,26.7,,,,6.196424167541396e-07,1,1-155237447-A-T
+GBA1,R368C,368,glucocerebrosidase (catalytic),False,False,,PENDING,0.78,28.1,0.754,0.02,Conflicting classifications of pathogenicity,1.2390376147e-05,20,1-155236367-G-A
+GBA1,Y61F,61,glucocerebrosidase (catalytic),False,False,,PENDING,0.78,25.4,0.875,0.04,,3.7176333546e-06,6,1-155240011-T-A
+GBA1,L303I,303,glucocerebrosidase (catalytic),False,False,,PENDING,0.773,23.2,0.753,0.0,Conflicting classifications of pathogenicity,6.19587899696154e-07,1,1-155237433-G-T
+GBA1,S81G,81,glucocerebrosidase (catalytic),False,False,,PENDING,0.772,28.1,0.996,0.02,,6.195664026487703e-07,1,1-155239952-T-C
+GBA1,S405G,405,glucocerebrosidase (catalytic),False,False,,PENDING,0.77,24.2,0.943,0.08,Likely pathogenic,1.2393232303e-06,2,1-155236256-T-C
+GBA1,W387R,387,glucocerebrosidase (catalytic),False,False,,PENDING,0.77,25.2,0.863,0.07,,6.194911747287248e-07,1,1-155236310-A-G
+GBA1,L29P,29,signal peptide,False,False,,PENDING,0.77,26.4,0.736,0.0,,6.196785107886029e-07,1,1-155240659-A-G
+GBA1,H404P,404,glucocerebrosidase (catalytic),False,False,,PENDING,0.769,23.5,0.411,0.01,,6.195648672024664e-07,1,1-155236258-T-G
+GBA1,L105P,105,glucocerebrosidase (catalytic),False,False,,PENDING,0.769,23.6,0.479,0.17,Conflicting classifications of pathogenicity,5.5760147107e-06,9,1-155239756-A-G
+GBA1,G103V,103,glucocerebrosidase (catalytic),False,False,,PENDING,0.768,24.5,0.249,0.04,,6.195702412978262e-07,1,1-155239762-C-A
+GBA1,H413R,413,glucocerebrosidase (catalytic),False,False,,PENDING,0.766,24.1,0.82,0.03,,1.8586876921e-06,3,1-155235831-T-C
+GBA1,P491A,491,glucocerebrosidase (catalytic),False,False,,PENDING,0.762,23.2,0.718,0.0,Uncertain significance,1.8591461313e-06,3,1-155235229-G-C
+GBA1,S494C,494,glucocerebrosidase (catalytic),False,False,,PENDING,0.761,21.9,0.074,0.03,,3.0991261703e-06,5,1-155235219-G-C
+GBA1,D492N,492,glucocerebrosidase (catalytic),False,False,,PENDING,0.761,23.2,0.962,0.01,Uncertain significance,8.0569489945e-06,13,1-155235226-C-T
+GBA1,M455V,455,glucocerebrosidase (catalytic),False,False,,PENDING,0.76,24.7,0.967,0.01,Pathogenic,6.206330705572913e-07,1,1-155235706-T-C
+GBA1,P284T,284,glucocerebrosidase (catalytic),False,False,,PENDING,0.758,23.5,,,Likely pathogenic,6.196462563451776e-07,1,1-155237490-G-T
+GBA1,I407V,407,glucocerebrosidase (catalytic),False,False,,PENDING,0.755,22.7,0.889,0.06,,1.859143827e-06,3,1-155236250-T-C
+GBA1,A258G,258,glucocerebrosidase (catalytic),False,False,,PENDING,0.755,22.8,0.46,0.1,,6.197123047596383e-07,1,1-155237567-G-C
+GBA1,S146L,146,glucocerebrosidase (catalytic),False,False,,PENDING,0.755,26.5,0.948,0.0,Conflicting classifications of pathogenicity,9.9120921328e-06,16,1-155239633-G-A
+GBA1,G74A,74,glucocerebrosidase (catalytic),False,False,,PENDING,0.755,24.4,0.628,0.02,Uncertain significance,2.4782379728e-06,4,1-155239972-C-G
+GBA1,H413L,413,glucocerebrosidase (catalytic),False,False,,PENDING,0.754,22.2,0.445,0.07,,6.195172721415473e-07,1,1-155235831-T-A
+GBA1,M162V,162,glucocerebrosidase (catalytic),False,False,,PENDING,0.754,23.1,0.398,0.03,Conflicting classifications of pathogenicity,1.8592567435e-06,3,1-155238621-T-C
+GBA1,A129T,129,glucocerebrosidase (catalytic),False,False,,PENDING,0.754,19.1,0.331,0.11,Uncertain significance,1.2391619795e-06,2,1-155239685-C-T
+GBA1,L104P,104,glucocerebrosidase (catalytic),False,False,,PENDING,0.753,25.8,0.488,0.02,,6.195395334371682e-07,1,1-155239759-A-G
+GBA1,Y244C,244,glucocerebrosidase (catalytic),False,False,,PENDING,0.752,25.6,0.979,0.0,Likely pathogenic,6.195241806482949e-07,1,1-155238164-T-C
+GBA1,P284A,284,glucocerebrosidase (catalytic),False,False,,PENDING,0.751,23.2,0.416,0.03,,6.196009522027433e-07,1,1-155237490-G-C
+GBA1,E272D,272,glucocerebrosidase (catalytic),False,False,,PENDING,0.748,22.4,0.537,0.08,Conflicting classifications of pathogenicity,6.195909708247003e-07,1,1-155237524-T-G
+GBA1,A423V,423,glucocerebrosidase (catalytic),False,False,,PENDING,0.747,23.2,0.511,0.07,,1.858436683e-06,3,1-155235801-G-A
+GBA1,T408P,408,glucocerebrosidase (catalytic),False,False,,PENDING,0.747,23.3,0.459,0.1,,6.197968058151816e-07,1,1-155236247-T-G
+GBA1,M124T,124,glucocerebrosidase (catalytic),False,False,,PENDING,0.747,23.0,0.048,0.03,Pathogenic,1.2390498965e-06,2,1-155239699-A-G
+GBA1,D179H,179,glucocerebrosidase (catalytic),False,False,,PENDING,0.746,16.3,0.612,0.54,Uncertain significance,0.0001276814657336,206,1-155238570-C-G
+GBA1,L363V,363,glucocerebrosidase (catalytic),False,False,,PENDING,0.743,21.8,,,,6.195840608282848e-07,1,1-155236382-G-C
+GBA1,V473L,473,glucocerebrosidase (catalytic),False,False,,PENDING,0.742,22.7,0.158,0.01,,6.19652399789814e-07,1,1-155235283-C-G
+GBA1,A300T,300,glucocerebrosidase (catalytic),False,False,,PENDING,0.741,19.9,0.109,0.1,Uncertain significance,1.85880516e-06,3,1-155237442-C-T
+GBA1,G474E,474,glucocerebrosidase (catalytic),False,False,,PENDING,0.74,23.6,0.895,0.07,,1.8590839178e-06,3,1-155235279-C-T
+GBA1,D448E,448,glucocerebrosidase (catalytic),False,False,,PENDING,0.738,22.2,0.146,0.01,,6.197092324281447e-07,1,1-155235725-G-C
+GBA1,D448H,448,glucocerebrosidase (catalytic),False,False,,PENDING,0.738,23.3,0.093,0.05,Pathogenic/Likely pathogenic,0.0001121837781017,181,1-155235727-C-G
+GBA1,D337N,337,glucocerebrosidase (catalytic),False,False,,PENDING,0.738,23.8,0.752,0.18,,6.197292031274014e-07,1,1-155236460-C-T
+GBA1,V433A,433,glucocerebrosidase (catalytic),False,False,,PENDING,0.737,22.7,0.377,0.24,,1.2390084463e-06,2,1-155235771-A-G
+GBA1,S310G,310,glucocerebrosidase (catalytic),False,False,,PENDING,0.737,24.4,0.448,0.05,Conflicting classifications of pathogenicity,1.98282378892e-05,32,1-155237412-T-C
+GBA1,R502L,502,glucocerebrosidase (catalytic),False,False,,PENDING,0.735,31.0,0.077,0.06,,1.8605666541e-06,3,1-155235195-C-A
+GBA1,L144V,144,glucocerebrosidase (catalytic),False,False,,PENDING,0.734,26.5,0.826,0.03,,6.195072934593659e-07,1,1-155239640-G-C
+GBA1,V499L,499,glucocerebrosidase (catalytic),False,False,,PENDING,0.733,17.3,0.057,0.12,Conflicting classifications of pathogenicity,4.15369927217e-05,67,1-155235205-C-G
+GBA1,T408M,408,glucocerebrosidase (catalytic),False,True,,PENDING,0.731,21.3,0.089,0.11,Conflicting classifications of pathogenicity,0.0069801375076551,11261,1-155236246-G-A
+GBA1,Y244N,244,glucocerebrosidase (catalytic),False,False,,PENDING,0.73,25.3,0.957,0.01,,1.2390038409e-06,2,1-155238165-A-T
+GBA1,D180N,180,glucocerebrosidase (catalytic),False,False,,PENDING,0.728,24.4,0.999,0.0,Likely pathogenic,6.197737577874573e-07,1,1-155238567-C-T
+GBA1,K237R,237,glucocerebrosidase (catalytic),False,False,,PENDING,0.727,22.4,0.096,0.22,,1.2390191924e-06,2,1-155238185-T-C
+GBA1,P42T,42,glucocerebrosidase (catalytic),False,False,,PENDING,0.727,23.6,0.835,0.05,,1.8590608768e-06,3,1-155240069-G-T
+GBA1,P338R,338,glucocerebrosidase (catalytic),False,False,,PENDING,0.726,23.3,0.099,0.03,,6.195955775746055e-07,1,1-155236456-G-C
+GBA1,S276F,276,glucocerebrosidase (catalytic),False,False,,PENDING,0.724,24.7,0.09,0.01,Conflicting classifications of pathogenicity,3.0977821119e-06,5,1-155237513-G-A
+GBA1,K46E,46,glucocerebrosidase (catalytic),False,False,,PENDING,0.724,22.7,0.154,0.01,Uncertain significance,2.16895274285e-05,35,1-155240057-T-C
+GBA1,A341T,341,glucocerebrosidase (catalytic),False,False,,PENDING,0.723,23.7,0.282,0.01,,2.4782686814e-06,4,1-155236448-C-T
+GBA1,Y79C,79,glucocerebrosidase (catalytic),False,False,,PENDING,0.723,26.6,0.996,0.0,,1.2391220572e-06,2,1-155239957-T-C
+GBA1,A128V,128,glucocerebrosidase (catalytic),False,False,,PENDING,0.722,24.2,0.341,0.04,,6.195134341488195e-07,1,1-155239687-G-A
+GBA1,V160A,160,glucocerebrosidase (catalytic),False,False,,PENDING,0.721,23.7,0.912,0.0,Conflicting classifications of pathogenicity,1.2394461163e-06,2,1-155238626-A-G
+GBA1,P67H,67,glucocerebrosidase (catalytic),False,False,,PENDING,0.717,24.2,0.841,0.01,,6.195349275206088e-07,1,1-155239993-G-T
+GBA1,P42S,42,glucocerebrosidase (catalytic),False,False,,PENDING,0.713,23.7,0.724,0.05,Uncertain significance,1.05354486861e-05,17,1-155240069-G-A
+GBA1,R87W,87,glucocerebrosidase (catalytic),False,False,,PENDING,0.712,29.4,0.965,0.01,Pathogenic,1.23906524917e-05,20,1-155239934-G-A
+GBA1,E388K,388,glucocerebrosidase (catalytic),False,False,,PENDING,0.711,23.0,0.42,0.1,Likely pathogenic,1.8586738733e-06,3,1-155236307-C-T
+GBA1,T362I,362,glucocerebrosidase (catalytic),False,False,,PENDING,0.704,24.9,0.679,0.02,Pathogenic/Likely pathogenic,9.292874224e-06,15,1-155236384-G-A
+GBA1,H404R,404,glucocerebrosidase (catalytic),False,False,,PENDING,0.701,20.2,,,Uncertain significance,6.196101660679167e-07,1,1-155236258-T-C
+GBA1,W387G,387,glucocerebrosidase (catalytic),False,False,,PENDING,0.701,24.7,0.123,0.02,Likely pathogenic,2.4781458512e-06,4,1-155236310-A-C
+GBA1,S504F,504,glucocerebrosidase (catalytic),False,False,,PENDING,0.698,25.0,0.496,0.03,,7.867028340182893e-07,1,1-155235095-G-A
+GBA1,N156K,156,glucocerebrosidase (catalytic),False,False,,PENDING,0.698,23.1,0.993,0.0,,6.196815828154861e-07,1,1-155238637-G-T
+GBA1,K385T,385,glucocerebrosidase (catalytic),False,False,,PENDING,0.694,21.9,0.205,0.47,,6.195118989650434e-07,1,1-155236315-T-G
+GBA1,F148Y,148,glucocerebrosidase (catalytic),False,False,,PENDING,0.692,24.4,0.57,0.18,,6.195003853292397e-07,1,1-155239627-A-T
+GBA1,F114L,114,glucocerebrosidase (catalytic),False,False,,PENDING,0.692,23.9,0.37,0.01,,1.239142018e-06,2,1-155239728-G-T
+GBA1,L422I,422,glucocerebrosidase (catalytic),False,False,,PENDING,0.691,20.6,0.832,0.12,,1.8584343805e-06,3,1-155235805-G-T
+GBA1,L353R,353,glucocerebrosidase (catalytic),False,False,,PENDING,0.691,23.5,,,,6.195003853292397e-07,1,1-155236411-A-C
+GBA1,Y61H,61,glucocerebrosidase (catalytic),False,False,,PENDING,0.69,23.9,0.847,0.07,,1.8588235877e-06,3,1-155240012-A-G
+GBA1,A359V,359,glucocerebrosidase (catalytic),False,False,,PENDING,0.689,23.0,0.436,0.09,,1.858508064e-06,3,1-155236393-G-A
+GBA1,P67L,67,glucocerebrosidase (catalytic),False,False,,PENDING,0.684,22.9,,,,6.195802220079852e-07,1,1-155239993-G-A
+GBA1,T306I,306,glucocerebrosidase (catalytic),False,False,,PENDING,0.679,17.1,0.028,0.14,Uncertain significance,8.79886779639e-05,142,1-155237423-G-A
+GBA1,A300V,300,glucocerebrosidase (catalytic),False,False,,PENDING,0.676,22.4,0.023,0.38,,6.195802220079852e-07,1,1-155237441-G-A
+GBA1,I441M,441,glucocerebrosidase (catalytic),False,False,,PENDING,0.673,23.1,0.964,0.0,Uncertain significance,1.2390452908e-06,2,1-155235746-G-C
+GBA1,A495P,495,glucocerebrosidase (catalytic),False,False,,PENDING,0.672,12.8,0.025,0.23,Conflicting classifications of pathogenicity,0.0005805817727096,936,1-155235217-C-G
+GBA1,G282A,282,glucocerebrosidase (catalytic),False,False,,PENDING,0.671,14.3,0.038,0.91,,6.195763832352544e-07,1,1-155237495-C-G
+GBA1,R392Q,392,glucocerebrosidase (catalytic),False,False,,PENDING,0.669,20.5,0.181,0.59,Uncertain significance,2.4782778942e-06,4,1-155236294-C-T
+GBA1,K385Q,385,glucocerebrosidase (catalytic),False,False,,PENDING,0.669,20.6,0.226,0.36,,6.195203425699686e-07,1,1-155236316-T-G
+GBA1,G49S,49,glucocerebrosidase (catalytic),False,False,,PENDING,0.669,23.7,0.469,0.12,Uncertain significance,1.05354095113e-05,17,1-155240048-C-T
+GBA1,Y412F,412,glucocerebrosidase (catalytic),False,False,,PENDING,0.668,23.6,0.178,0.0,,6.195072934593659e-07,1,1-155235834-T-A
+GBA1,I132V,132,glucocerebrosidase (catalytic),False,False,,PENDING,0.668,23.2,0.546,0.05,,1.8588512299e-06,3,1-155239676-T-C
+GBA1,S403N,403,glucocerebrosidase (catalytic),False,False,,PENDING,0.667,25.5,0.851,0.0,Likely pathogenic,1.2392249391e-06,2,1-155236261-C-T
+GBA1,K360T,360,glucocerebrosidase (catalytic),False,False,,PENDING,0.665,21.6,0.007,0.28,,6.195264835181174e-07,1,1-155236390-T-G
+GBA1,A308T,308,glucocerebrosidase (catalytic),False,False,,PENDING,0.665,17.8,0.015,0.26,Uncertain significance,1.0533581678e-05,17,1-155237418-C-T
+GBA1,N227D,227,glucocerebrosidase (catalytic),False,False,,PENDING,0.665,23.5,0.043,0.04,,6.195379981240389e-07,1,1-155238216-T-C
+GBA1,I158T,158,glucocerebrosidase (catalytic),False,False,,PENDING,0.665,23.5,,,Conflicting classifications of pathogenicity,6.197729895493878e-07,1,1-155238632-A-G
+GBA1,S310N,310,glucocerebrosidase (catalytic),False,False,,PENDING,0.663,22.2,0.336,0.11,Conflicting classifications of pathogenicity,6.195779187386385e-07,1,1-155237411-C-T
+GBA1,K385R,385,glucocerebrosidase (catalytic),False,False,,PENDING,0.662,21.9,0.095,0.42,Uncertain significance,2.4782287603e-06,4,1-155236315-T-C
+GBA1,D484Y,484,glucocerebrosidase (catalytic),False,False,,PENDING,0.661,22.9,0.429,0.0,,6.196216837847483e-07,1,1-155235250-C-A
+GBA1,V334I,334,glucocerebrosidase (catalytic),False,False,,PENDING,0.661,23.3,0.257,0.12,Uncertain significance,2.35667683758e-05,38,1-155236469-C-T
+GBA1,R78H,78,glucocerebrosidase (catalytic),False,False,,PENDING,0.661,23.6,0.422,0.13,,1.23920497565e-05,20,1-155239960-C-T
+GBA1,S403T,403,glucocerebrosidase (catalytic),False,False,,PENDING,0.66,22.8,0.127,0.1,Likely pathogenic,6.196124695770277e-07,1,1-155236261-C-G
+GBA1,R209P,209,glucocerebrosidase (catalytic),False,False,,PENDING,0.656,18.4,0.014,0.01,Pathogenic,1.8685581457e-06,3,1-155238269-C-G
+GBA1,G93R,93,glucocerebrosidase (catalytic),False,False,,PENDING,0.654,22.7,0.963,0.13,,6.195541192914283e-07,1,1-155239916-C-G
+GBA1,G93E,93,glucocerebrosidase (catalytic),False,False,,PENDING,0.651,22.1,0.744,0.24,,6.195802220079852e-07,1,1-155239915-C-T
+GBA1,H329Q,329,glucocerebrosidase (catalytic),False,False,,PENDING,0.649,19.3,0.027,0.03,,9.2944174011e-06,15,1-155237353-G-C
+GBA1,E427V,427,glucocerebrosidase (catalytic),False,False,,PENDING,0.647,23.4,0.081,0.05,,6.195126665559804e-07,1,1-155235789-T-A
+GBA1,E89G,89,glucocerebrosidase (catalytic),False,False,,PENDING,0.646,29.7,,,,6.196186123517253e-07,1,1-155239927-T-C
+GBA1,V349I,349,glucocerebrosidase (catalytic),False,False,,PENDING,0.645,20.4,0.093,0.37,,3.09784736782e-05,50,1-155236424-C-T
+GBA1,A477V,477,glucocerebrosidase (catalytic),False,False,,PENDING,0.644,21.3,0.031,0.29,,6.196439525848447e-07,1,1-155235270-G-A
+GBA1,V344I,344,glucocerebrosidase (catalytic),False,False,,PENDING,0.644,20.7,0.518,0.25,Uncertain significance,2.4780353144e-06,4,1-155236439-C-T
+GBA1,S77R,77,glucocerebrosidase (catalytic),False,False,,PENDING,0.643,22.8,0.136,0.17,Uncertain significance,1.2390790668e-06,2,1-155239962-G-C
+GBA1,I299V,299,glucocerebrosidase (catalytic),False,False,,PENDING,0.642,19.8,0.024,0.3,,6.196063269241255e-07,1,1-155237445-T-C
+GBA1,N58S,58,glucocerebrosidase (catalytic),False,False,,PENDING,0.641,23.2,0.506,0.17,,5.5774245684e-06,9,1-155240020-T-C
+GBA1,A229V,229,glucocerebrosidase (catalytic),False,False,,PENDING,0.64,11.3,0.005,0.19,Uncertain significance,6.1953953343e-06,10,1-155238209-G-A
+GBA1,I466V,466,glucocerebrosidase (catalytic),False,False,,PENDING,0.639,22.4,0.145,0.17,,6.203612487623793e-07,1,1-155235304-T-C
+GBA1,P338T,338,glucocerebrosidase (catalytic),False,False,,PENDING,0.638,20.7,0.011,0.07,,1.05334772495e-05,17,1-155236457-G-T
+GBA1,S77R,77,glucocerebrosidase (catalytic),False,False,,PENDING,0.638,22.3,0.136,0.17,Uncertain significance,3.0979241429e-06,5,1-155239962-G-T
+GBA1,T373I,373,glucocerebrosidase (catalytic),False,False,,PENDING,0.637,14.5,0.135,0.24,,1.2389946301e-06,2,1-155236351-G-A
+GBA1,R316C,316,glucocerebrosidase (catalytic),False,False,,PENDING,0.635,24.1,0.79,0.02,Conflicting classifications of pathogenicity,9.9140575139e-06,16,1-155237394-G-A
+GBA1,S52L,52,glucocerebrosidase (catalytic),False,False,,PENDING,0.631,23.3,0.443,0.07,Conflicting classifications of pathogenicity,1.2392433675e-06,2,1-155240038-G-A
+GBA1,R368S,368,glucocerebrosidase (catalytic),False,False,,PENDING,0.63,22.4,0.044,0.24,,6.195188073519536e-07,1,1-155236367-G-T
+GBA1,A348G,348,glucocerebrosidase (catalytic),False,False,,PENDING,0.63,20.8,0.204,0.97,Uncertain significance,6.8150784229e-06,11,1-155236426-G-C
+GBA1,H312Y,312,glucocerebrosidase (catalytic),False,False,,PENDING,0.63,21.0,0.065,0.32,,1.8587291497e-06,3,1-155237406-G-A
+GBA1,T222P,222,glucocerebrosidase (catalytic),False,False,,PENDING,0.626,23.0,0.027,0.03,Uncertain significance,1.2393078713e-06,2,1-155238231-T-G
+GBA1,R301H,301,glucocerebrosidase (catalytic),False,False,,PENDING,0.625,16.1,0.009,0.58,Uncertain significance,0.0001809281863808,292,1-155237438-C-T
+GBA1,G154R,154,glucocerebrosidase (catalytic),False,False,,PENDING,0.625,22.8,0.347,0.01,,1.2394660875e-06,2,1-155238645-C-G
+GBA1,V230G,230,glucocerebrosidase (catalytic),False,False,,PENDING,0.624,22.5,0.01,0.19,Pathogenic/Likely pathogenic,5.576788662e-06,9,1-155238206-A-C
+GBA1,A229E,229,glucocerebrosidase (catalytic),False,False,,PENDING,0.62,12.3,0.03,0.69,Uncertain significance,1.2390790668e-06,2,1-155238209-G-T
+GBA1,I132L,132,glucocerebrosidase (catalytic),False,False,,PENDING,0.619,23.6,0.516,0.14,,6.195717767707671e-07,1,1-155239676-T-G
+GBA1,H262D,262,glucocerebrosidase (catalytic),False,False,,PENDING,0.618,15.5,0.264,0.0,,1.2392679396e-06,2,1-155237556-G-C
+GBA1,L31H,31,signal peptide,False,False,,PENDING,0.618,26.2,0.789,0.0,,6.196777427866412e-07,1,1-155240653-A-T
+GBA1,G154R,154,glucocerebrosidase (catalytic),False,False,,PENDING,0.615,23.3,0.347,0.01,,6.44569501946e-05,104,1-155238645-C-T
+GBA1,V53M,53,glucocerebrosidase (catalytic),False,False,,PENDING,0.615,22.6,0.564,0.37,,6.195925064003906e-07,1,1-155240036-C-T
+GBA1,S384Y,384,glucocerebrosidase (catalytic),False,False,,PENDING,0.614,19.1,0.116,1.0,Uncertain significance,6.195103637888758e-07,1,1-155236318-G-T
+GBA1,T336I,336,glucocerebrosidase (catalytic),False,False,,PENDING,0.614,11.5,0.061,0.06,,6.197553205994273e-07,1,1-155236462-G-A
+GBA1,T100R,100,glucocerebrosidase (catalytic),False,False,,PENDING,0.614,15.9,0.292,0.24,,6.195449070930457e-07,1,1-155239894-G-C
+GBA1,H294Q,294,glucocerebrosidase (catalytic),False,False,,PENDING,0.609,12.3,0.006,0.95,Conflicting classifications of pathogenicity; other,0.0001790626781332,289,1-155237458-A-C
+GBA1,H313Q,313,glucocerebrosidase (catalytic),False,False,,PENDING,0.607,0.019,0.0,0.4,,6.195710090333453e-07,1,1-155237401-G-T
+GBA1,T82I,82,glucocerebrosidase (catalytic),False,False,,PENDING,0.606,25.2,0.941,0.0,Pathogenic/Likely pathogenic,1.8585817534e-06,3,1-155239948-G-A
+GBA1,H490P,490,glucocerebrosidase (catalytic),False,False,,PENDING,0.604,8.08,0.026,0.03,,5.577659614e-06,9,1-155235231-T-G
+GBA1,H345Y,345,glucocerebrosidase (catalytic),False,False,,PENDING,0.604,15.9,0.01,0.3,,1.2390222627e-06,2,1-155236436-G-A
+GBA1,F386I,386,glucocerebrosidase (catalytic),False,False,,PENDING,0.603,22.5,0.023,0.39,,6.195049907322053e-07,1,1-155236313-A-T
+GBA1,R368H,368,glucocerebrosidase (catalytic),False,False,,PENDING,0.601,19.0,0.001,0.53,Uncertain significance,4.21307242023e-05,68,1-155236366-C-T
+GBA1,P338A,338,glucocerebrosidase (catalytic),False,False,,PENDING,0.6,18.5,0.0,0.27,,4.9572929214e-06,8,1-155236457-G-C
+GBA1,Q389H,389,glucocerebrosidase (catalytic),False,False,,PENDING,0.599,20.3,0.062,0.28,Uncertain significance,2.5401183819e-05,41,1-155236302-C-G
+GBA1,A260V,260,glucocerebrosidase (catalytic),False,False,,PENDING,0.596,22.7,0.003,0.06,,6.19653935670007e-07,1,1-155237561-G-A
+GBA1,E365K,365,glucocerebrosidase (catalytic),False,True,,PENDING,0.595,16.1,0.027,0.85,Conflicting classifications of pathogenicity; risk factor,0.0123121854268529,19873,1-155236376-C-T
+GBA1,M374V,374,glucocerebrosidase (catalytic),False,False,,PENDING,0.593,22.3,0.001,0.04,,1.239052967e-06,2,1-155236349-T-C
+GBA1,G364R,364,glucocerebrosidase (catalytic),False,False,,PENDING,0.593,18.1,0.028,0.44,Likely pathogenic,4.3369809408e-06,7,1-155236379-C-T
+GBA1,L106M,106,glucocerebrosidase (catalytic),False,False,,PENDING,0.59,23.1,0.583,0.01,,6.19543371753283e-07,1,1-155239754-G-T
+GBA1,R534C,534,glucocerebrosidase (catalytic),False,False,,PENDING,0.588,22.5,0.37,0.01,,0.0006451677186969,518,1-155235006-G-A
+GBA1,N227K,227,glucocerebrosidase (catalytic),False,False,,PENDING,0.587,17.4,0.114,0.01,Pathogenic/Likely pathogenic,8.0551218182e-06,13,1-155238214-A-C
+GBA1,A357T,357,glucocerebrosidase (catalytic),False,False,,PENDING,0.585,21.9,0.062,0.34,,1.8585725419e-06,3,1-155236400-C-T
+GBA1,H312Q,312,glucocerebrosidase (catalytic),False,False,,PENDING,0.585,22.8,0.964,0.01,,1.2392402961e-06,2,1-155237404-G-C
+GBA1,A477G,477,glucocerebrosidase (catalytic),False,False,,PENDING,0.584,20.9,0.006,0.23,,1.8589318577e-06,3,1-155235270-G-C
+GBA1,H345D,345,glucocerebrosidase (catalytic),False,False,,PENDING,0.583,14.7,0.0,0.41,,6.195111313760086e-07,1,1-155236436-G-C
+GBA1,S384F,384,glucocerebrosidase (catalytic),False,False,,PENDING,0.581,21.4,0.018,0.75,Uncertain significance,1.858666964e-06,3,1-155236318-G-A
+GBA1,E520G,520,glucocerebrosidase (catalytic),False,False,,PENDING,0.58,22.6,0.196,0.23,,5.6580394139e-06,6,1-155235047-T-C
+GBA1,G39R,39,signal peptide,False,False,,PENDING,0.58,33.0,0.235,0.0,Uncertain significance,5.5793262405e-06,9,1-155240630-C-G
+GBA1,E427K,427,glucocerebrosidase (catalytic),False,False,,PENDING,0.579,19.3,0.079,0.16,Uncertain significance,0.0001926674844193,311,1-155235790-C-T
+GBA1,E339D,339,glucocerebrosidase (catalytic),False,False,,PENDING,0.577,12.8,,,,6.195694735642097e-07,1,1-155236452-T-G
+GBA1,F386L,386,glucocerebrosidase (catalytic),False,False,,PENDING,0.572,22.3,0.013,0.62,,6.1950499073e-06,10,1-155236313-A-G
+GBA1,D448N,448,glucocerebrosidase (catalytic),False,False,,PENDING,0.57,22.9,0.079,0.14,,6.197937326457755e-07,1,1-155235727-C-T
+GBA1,A361T,361,glucocerebrosidase (catalytic),False,False,,PENDING,0.57,13.7,0.01,0.4,,1.858508064e-06,3,1-155236388-C-T
+GBA1,R535H,535,glucocerebrosidase (catalytic),False,False,,PENDING,0.566,21.5,0.022,0.02,Pathogenic/Likely pathogenic,0.0001102653113114,85,1-155235002-C-T
+GBA1,E89K,89,glucocerebrosidase (catalytic),False,False,,PENDING,0.565,22.5,0.075,0.1,,6.195349275206088e-07,1,1-155239928-C-T
+GBA1,V160I,160,glucocerebrosidase (catalytic),False,False,,PENDING,0.564,15.9,0.096,0.33,,6.197215219369024e-07,1,1-155238627-C-T
+GBA1,S390R,390,glucocerebrosidase (catalytic),False,False,,PENDING,0.563,13.4,0.066,0.6,,6.195349275206088e-07,1,1-155236299-A-C
+GBA1,D482Y,482,glucocerebrosidase (catalytic),False,False,,PENDING,0.562,15.6,0.647,0.01,,6.196355056101799e-07,1,1-155235256-C-A
+GBA1,P426L,426,glucocerebrosidase (catalytic),False,False,,PENDING,0.562,3.7,0.0,1.0,Likely pathogenic,5.5753860335e-06,9,1-155235792-G-A
+GBA1,N372S,372,glucocerebrosidase (catalytic),False,False,,PENDING,0.562,22.6,0.003,0.05,,3.7172418065e-06,6,1-155236354-T-C
+GBA1,V54A,54,glucocerebrosidase (catalytic),False,False,,PENDING,0.561,25.3,0.461,0.02,,6.195717767707671e-07,1,1-155240032-A-G
+GBA1,K342N,342,glucocerebrosidase (catalytic),False,False,,PENDING,0.559,20.1,0.091,0.01,,6.19525715892941e-07,1,1-155236443-T-A
+GBA1,V497M,497,glucocerebrosidase (catalytic),False,False,,PENDING,0.558,20.6,0.772,0.03,Uncertain significance,8.6780266167e-06,14,1-155235211-C-T
+GBA1,E80G,80,glucocerebrosidase (catalytic),False,False,,PENDING,0.558,24.5,0.285,0.05,,6.195456747657807e-07,1,1-155239954-T-C
+GBA1,R78C,78,glucocerebrosidase (catalytic),False,False,,PENDING,0.554,25.8,0.834,0.11,Uncertain significance,0.0001084288229834,175,1-155239961-G-A
+GBA1,S84C,84,glucocerebrosidase (catalytic),False,False,,PENDING,0.552,25.1,0.838,0.0,,6.195333922303078e-07,1,1-155239943-T-A
+GBA1,M124I,124,glucocerebrosidase (catalytic),False,False,,PENDING,0.545,17.7,0.052,0.33,,6.195226454112577e-07,1,1-155239698-C-T
+GBA1,T100M,100,glucocerebrosidase (catalytic),False,False,,PENDING,0.545,22.9,0.944,0.04,,8.0546726395e-06,13,1-155239894-G-A
+GBA1,H294L,294,glucocerebrosidase (catalytic),False,False,,PENDING,0.544,22.0,0.003,0.41,,6.195855963697241e-07,1,1-155237459-T-A
+GBA1,S405N,405,glucocerebrosidase (catalytic),False,False,,PENDING,0.543,22.1,,,Conflicting classifications of pathogenicity,1.8589065168e-06,3,1-155236255-C-T
+GBA1,E388D,388,glucocerebrosidase (catalytic),False,False,,PENDING,0.542,15.8,0.021,0.21,,6.195034555902752e-07,1,1-155236305-C-A
+GBA1,R434H,434,glucocerebrosidase (catalytic),False,False,,PENDING,0.541,23.9,0.005,0.05,,9.2931736063e-06,15,1-155235768-C-T
+GBA1,R434S,434,glucocerebrosidase (catalytic),False,False,,PENDING,0.541,23.6,0.027,0.1,,6.195080610388902e-07,1,1-155235769-G-T
+GBA1,I169S,169,glucocerebrosidase (catalytic),False,False,,PENDING,0.541,22.8,0.007,0.07,,6.197361163616532e-07,1,1-155238599-A-C
+GBA1,K113E,113,glucocerebrosidase (catalytic),False,False,,PENDING,0.541,22.7,0.104,0.33,,6.195802220079852e-07,1,1-155239733-T-C
+GBA1,K118N,118,glucocerebrosidase (catalytic),False,False,,PENDING,0.538,22.3,0.911,0.11,Pathogenic/Likely pathogenic,6.195333922303078e-07,1,1-155239716-C-G
+GBA1,R534H,534,glucocerebrosidase (catalytic),False,False,,PENDING,0.533,19.6,0.0,0.05,Uncertain significance,2.0182449342e-05,16,1-155235005-C-T
+GBA1,S212L,212,glucocerebrosidase (catalytic),False,False,,PENDING,0.525,21.4,0.136,0.29,,1.8643290466e-06,3,1-155238260-G-A
+GBA1,A134V,134,glucocerebrosidase (catalytic),False,False,,PENDING,0.525,23.3,0.323,0.01,Uncertain significance,6.195149693402042e-07,1,1-155239669-G-A
+GBA1,V497L,497,glucocerebrosidase (catalytic),False,False,,PENDING,0.522,4.03,0.007,0.94,,6.198137087916855e-07,1,1-155235211-C-A
+GBA1,K263E,263,glucocerebrosidase (catalytic),False,False,,PENDING,0.52,17.7,0.017,0.06,,6.196570074532345e-07,1,1-155237553-T-C
+GBA1,Q389R,389,glucocerebrosidase (catalytic),False,False,,PENDING,0.519,17.6,0.015,1.0,,1.2390176572e-06,2,1-155236303-T-C
+GBA1,P67T,67,glucocerebrosidase (catalytic),False,False,,PENDING,0.519,15.3,0.096,0.09,,6.195426040862552e-07,1,1-155239994-G-T
+GBA1,S47I,47,glucocerebrosidase (catalytic),False,False,,PENDING,0.511,18.4,0.039,0.36,,1.2392449032e-06,2,1-155240053-C-A
+GBA1,E365D,365,glucocerebrosidase (catalytic),False,False,,PENDING,0.508,16.1,0.003,0.58,,6.1958329306e-06,10,1-155236374-C-G
+GBA1,D242N,242,glucocerebrosidase (catalytic),False,False,,PENDING,0.508,15.0,0.319,0.21,,6.194980826534342e-07,1,1-155238171-C-T
+GBA1,T107A,107,glucocerebrosidase (catalytic),False,False,,PENDING,0.508,22.7,0.255,0.06,,6.196316661523724e-07,1,1-155239751-T-C
+GBA1,S523L,523,glucocerebrosidase (catalytic),False,False,,PENDING,0.505,19.7,0.001,0.38,,1.9950642111e-06,2,1-155235038-G-A
+GBA1,M21T,21,signal peptide,False,False,,PENDING,0.502,15.8,0.026,0.05,,6.196608472250967e-07,1,1-155240683-A-G
+GBA1,H529Q,529,glucocerebrosidase (catalytic),False,False,,PENDING,0.501,3.28,0.058,1.0,,1.1332780293e-06,1,1-155235019-G-C
+GBA1,P426R,426,glucocerebrosidase (catalytic),False,False,,PENDING,0.498,8.0,0.009,0.25,,2.4779493482e-06,4,1-155235792-G-C
+GBA1,M124V,124,glucocerebrosidase (catalytic),False,False,,PENDING,0.495,13.5,0.001,0.42,Uncertain significance,9.9130870096e-06,16,1-155239700-T-C
+GBA1,N227S,227,glucocerebrosidase (catalytic),False,False,,PENDING,0.494,19.4,0.001,0.34,Pathogenic,6.20193500372e-05,100,1-155238215-T-C
+GBA1,K263R,263,glucocerebrosidase (catalytic),False,False,,PENDING,0.493,15.3,0.0,0.06,,3.7182185271e-06,6,1-155237552-T-C
+GBA1,S281N,281,glucocerebrosidase (catalytic),False,False,,PENDING,0.491,6.05,0.001,0.6,,1.36315756862e-05,22,1-155237498-C-T
+GBA1,V253L,253,glucocerebrosidase (catalytic),False,False,,PENDING,0.491,18.4,0.007,0.04,,1.2390345442e-06,2,1-155238138-C-A
+GBA1,I158M,158,glucocerebrosidase (catalytic),False,False,,PENDING,0.489,19.3,0.912,0.07,Uncertain significance,4.3381205526e-06,7,1-155238631-G-C
+GBA1,N481I,481,glucocerebrosidase (catalytic),False,False,,PENDING,0.487,0.028,,,,6.196815828154861e-07,1,1-155235258-T-A
+GBA1,P110R,110,glucocerebrosidase (catalytic),False,False,,PENDING,0.486,21.3,0.019,0.45,,6.195779187386385e-07,1,1-155239741-G-C
+GBA1,Q32R,32,signal peptide,False,False,,PENDING,0.484,22.2,0.031,0.1,Uncertain significance,6.1976069799e-06,10,1-155240650-T-C
+GBA1,T336S,336,glucocerebrosidase (catalytic),False,False,,PENDING,0.481,6.96,0.0,0.71,Uncertain significance,2.47890145e-06,4,1-155236463-T-A
+GBA1,T107S,107,glucocerebrosidase (catalytic),False,False,,PENDING,0.481,21.3,0.042,0.18,,6.195594932003346e-07,1,1-155239750-G-C
+GBA1,D397N,397,glucocerebrosidase (catalytic),False,False,,PENDING,0.48,19.3,0.003,0.11,,6.195295540378459e-07,1,1-155236280-C-T
+GBA1,H313R,313,glucocerebrosidase (catalytic),False,False,,PENDING,0.479,1.55,0.0,0.89,,6.195840608282848e-07,1,1-155237402-T-C
+GBA1,P210L,210,glucocerebrosidase (catalytic),False,False,,PENDING,0.479,17.7,0.149,0.01,,6.222899273663197e-07,1,1-155238266-G-A
+GBA1,Y79F,79,glucocerebrosidase (catalytic),False,False,,PENDING,0.476,22.2,0.412,0.11,,1.2391220572e-06,2,1-155239957-T-A
+GBA1,S212T,212,glucocerebrosidase (catalytic),False,False,,PENDING,0.475,18.8,0.345,0.13,Uncertain significance,1.8639444793e-06,3,1-155238261-A-T
+GBA1,V315I,315,glucocerebrosidase (catalytic),False,False,,PENDING,0.473,5.96,0.006,0.36,,1.2392372247e-06,2,1-155237397-C-T
+GBA1,T449R,449,glucocerebrosidase (catalytic),False,False,,PENDING,0.472,21.3,0.036,0.23,,6.198098671251606e-07,1,1-155235723-G-C
+GBA1,Q401R,401,glucocerebrosidase (catalytic),False,False,,PENDING,0.471,19.2,0.0,0.33,,1.2391113093e-06,2,1-155236267-T-C
+GBA1,P426S,426,glucocerebrosidase (catalytic),False,False,,PENDING,0.47,18.7,0.027,0.23,,1.2389777442e-06,2,1-155235793-G-A
+GBA1,P67A,67,glucocerebrosidase (catalytic),False,False,,PENDING,0.47,17.6,0.003,0.04,Uncertain significance,6.195426040862552e-07,1,1-155239994-G-C
+GBA1,A175V,175,glucocerebrosidase (catalytic),False,False,,PENDING,0.469,14.9,0.069,0.46,,6.197268987502587e-07,1,1-155238581-G-A
+GBA1,T449M,449,glucocerebrosidase (catalytic),False,False,,PENDING,0.468,21.3,0.066,0.13,Uncertain significance,1.92155112565e-05,31,1-155235723-G-A
+GBA1,A59V,59,glucocerebrosidase (catalytic),False,False,,PENDING,0.465,23.8,0.157,0.04,,1.2392126538e-06,2,1-155240017-G-A
+GBA1,Q479P,479,glucocerebrosidase (catalytic),False,False,,PENDING,0.463,9.93,0.106,0.17,,2.4786526044e-06,4,1-155235264-T-G
+GBA1,V230M,230,glucocerebrosidase (catalytic),False,False,,PENDING,0.462,16.2,0.011,0.84,,6.195172721415473e-07,1,1-155238207-C-T
+GBA1,G39D,39,signal peptide,False,False,,PENDING,0.462,23.1,0.027,0.0,,8.0578479099e-06,13,1-155240077-C-T
+GBA1,Q182H,182,glucocerebrosidase (catalytic),False,False,,PENDING,0.461,20.4,0.394,0.01,,2.23136254434e-05,36,1-155238559-C-A
+GBA1,M489R,489,glucocerebrosidase (catalytic),False,False,,PENDING,0.459,13.7,0.0,0.03,,6.196838868556372e-07,1,1-155235234-A-C
+GBA1,D484G,484,glucocerebrosidase (catalytic),False,False,,PENDING,0.458,23.0,0.006,0.03,,4.9575018156e-06,8,1-155235249-T-C
+GBA1,I157V,157,glucocerebrosidase (catalytic),False,False,,PENDING,0.458,16.6,0.086,0.4,,1.2394430438e-06,2,1-155238636-T-C
+GBA1,P67S,67,glucocerebrosidase (catalytic),False,False,,PENDING,0.458,15.7,0.025,0.08,,6.195426040862552e-07,1,1-155239994-G-A
+GBA1,G39S,39,signal peptide,False,False,,PENDING,0.456,27.6,0.007,0.16,,6.199251378403544e-07,1,1-155240630-C-T
+GBA1,P110A,110,glucocerebrosidase (catalytic),False,False,,PENDING,0.447,19.6,0.005,0.42,,6.195587254933546e-07,1,1-155239742-G-C
+GBA1,D482H,482,glucocerebrosidase (catalytic),False,False,,PENDING,0.446,4.15,0.024,0.09,,6.196355056101799e-07,1,1-155235256-C-G
+GBA1,P110S,110,glucocerebrosidase (catalytic),False,False,,PENDING,0.446,20.7,0.006,0.45,,2.4782349019e-06,4,1-155239742-G-A
+GBA1,R250K,250,glucocerebrosidase (catalytic),False,False,,PENDING,0.438,3.73,0.001,1.0,,1.2390944202e-06,2,1-155238146-C-T
+GBA1,L142F,142,glucocerebrosidase (catalytic),False,False,,PENDING,0.437,18.6,0.116,0.35,,6.195049907322053e-07,1,1-155239644-C-G
+GBA1,N314D,314,glucocerebrosidase (catalytic),False,False,,PENDING,0.432,5.91,0.0,1.0,,6.196308982665206e-07,1,1-155237400-T-C
+GBA1,Q112K,112,glucocerebrosidase (catalytic),False,False,,PENDING,0.431,15.1,0.0,0.88,,6.195564223838301e-07,1,1-155239736-G-T
+GBA1,S35W,35,signal peptide,False,False,,PENDING,0.431,23.7,0.648,0.09,Uncertain significance,4.9585649912e-06,8,1-155240641-G-C
+GBA1,E2A,2,signal peptide,False,False,,PENDING,0.428,17.5,0.899,0.04,,6.195940419836922e-07,1,1-155241108-T-G
+GBA1,G103D,103,glucocerebrosidase (catalytic),False,False,,PENDING,0.427,19.3,0.019,0.36,,2.4782809651e-06,4,1-155239762-C-T
+GBA1,H313Y,313,glucocerebrosidase (catalytic),False,False,,PENDING,0.414,15.6,0.018,0.03,,6.195809897682395e-07,1,1-155237403-G-A
+GBA1,E2D,2,signal peptide,False,False,,PENDING,0.405,17.8,0.899,0.08,,6.196301303825721e-07,1,1-155241107-C-A
+GBA1,T102K,102,glucocerebrosidase (catalytic),False,False,,PENDING,0.403,16.7,0.0,0.73,Uncertain significance,6.195356951686129e-07,1,1-155239888-G-T
+GBA1,T102R,102,glucocerebrosidase (catalytic),False,False,,PENDING,0.403,18.1,0.036,0.37,,8.6734997323e-06,14,1-155239888-G-C
+GBA1,M400I,400,glucocerebrosidase (catalytic),False,False,,PENDING,0.396,17.2,0.003,0.14,Uncertain significance,0.0001455894451988,235,1-155236269-C-T
+GBA1,P137A,137,glucocerebrosidase (catalytic),False,False,,PENDING,0.395,18.3,0.0,0.35,,1.2390744609e-06,2,1-155239661-G-C
+GBA1,S77T,77,glucocerebrosidase (catalytic),False,False,,PENDING,0.392,21.5,0.001,0.27,,6.195487454757453e-07,1,1-155239963-C-G
+GBA1,A97D,97,glucocerebrosidase (catalytic),False,False,,PENDING,0.388,16.5,0.065,0.6,,6.195403010965864e-07,1,1-155239903-G-T
+GBA1,V34A,34,signal peptide,False,False,,PENDING,0.388,17.6,0.001,0.26,,1.2395091048e-06,2,1-155240644-A-G
+GBA1,I243N,243,glucocerebrosidase (catalytic),False,False,,PENDING,0.384,10.9,0.009,0.25,,6.195418364211298e-07,1,1-155238167-A-T
+GBA1,N314S,314,glucocerebrosidase (catalytic),False,False,,PENDING,0.382,13.5,0.003,0.13,Uncertain significance,7.55919718847e-05,122,1-155237399-T-C
+GBA1,N141S,141,glucocerebrosidase (catalytic),False,False,,PENDING,0.381,21.2,0.007,0.05,,6.195111313760086e-07,1,1-155239648-T-C
+GBA1,R316H,316,glucocerebrosidase (catalytic),False,False,,PENDING,0.375,5.46,0.006,0.25,,1.2391942263e-06,2,1-155237393-C-T
+GBA1,E111Q,111,glucocerebrosidase (catalytic),False,False,,PENDING,0.375,18.6,0.011,0.5,,1.2391328052e-06,2,1-155239739-C-G
+GBA1,A33V,33,signal peptide,False,False,,PENDING,0.375,22.6,0.021,0.24,,4.3386260439e-06,7,1-155240647-G-A
+GBA1,F3S,3,signal peptide,False,False,,PENDING,0.374,7.11,0.0,0.43,Uncertain significance,1.2391834772e-06,2,1-155241105-A-G
+GBA1,V117M,117,glucocerebrosidase (catalytic),False,False,,PENDING,0.373,14.3,0.137,0.04,,6.195287864050603e-07,1,1-155239721-C-T
+GBA1,M489T,489,glucocerebrosidase (catalytic),False,False,,PENDING,0.371,6.23,0.0,0.13,,1.2393677737e-06,2,1-155235234-A-G
+GBA1,A134S,134,glucocerebrosidase (catalytic),False,False,,PENDING,0.367,15.2,0.023,1.0,,6.195518162161492e-07,1,1-155239670-C-A
+GBA1,Y50H,50,glucocerebrosidase (catalytic),False,False,,PENDING,0.364,19.9,0.028,0.94,,6.8153317703e-06,11,1-155240045-A-G
+GBA1,K116R,116,glucocerebrosidase (catalytic),False,False,,PENDING,0.363,18.0,0.159,0.42,,6.19577150985995e-07,1,1-155239723-T-C
+GBA1,R83H,83,glucocerebrosidase (catalytic),False,False,,PENDING,0.362,23.6,0.028,0.01,,7.4346678562e-06,12,1-155239945-C-T
+GBA1,R83C,83,glucocerebrosidase (catalytic),False,False,,PENDING,0.362,27.6,0.675,0.0,Uncertain significance,5.88603399029e-05,95,1-155239946-G-A
+GBA1,R41C,41,glucocerebrosidase (catalytic),False,False,,PENDING,0.36,22.4,0.012,0.16,,8.6768756306e-06,14,1-155240072-G-A
+GBA1,Q96R,96,glucocerebrosidase (catalytic),False,False,,PENDING,0.359,14.2,0.007,0.18,,6.195403010965864e-07,1,1-155239906-T-C
+GBA1,A485G,485,glucocerebrosidase (catalytic),False,False,,PENDING,0.356,12.5,0.001,0.28,Uncertain significance,1.8589042131e-06,3,1-155235246-G-C
+GBA1,Q32H,32,signal peptide,False,False,,PENDING,0.356,18.6,0.001,0.09,,2.35504102729e-05,38,1-155240649-C-G
+GBA1,F3L,3,signal peptide,False,False,,PENDING,0.356,3.48,0.0,0.98,,6.198190872048266e-07,1,1-155241106-A-G
+GBA1,A485T,485,glucocerebrosidase (catalytic),False,False,,PENDING,0.354,0.332,0.003,0.48,Uncertain significance,2.04494922329e-05,33,1-155235247-C-T
+GBA1,R83G,83,glucocerebrosidase (catalytic),False,False,,PENDING,0.354,23.9,0.16,0.03,Uncertain significance,6.195372304703279e-07,1,1-155239946-G-C
+GBA1,R202Q,202,glucocerebrosidase (catalytic),False,False,,PENDING,0.352,15.4,0.009,0.3,Conflicting classifications of pathogenicity,0.0001001568494056,159,1-155238290-C-T
+GBA1,L214V,214,glucocerebrosidase (catalytic),False,False,,PENDING,0.346,13.2,0.012,0.06,,6.206577234026442e-07,1,1-155238255-G-C
+GBA1,G154E,154,glucocerebrosidase (catalytic),False,False,,PENDING,0.344,10.6,0.065,1.0,,6.197315075216813e-07,1,1-155238644-C-T
+GBA1,P68R,68,glucocerebrosidase (catalytic),False,False,,PENDING,0.344,16.0,0.546,0.1,Uncertain significance,2.4784160938e-06,4,1-155239990-G-C
+GBA1,V34M,34,signal peptide,False,False,,PENDING,0.344,15.7,0.05,0.1,Uncertain significance,9.9164292921e-06,16,1-155240645-C-T
+GBA1,D484E,484,glucocerebrosidase (catalytic),False,False,,PENDING,0.342,0.005,0.0,1.0,,1.2392879051e-06,2,1-155235248-G-C
+GBA1,R209H,209,glucocerebrosidase (catalytic),False,False,,PENDING,0.342,18.0,0.007,0.02,Uncertain significance,3.98626730912e-05,64,1-155238269-C-T
+GBA1,H201Q,201,glucocerebrosidase (catalytic),False,False,,PENDING,0.341,12.1,0.007,0.63,,1.2619761536e-06,2,1-155238292-G-C
+GBA1,A40G,40,glucocerebrosidase (catalytic),False,False,,PENDING,0.341,20.2,0.021,0.31,,6.197691483876086e-07,1,1-155240074-G-C
+GBA1,V211I,211,glucocerebrosidase (catalytic),False,False,,PENDING,0.34,0.279,0.0,0.68,,1.05734281044e-05,17,1-155238264-C-T
+GBA1,Q109R,109,glucocerebrosidase (catalytic),False,False,,PENDING,0.335,19.9,0.0,0.18,Uncertain significance,1.8587660024e-06,3,1-155239744-T-C
+GBA1,E111D,111,glucocerebrosidase (catalytic),False,False,,PENDING,0.334,15.6,0.0,0.59,,1.2391082385e-06,2,1-155239737-T-A
+GBA1,P45S,45,glucocerebrosidase (catalytic),False,False,,PENDING,0.334,20.4,0.015,0.18,,6.196186123517253e-07,1,1-155240060-G-A
+GBA1,D482N,482,glucocerebrosidase (catalytic),False,False,,PENDING,0.333,2.17,0.003,0.46,Conflicting classifications of pathogenicity,0.0004232110503317,683,1-155235256-C-T
+GBA1,P6L,6,signal peptide,False,False,,PENDING,0.333,4.72,0.0,0.43,,6.196140052592837e-07,1,1-155241096-G-A
+GBA1,S35L,35,signal peptide,False,False,,PENDING,0.332,20.4,0.005,0.36,Uncertain significance,1.54966490046e-05,25,1-155240641-G-A
+GBA1,N98T,98,glucocerebrosidase (catalytic),False,False,,PENDING,0.329,14.7,,,,1.2392341532e-06,2,1-155239900-T-G
+GBA1,R83L,83,glucocerebrosidase (catalytic),False,False,,PENDING,0.324,22.6,0.007,0.09,,4.3372066654e-06,7,1-155239945-C-A
+GBA1,S38T,38,signal peptide,False,False,,PENDING,0.32,17.6,0.007,0.37,,6.198936262537349e-07,1,1-155240633-A-T
+GBA1,T449A,449,glucocerebrosidase (catalytic),False,False,,PENDING,0.319,15.7,0.0,0.66,,6.197376526568773e-07,1,1-155235724-T-C
+GBA1,R8T,8,signal peptide,False,False,,PENDING,0.319,11.4,0.007,0.05,,1.3011507129e-05,21,1-155241090-C-G
+GBA1,T69I,69,glucocerebrosidase (catalytic),False,False,,PENDING,0.318,14.9,0.017,0.09,,4.9565066541e-06,8,1-155239987-G-A
+GBA1,L15S,15,signal peptide,False,False,,PENDING,0.313,0.017,0.0,0.57,Conflicting classifications of pathogenicity,2.78868463323e-05,45,1-155240701-A-G
+GBA1,A97T,97,glucocerebrosidase (catalytic),False,False,,PENDING,0.31,14.1,0.001,0.58,,2.4782041941e-06,4,1-155239904-C-T
+GBA1,M92V,92,glucocerebrosidase (catalytic),False,False,,PENDING,0.309,0.56,0.0,0.53,,6.195441394222132e-07,1,1-155239919-T-C
+GBA1,M92K,92,glucocerebrosidase (catalytic),False,False,,PENDING,0.308,0.647,0.0,0.34,,1.2390729256e-06,2,1-155239918-A-T
+GBA1,P138H,138,glucocerebrosidase (catalytic),False,False,,PENDING,0.307,20.6,0.325,0.09,,3.7172464125e-06,6,1-155239657-G-T
+GBA1,R41L,41,glucocerebrosidase (catalytic),False,False,,PENDING,0.307,17.2,0.007,0.42,Uncertain significance,5.5783441243e-06,9,1-155240071-C-A
+GBA1,H184Y,184,glucocerebrosidase (catalytic),False,False,,PENDING,0.302,5.04,0.0,0.05,Uncertain significance,3.7186425467e-06,6,1-155238555-G-A
+GBA1,H99R,99,glucocerebrosidase (catalytic),False,False,,PENDING,0.302,0.214,0.0,0.49,,6.195594932003346e-07,1,1-155239897-T-C
+GBA1,Q208R,208,glucocerebrosidase (catalytic),False,False,,PENDING,0.299,3.24,0.0,0.31,,6.23467050389854e-07,1,1-155238272-T-C
+GBA1,T102A,102,glucocerebrosidase (catalytic),False,False,,PENDING,0.292,14.5,0.0,0.68,Uncertain significance,1.8586324182e-06,3,1-155239889-T-C
+GBA1,R86Q,86,glucocerebrosidase (catalytic),False,False,,PENDING,0.288,21.9,0.012,0.32,Uncertain significance,5.14260505784e-05,83,1-155239936-C-T
+GBA1,S7F,7,signal peptide,False,False,,PENDING,0.288,13.8,0.259,0.16,,6.196278267421456e-07,1,1-155241093-G-A
+GBA1,F70S,70,glucocerebrosidase (catalytic),False,False,,PENDING,0.286,18.7,0.0,0.42,,1.2390806021e-06,2,1-155239984-A-G
+GBA1,T171I,171,glucocerebrosidase (catalytic),False,False,,PENDING,0.283,0.586,0.0,0.47,,1.2394937411e-06,2,1-155238593-G-A
+GBA1,L31V,31,signal peptide,False,False,,PENDING,0.283,22.4,0.019,0.25,,6.196900310464706e-07,1,1-155240654-G-C
+GBA1,V476L,476,glucocerebrosidase (catalytic),False,False,,PENDING,0.281,9.84,0.0,0.3,,7.4355247063e-06,12,1-155235274-C-G
+GBA1,P189L,189,glucocerebrosidase (catalytic),False,False,,PENDING,0.279,15.6,0.202,0.1,,1.8598076958e-06,3,1-155238539-G-A
+GBA1,L90R,90,glucocerebrosidase (catalytic),False,False,,PENDING,0.277,13.2,0.0,1.0,,6.195341598745072e-07,1,1-155239924-A-C
+GBA1,T75A,75,glucocerebrosidase (catalytic),False,False,,PENDING,0.273,21.0,0.0,0.38,,6.196838868556372e-07,1,1-155239970-T-C
+GBA1,H99N,99,glucocerebrosidase (catalytic),False,False,,PENDING,0.267,9.21,0.0,0.42,,6.195349275206088e-07,1,1-155239898-G-T
+GBA1,A72D,72,glucocerebrosidase (catalytic),False,False,,PENDING,0.263,16.3,0.001,0.32,,6.195702412978262e-07,1,1-155239978-G-T
+GBA1,N141K,141,glucocerebrosidase (catalytic),False,False,,PENDING,0.261,9.62,0.005,0.22,,6.195188073519536e-07,1,1-155239647-A-C
+GBA1,S35P,35,signal peptide,False,False,,PENDING,0.259,11.2,0.021,0.32,Uncertain significance,4.9580364192e-06,8,1-155240642-A-G
+GBA1,S7Y,7,signal peptide,False,False,,PENDING,0.259,12.0,0.259,0.16,,3.7177669604e-06,6,1-155241093-G-T
+GBA1,P94S,94,glucocerebrosidase (catalytic),False,False,,PENDING,0.255,0.003,0.0,0.95,,1.05322242694e-05,17,1-155239913-G-A
+GBA1,P68L,68,glucocerebrosidase (catalytic),False,False,,PENDING,0.252,7.31,0.0,0.76,,3.7173523529e-06,6,1-155239990-G-A
+GBA1,S16G,16,signal peptide,False,False,,PENDING,0.252,5.02,0.0,1.0,Likely benign,2.47889223263e-05,40,1-155240699-T-C
+GBA1,P6A,6,signal peptide,False,False,,PENDING,0.252,8.65,0.0,0.08,,1.2392710112e-06,2,1-155241097-G-C
+GBA1,M21V,21,signal peptide,False,False,,PENDING,0.249,0.666,0.0,0.19,,6.196700628717246e-07,1,1-155240684-T-C
+GBA1,P68S,68,glucocerebrosidase (catalytic),False,False,,PENDING,0.248,7.92,0.04,0.12,,6.195287864050603e-07,1,1-155239991-G-A
+GBA1,R41H,41,glucocerebrosidase (catalytic),False,False,,PENDING,0.24,17.9,0.005,0.34,,2.4792640552e-06,4,1-155240071-C-T
+GBA1,S5G,5,signal peptide,False,False,,PENDING,0.24,2.84,0.011,0.25,,2.4783792391e-06,4,1-155241100-T-C
+GBA1,R17G,17,signal peptide,False,False,,PENDING,0.239,8.04,0.037,0.07,,1.61121804365e-05,26,1-155240696-T-C
+GBA1,K13T,13,signal peptide,False,False,,PENDING,0.239,14.6,0.051,0.03,,2.4791441994e-06,4,1-155240707-T-G
+GBA1,P14S,14,signal peptide,False,False,,PENDING,0.237,0.839,0.0,0.88,Uncertain significance,3.719057442e-06,6,1-155240705-G-A
+GBA1,P138A,138,glucocerebrosidase (catalytic),False,False,,PENDING,0.228,0.097,0.0,0.89,,6.195034555902752e-07,1,1-155239658-G-C
+GBA1,S5N,5,signal peptide,False,False,,PENDING,0.219,7.97,0.011,0.25,,1.67285416181e-05,27,1-155241099-C-T
+GBA1,P138S,138,glucocerebrosidase (catalytic),False,False,,PENDING,0.218,0.417,0.001,0.7,,6.195034555902752e-07,1,1-155239658-G-A
+GBA1,S19N,19,signal peptide,False,False,,PENDING,0.218,0.319,0.0,0.65,,2.35498556641e-05,38,1-155240689-C-T
+GBA1,F70L,70,glucocerebrosidase (catalytic),False,False,,PENDING,0.212,9.6,0.0,1.0,,6.195326245880108e-07,1,1-155239983-A-C
+GBA1,R78L,78,glucocerebrosidase (catalytic),False,False,,PENDING,0.203,22.7,0.001,0.49,,3.7173431405e-06,6,1-155239960-C-A
+GBA1,T75N,75,glucocerebrosidase (catalytic),False,False,,PENDING,0.197,13.0,0.001,0.34,,6.195640994821683e-07,1,1-155239969-G-T
+GBA1,I95V,95,glucocerebrosidase (catalytic),False,False,,PENDING,0.188,0.022,0.0,0.41,,2.4781519924e-06,4,1-155239910-T-C
+GBA1,L73I,73,glucocerebrosidase (catalytic),False,False,,PENDING,0.184,5.52,0.007,0.4,,3.7170944216e-06,6,1-155239976-G-T
+GBA1,K13R,13,signal peptide,False,False,,PENDING,0.179,6.52,0.0,0.53,Benign,0.0041749409335108,6736,1-155240707-T-C
+GBA1,P12S,12,signal peptide,False,False,,PENDING,0.173,5.56,0.0,0.22,Uncertain significance,7.4382163157e-06,12,1-155240711-G-A
+GBA1,C11S,11,signal peptide,False,False,,PENDING,0.165,1.08,0.007,0.39,,1.11585971411e-05,18,1-155240714-A-T
+GBA1,I20V,20,signal peptide,False,False,,PENDING,0.116,0.003,0.003,0.86,Likely benign,0.0009357075932361,1510,1-155240687-T-C

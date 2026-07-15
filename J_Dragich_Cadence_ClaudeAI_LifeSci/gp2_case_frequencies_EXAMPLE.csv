@@ -1,0 +1,7 @@
+gene,variant,ancestry,case_af,pop_af
+GBA1,E326K,European,0.020,0.0123
+GBA1,T408M,European,0.011,0.0070
+GBA1,N409S,European,0.008,0.0020
+LRRK2,G2385R,East Asian,0.080,0.040
+LRRK2,R1628P,East Asian,0.030,0.020
+LRRK2,G2019S,Ashkenazi Jewish,0.100,0.020

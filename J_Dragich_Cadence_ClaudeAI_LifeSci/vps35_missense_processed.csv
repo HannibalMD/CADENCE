@@ -1,0 +1,604 @@
+gene,variant,position,domain,known_pathogenic,alphamissense_score,alphamissense_class,revel,cadd,polyphen,sift,clinvar,allele_freq,ac_total,gnomad_id
+VPS35,G146C,146,α-solenoid (retromer cargo recognition),False,,PENDING,0.913,27.2,0.997,0.0,,1.8588028566e-06,3,16-46680741-C-A
+VPS35,F270C,270,α-solenoid (retromer cargo recognition),False,,PENDING,0.874,30.0,0.957,0.0,,1.2481059991e-06,2,16-46676688-A-C
+VPS35,R196Q,196,α-solenoid (retromer cargo recognition),False,,PENDING,0.864,28.9,0.947,0.0,,2.4782226187e-06,4,16-46679076-C-T
+VPS35,Y238N,238,α-solenoid (retromer cargo recognition),False,,PENDING,0.852,28.8,0.95,0.0,,1.2390069111e-06,2,16-46678951-A-T
+VPS35,F720S,720,α-solenoid (retromer cargo recognition),False,,PENDING,0.848,31.0,0.997,0.0,,1.2392387604e-06,2,16-46661770-A-G
+VPS35,V23G,23,α-solenoid (retromer cargo recognition),False,,PENDING,0.842,29.7,0.986,0.0,,1.239160444e-06,2,16-46683542-A-C
+VPS35,L130S,130,α-solenoid (retromer cargo recognition),False,,PENDING,0.835,27.8,0.809,0.0,,6.195418364211298e-07,1,16-46680788-A-G
+VPS35,L110P,110,α-solenoid (retromer cargo recognition),False,,PENDING,0.834,28.5,0.981,0.0,,6.197046239880223e-07,1,16-46680848-A-G
+VPS35,L34P,34,α-solenoid (retromer cargo recognition),False,,PENDING,0.832,33.0,0.963,0.0,,6.198713395047724e-07,1,16-46683509-A-G
+VPS35,L571S,571,α-solenoid (retromer cargo recognition),False,,PENDING,0.83,29.8,0.998,0.0,,6.194881045894157e-07,1,16-46663098-A-G
+VPS35,L276R,276,α-solenoid (retromer cargo recognition),False,,PENDING,0.829,28.4,0.992,0.0,,6.198475175106923e-07,1,16-46676670-A-C
+VPS35,M30K,30,α-solenoid (retromer cargo recognition),False,,PENDING,0.829,28.7,0.891,0.0,Uncertain significance,0.0001976928807013,319,16-46683521-A-T
+VPS35,L424P,424,α-solenoid (retromer cargo recognition),False,,PENDING,0.827,29.0,,,,6.196907990788916e-07,1,16-46672362-A-G
+VPS35,L402S,402,α-solenoid (retromer cargo recognition),False,,PENDING,0.818,28.3,0.987,0.0,,6.198144771307052e-07,1,16-46672428-A-G
+VPS35,Y67H,67,α-solenoid (retromer cargo recognition),False,,PENDING,0.801,28.4,0.991,0.0,,6.2096913410822e-07,1,16-46682079-A-G
+VPS35,I628T,628,α-solenoid (retromer cargo recognition),False,,PENDING,0.797,27.8,0.998,0.0,,6.194896396552664e-07,1,16-46662427-A-G
+VPS35,I568T,568,α-solenoid (retromer cargo recognition),False,,PENDING,0.797,24.6,0.981,0.15,,1.2390007706e-06,2,16-46663107-A-G
+VPS35,L529Q,529,α-solenoid (retromer cargo recognition),False,,PENDING,0.794,28.4,1.0,0.01,Uncertain significance,6.19493477353177e-07,1,16-46668991-A-T
+VPS35,E52K,52,α-solenoid (retromer cargo recognition),False,,PENDING,0.788,31.0,1.0,0.0,,6.19740725270176e-07,1,16-46682124-C-T
+VPS35,F517C,517,α-solenoid (retromer cargo recognition),False,,PENDING,0.784,31.0,0.997,0.0,Uncertain significance,2.4780721589e-06,4,16-46669027-A-C
+VPS35,R524W,524,α-solenoid (retromer cargo recognition),False,,PENDING,0.777,32.0,1.0,0.0,not provided,4.9566847709e-06,8,16-46669007-G-A
+VPS35,I105T,105,α-solenoid (retromer cargo recognition),False,,PENDING,0.777,28.1,0.765,0.0,,1.2393708457e-06,2,16-46681386-A-G
+VPS35,L39P,39,α-solenoid (retromer cargo recognition),False,,PENDING,0.776,29.6,0.957,0.0,,1.2396735195e-06,2,16-46682162-A-G
+VPS35,M30T,30,α-solenoid (retromer cargo recognition),False,,PENDING,0.776,27.1,0.845,0.0,,6.196808148059098e-07,1,16-46683521-A-G
+VPS35,R145T,145,α-solenoid (retromer cargo recognition),False,,PENDING,0.774,25.8,0.918,0.0,,6.195725445100916e-07,1,16-46680743-C-G
+VPS35,Y368C,368,α-solenoid (retromer cargo recognition),False,,PENDING,0.773,29.0,0.997,0.01,,6.195487454757453e-07,1,16-46674371-T-C
+VPS35,Q624H,624,α-solenoid (retromer cargo recognition),False,,PENDING,0.769,24.1,0.998,0.0,,6.19498850210134e-07,1,16-46662438-C-G
+VPS35,I112T,112,α-solenoid (retromer cargo recognition),False,,PENDING,0.763,26.5,0.635,0.0,,6.19622451647762e-07,1,16-46680842-A-G
+VPS35,E644G,644,α-solenoid (retromer cargo recognition),False,,PENDING,0.754,31.0,0.992,0.0,,3.0974597113e-06,5,16-46662379-T-C
+VPS35,D41G,41,α-solenoid (retromer cargo recognition),False,,PENDING,0.753,33.0,0.903,0.0,,6.197983424113131e-07,1,16-46682156-T-C
+VPS35,F730L,730,α-solenoid (retromer cargo recognition),False,,PENDING,0.752,28.2,0.715,0.02,,1.2410843602e-06,2,16-46661741-A-G
+VPS35,D272V,272,α-solenoid (retromer cargo recognition),False,,PENDING,0.751,32.0,0.963,0.0,,6.206477079480145e-07,1,16-46676682-T-A
+VPS35,I628N,628,α-solenoid (retromer cargo recognition),False,,PENDING,0.745,29.6,0.999,0.0,,6.194896396552664e-07,1,16-46662427-A-T
+VPS35,L445Q,445,α-solenoid (retromer cargo recognition),False,,PENDING,0.743,29.0,0.989,0.02,,6.196308982665206e-07,1,16-46672299-A-T
+VPS35,V415G,415,α-solenoid (retromer cargo recognition),False,,PENDING,0.74,29.1,0.791,0.02,Uncertain significance,1.8591461313e-06,3,16-46672389-A-C
+VPS35,G693V,693,α-solenoid (retromer cargo recognition),False,,PENDING,0.738,25.8,0.999,0.0,,6.1956256404728e-07,1,16-46661851-C-A
+VPS35,L655P,655,α-solenoid (retromer cargo recognition),False,,PENDING,0.736,29.9,0.993,0.0,,6.194904071910447e-07,1,16-46662346-A-G
+VPS35,I560T,560,α-solenoid (retromer cargo recognition),False,,PENDING,0.736,27.5,0.999,0.0,not provided,4.9564390958e-06,8,16-46663131-A-G
+VPS35,I560S,560,α-solenoid (retromer cargo recognition),False,,PENDING,0.732,29.4,0.999,0.0,,6.195095962036452e-07,1,16-46663131-A-C
+VPS35,D712H,712,α-solenoid (retromer cargo recognition),False,,PENDING,0.73,27.6,0.994,0.0,,6.195479777954005e-07,1,16-46661795-C-G
+VPS35,M342R,342,α-solenoid (retromer cargo recognition),False,,PENDING,0.73,28.5,0.966,0.0,,6.199320554467231e-07,1,16-46674449-A-C
+VPS35,A703P,703,α-solenoid (retromer cargo recognition),False,,PENDING,0.726,26.6,0.894,0.0,,6.195779187386385e-07,1,16-46661822-C-G
+VPS35,C265Y,265,α-solenoid (retromer cargo recognition),False,,PENDING,0.725,27.5,0.994,0.0,,6.197914277887206e-07,1,16-46677325-C-T
+VPS35,V293G,293,α-solenoid (retromer cargo recognition),False,,PENDING,0.721,28.1,0.996,0.0,,2.4806170783e-06,4,16-46676619-A-C
+VPS35,G521R,521,α-solenoid (retromer cargo recognition),False,,PENDING,0.717,28.4,,,,6.195633317637729e-07,1,16-46669016-C-T
+VPS35,C286R,286,α-solenoid (retromer cargo recognition),False,,PENDING,0.711,28.5,0.996,0.0,,6.198436754250578e-07,1,16-46676641-A-G
+VPS35,K61T,61,α-solenoid (retromer cargo recognition),False,,PENDING,0.709,28.3,1.0,0.0,,6.200450648753152e-07,1,16-46682096-T-G
+VPS35,Q351P,351,α-solenoid (retromer cargo recognition),False,,PENDING,0.707,25.2,0.98,0.2,,6.196961753591449e-07,1,16-46674422-T-G
+VPS35,V220A,220,α-solenoid (retromer cargo recognition),False,,PENDING,0.704,27.0,0.625,0.0,,6.195272511451961e-07,1,16-46679004-A-G
+VPS35,R138C,138,α-solenoid (retromer cargo recognition),False,,PENDING,0.704,31.0,0.937,0.03,,1.8588005531e-06,3,16-46680765-G-A
+VPS35,Q566P,566,α-solenoid (retromer cargo recognition),False,,PENDING,0.702,27.4,0.869,0.02,,2.4780015413e-06,4,16-46663113-T-G
+VPS35,I451T,451,α-solenoid (retromer cargo recognition),False,,PENDING,0.702,27.2,0.524,0.01,,6.196831188403498e-07,1,16-46672281-A-G
+VPS35,R54W,54,α-solenoid (retromer cargo recognition),False,,PENDING,0.702,29.3,0.984,0.01,,9.9167857713e-06,16,16-46682118-G-A
+VPS35,E600K,600,α-solenoid (retromer cargo recognition),False,,PENDING,0.699,27.8,,,,6.195449070930457e-07,1,16-46663012-C-T
+VPS35,R226C,226,α-solenoid (retromer cargo recognition),False,,PENDING,0.697,32.0,1.0,0.0,,1.2390990263e-06,2,16-46678987-G-A
+VPS35,Y80C,80,α-solenoid (retromer cargo recognition),False,,PENDING,0.689,29.1,0.968,0.0,,1.8594272963e-06,3,16-46681461-T-C
+VPS35,A258V,258,α-solenoid (retromer cargo recognition),False,,PENDING,0.683,29.1,0.982,0.0,,6.195994165851893e-07,1,16-46677346-G-A
+VPS35,T113I,113,α-solenoid (retromer cargo recognition),False,,PENDING,0.678,28.6,0.95,0.0,,2.4786065274e-06,4,16-46680839-G-A
+VPS35,I632T,632,α-solenoid (retromer cargo recognition),False,,PENDING,0.676,22.9,0.184,0.11,Uncertain significance,1.2390744609e-06,2,16-46662415-A-G
+VPS35,A603V,603,α-solenoid (retromer cargo recognition),False,,PENDING,0.674,24.6,0.879,0.1,,6.195111313760086e-07,1,16-46663002-G-A
+VPS35,D346Y,346,α-solenoid (retromer cargo recognition),False,,PENDING,0.673,28.8,0.997,0.0,,6.198490543582827e-07,1,16-46674438-C-A
+VPS35,H675Y,675,α-solenoid (retromer cargo recognition),False,,PENDING,0.672,28.0,0.96,0.0,,1.8586162973e-06,3,16-46662287-G-A
+VPS35,R226H,226,α-solenoid (retromer cargo recognition),False,,PENDING,0.671,27.5,1.0,0.0,,6.195310893091237e-07,1,16-46678986-C-T
+VPS35,L227F,227,α-solenoid (retromer cargo recognition),False,,PENDING,0.668,27.9,0.964,0.0,,6.195333922303078e-07,1,16-46678984-G-A
+VPS35,P664L,664,α-solenoid (retromer cargo recognition),False,,PENDING,0.665,31.0,0.996,0.0,,6.195111313760086e-07,1,16-46662319-G-A
+VPS35,Y731S,731,α-solenoid (retromer cargo recognition),False,,PENDING,0.664,25.8,0.977,0.06,,6.20580689763025e-07,1,16-46661737-T-G
+VPS35,S47F,47,α-solenoid (retromer cargo recognition),False,,PENDING,0.659,32.0,0.872,0.0,,1.859208349e-06,3,16-46682138-G-A
+VPS35,Q155R,155,α-solenoid (retromer cargo recognition),False,,PENDING,0.658,24.4,,,,6.196247552482217e-07,1,16-46680713-T-C
+VPS35,P271L,271,α-solenoid (retromer cargo recognition),False,,PENDING,0.654,29.2,0.918,0.0,,6.217096019317761e-07,1,16-46676685-G-A
+VPS35,D665H,665,α-solenoid (retromer cargo recognition),False,,PENDING,0.651,24.2,0.998,0.17,,6.195218777955924e-07,1,16-46662317-C-G
+VPS35,A513E,513,α-solenoid (retromer cargo recognition),False,,PENDING,0.646,28.1,0.515,0.02,Uncertain significance,1.2390959555e-06,2,16-46669039-G-T
+VPS35,G520D,520,α-solenoid (retromer cargo recognition),False,,PENDING,0.645,24.6,,,,6.195740799944486e-07,1,16-46669018-C-T
+VPS35,T651I,651,α-solenoid (retromer cargo recognition),False,,PENDING,0.643,27.4,0.966,0.03,,6.19493477353177e-07,1,16-46662358-G-A
+VPS35,M49T,49,α-solenoid (retromer cargo recognition),False,,PENDING,0.643,25.3,0.757,0.0,,6.197069281995159e-07,1,16-46682132-A-G
+VPS35,C653Y,653,α-solenoid (retromer cargo recognition),False,,PENDING,0.642,26.8,0.951,0.0,,6.19498850210134e-07,1,16-46662352-C-T
+VPS35,R158G,158,α-solenoid (retromer cargo recognition),False,,PENDING,0.641,25.1,0.975,0.01,,6.195817575303966e-07,1,16-46680705-T-C
+VPS35,S349F,349,α-solenoid (retromer cargo recognition),False,,PENDING,0.638,31.0,0.963,0.0,,6.197361163616532e-07,1,16-46674428-G-A
+VPS35,T113A,113,α-solenoid (retromer cargo recognition),False,,PENDING,0.637,26.2,0.628,0.0,,6.196316661523724e-07,1,16-46680840-T-C
+VPS35,D128G,128,α-solenoid (retromer cargo recognition),False,,PENDING,0.635,25.4,0.336,0.01,,6.195564223838301e-07,1,16-46680794-T-C
+VPS35,P530T,530,α-solenoid (retromer cargo recognition),False,,PENDING,0.634,26.4,0.994,0.02,,6.195594932003346e-07,1,16-46668989-G-T
+VPS35,D35H,35,α-solenoid (retromer cargo recognition),False,,PENDING,0.634,33.0,,,,6.210470356182896e-07,1,16-46682175-C-G
+VPS35,D407G,407,α-solenoid (retromer cargo recognition),False,,PENDING,0.631,28.5,0.92,0.02,,6.19728434999783e-07,1,16-46672413-T-C
+VPS35,S679F,679,α-solenoid (retromer cargo recognition),False,,PENDING,0.63,30.0,1.0,0.0,,6.195372304703279e-07,1,16-46662274-G-A
+VPS35,H142Q,142,α-solenoid (retromer cargo recognition),False,,PENDING,0.63,24.5,1.0,0.01,,6.195326245880108e-07,1,16-46680751-A-T
+VPS35,D483Y,483,α-solenoid (retromer cargo recognition),False,,PENDING,0.629,28.6,0.992,0.0,Uncertain significance,1.8587429693e-06,3,16-46671782-C-A
+VPS35,A626P,626,α-solenoid (retromer cargo recognition),False,,PENDING,0.626,24.8,0.986,0.07,,6.195026880221633e-07,1,16-46662434-C-G
+VPS35,H675R,675,α-solenoid (retromer cargo recognition),False,,PENDING,0.625,25.8,0.796,0.0,,6.1951957496001e-07,1,16-46662286-T-C
+VPS35,T629I,629,α-solenoid (retromer cargo recognition),False,,PENDING,0.623,24.3,0.594,0.1,,1.2389915599e-06,2,16-46662424-G-A
+VPS35,D616N,616,α-solenoid (retromer cargo recognition),False,,PENDING,0.621,31.0,0.955,0.0,,6.195410687579069e-07,1,16-46662464-C-T
+VPS35,L94V,94,α-solenoid (retromer cargo recognition),False,,PENDING,0.621,26.7,1.0,0.0,Uncertain significance,6.196739028053877e-07,1,16-46681420-G-C
+VPS35,C286S,286,α-solenoid (retromer cargo recognition),False,,PENDING,0.618,25.8,0.979,0.0,,6.198521280763261e-07,1,16-46676640-C-G
+VPS35,L715P,715,α-solenoid (retromer cargo recognition),False,,PENDING,0.617,28.2,0.742,0.0,,6.195479777954005e-07,1,16-46661785-A-G
+VPS35,W678C,678,α-solenoid (retromer cargo recognition),False,,PENDING,0.617,29.2,1.0,0.0,,6.195341598745072e-07,1,16-46662276-C-A
+VPS35,V140M,140,α-solenoid (retromer cargo recognition),False,,PENDING,0.616,23.8,0.393,0.0,,1.8586761764e-06,3,16-46680759-C-T
+VPS35,R54Q,54,α-solenoid (retromer cargo recognition),False,,PENDING,0.613,28.2,0.864,0.0,Uncertain significance,3.7191634857e-06,6,16-46682117-C-T
+VPS35,R138H,138,α-solenoid (retromer cargo recognition),False,,PENDING,0.611,27.2,0.937,0.01,Uncertain significance,1.8587360594e-06,3,16-46680764-C-T
+VPS35,Y727C,727,α-solenoid (retromer cargo recognition),False,,PENDING,0.609,28.3,1.0,0.01,,6.202181183078465e-07,1,16-46661749-T-C
+VPS35,H769R,769,α-solenoid (retromer cargo recognition),False,,PENDING,0.608,26.3,0.968,0.0,,6.195579577882773e-07,1,16-46660557-T-C
+VPS35,C156R,156,α-solenoid (retromer cargo recognition),False,,PENDING,0.608,24.5,0.661,0.23,,6.195748477394811e-07,1,16-46680711-A-G
+VPS35,F325L,325,α-solenoid (retromer cargo recognition),False,,PENDING,0.605,25.2,1.0,0.0,,6.200589055960316e-07,1,16-46674600-A-C
+VPS35,R365G,365,α-solenoid (retromer cargo recognition),False,,PENDING,0.604,29.6,0.842,0.0,,6.1960479127993e-07,1,16-46674381-G-C
+VPS35,M30I,30,α-solenoid (retromer cargo recognition),False,,PENDING,0.6,27.1,0.501,0.0,,6.196931031875774e-07,1,16-46683520-C-T
+VPS35,Q506K,506,α-solenoid (retromer cargo recognition),False,,PENDING,0.598,27.7,0.997,0.01,,1.239069855e-06,2,16-46671713-G-T
+VPS35,A703V,703,α-solenoid (retromer cargo recognition),False,,PENDING,0.597,27.8,0.521,0.0,,6.195449070930457e-07,1,16-46661821-G-A
+VPS35,C361G,361,α-solenoid (retromer cargo recognition),False,,PENDING,0.596,32.0,0.988,0.0,,1.8587176335e-06,3,16-46674393-A-C
+VPS35,L383P,383,α-solenoid (retromer cargo recognition),False,,PENDING,0.595,25.3,0.878,0.23,,1.8586393273e-06,3,16-46674326-A-G
+VPS35,R365C,365,α-solenoid (retromer cargo recognition),False,,PENDING,0.588,32.0,0.976,0.0,,7.4358011518e-06,12,16-46674381-G-A
+VPS35,P363S,363,α-solenoid (retromer cargo recognition),False,,PENDING,0.58,24.3,0.389,0.01,,1.2392879051e-06,2,16-46674387-G-A
+VPS35,T634A,634,α-solenoid (retromer cargo recognition),False,,PENDING,0.579,24.2,0.858,0.26,Uncertain significance,1.2389900248e-06,2,16-46662410-T-C
+VPS35,T739R,739,α-solenoid (retromer cargo recognition),False,,PENDING,0.578,26.3,0.735,0.0,,6.198797929105588e-07,1,16-46660647-G-C
+VPS35,C33Y,33,α-solenoid (retromer cargo recognition),False,,PENDING,0.578,24.7,0.804,0.07,,6.198244657113105e-07,1,16-46683512-C-T
+VPS35,R524Q,524,α-solenoid (retromer cargo recognition),False,,PENDING,0.575,31.0,1.0,0.01,,4.3371582938e-06,7,16-46669006-C-T
+VPS35,S714F,714,α-solenoid (retromer cargo recognition),False,,PENDING,0.574,24.4,0.921,0.69,,1.2391942263e-06,2,16-46661788-G-A
+VPS35,R526C,526,α-solenoid (retromer cargo recognition),False,,PENDING,0.573,26.7,0.058,0.04,Uncertain significance,3.34571661532e-05,54,16-46669001-G-A
+VPS35,Q506E,506,α-solenoid (retromer cargo recognition),False,,PENDING,0.572,26.4,0.951,0.0,,3.7172095651e-06,6,16-46671713-G-C
+VPS35,R514G,514,α-solenoid (retromer cargo recognition),False,,PENDING,0.57,27.8,0.993,0.01,,9.2941985612e-06,15,16-46669037-G-C
+VPS35,T55A,55,α-solenoid (retromer cargo recognition),False,,PENDING,0.568,27.4,0.625,0.0,,1.2395213959e-06,2,16-46682115-T-C
+VPS35,R493C,493,α-solenoid (retromer cargo recognition),False,,PENDING,0.564,25.8,0.997,0.0,Uncertain significance,9.9134309641e-06,16,16-46671752-G-A
+VPS35,I355T,355,α-solenoid (retromer cargo recognition),False,,PENDING,0.564,23.7,,,,6.196846548728283e-07,1,16-46674410-A-G
+VPS35,L276F,276,α-solenoid (retromer cargo recognition),False,,PENDING,0.555,28.1,0.979,0.0,,3.0998409161e-06,5,16-46676671-G-A
+VPS35,P664H,664,α-solenoid (retromer cargo recognition),False,,PENDING,0.554,29.3,0.998,0.03,,6.195111313760086e-07,1,16-46662319-G-T
+VPS35,H599D,599,α-solenoid (retromer cargo recognition),False,,PENDING,0.554,26.3,0.506,0.04,Uncertain significance,3.7170299443e-06,6,16-46663015-G-C
+VPS35,H565Y,565,α-solenoid (retromer cargo recognition),False,,PENDING,0.554,26.9,0.973,0.0,,1.2391143801e-06,2,16-46663117-G-A
+VPS35,V295M,295,α-solenoid (retromer cargo recognition),False,,PENDING,0.553,24.2,0.965,0.09,Uncertain significance,6.2031584001e-06,10,16-46676614-C-T
+VPS35,A703T,703,α-solenoid (retromer cargo recognition),False,,PENDING,0.549,26.0,0.485,0.0,,6.195779187386385e-07,1,16-46661822-C-T
+VPS35,R493H,493,α-solenoid (retromer cargo recognition),False,,PENDING,0.547,27.8,0.982,0.0,,5.5762703673e-06,9,16-46671751-C-T
+VPS35,Q506R,506,α-solenoid (retromer cargo recognition),False,,PENDING,0.542,32.0,0.999,0.0,,6.195180397457993e-07,1,16-46671712-T-C
+VPS35,Q745L,745,α-solenoid (retromer cargo recognition),False,,PENDING,0.539,24.8,0.931,0.11,,6.195717767707671e-07,1,16-46660629-T-A
+VPS35,G793V,793,α-solenoid (retromer cargo recognition),False,,PENDING,0.537,25.6,0.669,0.0,,3.0981122582e-06,5,16-46660485-C-A
+VPS35,D326V,326,α-solenoid (retromer cargo recognition),False,,PENDING,0.536,29.7,0.966,0.02,Uncertain significance,2.4816266566e-06,4,16-46674598-T-A
+VPS35,G102A,102,α-solenoid (retromer cargo recognition),False,,PENDING,0.536,26.5,0.966,0.04,,6.196938712276136e-07,1,16-46681395-C-G
+VPS35,D17V,17,α-solenoid (retromer cargo recognition),False,,PENDING,0.528,31.0,0.642,0.01,Uncertain significance,6.195541192914283e-07,1,16-46683560-T-A
+VPS35,F677L,677,α-solenoid (retromer cargo recognition),False,,PENDING,0.527,25.7,0.986,0.03,,1.8585932679e-06,3,16-46662279-G-C
+VPS35,T222I,222,α-solenoid (retromer cargo recognition),False,,PENDING,0.525,28.3,0.918,0.0,,6.195203425699686e-07,1,16-46678998-G-A
+VPS35,R726S,726,α-solenoid (retromer cargo recognition),False,,PENDING,0.524,23.3,,,,6.2032430554694e-07,1,16-46661751-T-A
+VPS35,R726S,726,α-solenoid (retromer cargo recognition),False,,PENDING,0.524,23.1,,,,6.2032430554694e-07,1,16-46661751-T-G
+VPS35,R209T,209,α-solenoid (retromer cargo recognition),False,,PENDING,0.521,23.9,0.168,0.0,,1.858590965e-06,3,16-46679037-C-G
+VPS35,D470G,470,α-solenoid (retromer cargo recognition),False,,PENDING,0.52,32.0,0.979,0.05,,6.197414934282612e-07,1,16-46671820-T-C
+VPS35,D736Y,736,α-solenoid (retromer cargo recognition),False,,PENDING,0.516,28.6,0.878,0.0,,6.220584411464289e-07,1,16-46661723-C-A
+VPS35,H565R,565,α-solenoid (retromer cargo recognition),False,,PENDING,0.512,22.5,0.159,0.26,,6.195049907322053e-07,1,16-46663116-T-C
+VPS35,F282V,282,α-solenoid (retromer cargo recognition),False,,PENDING,0.51,24.6,0.41,0.02,,6.197660754924662e-07,1,16-46676653-A-C
+VPS35,A588G,588,α-solenoid (retromer cargo recognition),False,,PENDING,0.509,25.0,0.99,0.28,,1.8584942479e-06,3,16-46663047-G-C
+VPS35,N356Y,356,α-solenoid (retromer cargo recognition),False,,PENDING,0.509,27.3,0.73,0.0,,6.196239873794987e-07,1,16-46674408-T-A
+VPS35,K296E,296,α-solenoid (retromer cargo recognition),False,,PENDING,0.501,28.0,0.959,0.01,,2.54395457117e-05,41,16-46676611-T-C
+VPS35,D550V,550,α-solenoid (retromer cargo recognition),False,,PENDING,0.499,32.0,1.0,0.03,,1.2397226988e-06,2,16-46663161-T-A
+VPS35,H142N,142,α-solenoid (retromer cargo recognition),False,,PENDING,0.499,27.1,1.0,0.01,,6.195963453729165e-07,1,16-46680753-G-T
+VPS35,R312P,312,α-solenoid (retromer cargo recognition),False,,PENDING,0.497,29.4,0.953,0.0,,6.216647685169068e-07,1,16-46674640-C-G
+VPS35,I495F,495,α-solenoid (retromer cargo recognition),False,,PENDING,0.496,26.9,0.799,0.0,,9.2934039136e-06,15,16-46671746-T-A
+VPS35,I468T,468,α-solenoid (retromer cargo recognition),False,,PENDING,0.496,26.4,0.608,0.04,,2.35552861161e-05,38,16-46671826-A-G
+VPS35,P423L,423,α-solenoid (retromer cargo recognition),False,,PENDING,0.496,27.1,0.678,0.05,Conflicting classifications of pathogenicity,1.61140977282e-05,26,16-46672365-G-A
+VPS35,I70F,70,α-solenoid (retromer cargo recognition),False,,PENDING,0.495,26.2,0.888,0.0,,6.201050457947577e-07,1,16-46681492-T-A
+VPS35,V348A,348,α-solenoid (retromer cargo recognition),False,,PENDING,0.493,25.0,0.876,0.05,,1.8591760875e-06,3,16-46674431-A-G
+VPS35,L796H,796,α-solenoid (retromer cargo recognition),False,,PENDING,0.492,27.2,0.751,0.0,,6.196401130223566e-07,1,16-46660476-A-T
+VPS35,V250A,250,α-solenoid (retromer cargo recognition),False,,PENDING,0.491,22.9,0.04,0.07,,1.8588212842e-06,3,16-46677370-A-G
+VPS35,D502G,502,α-solenoid (retromer cargo recognition),False,,PENDING,0.49,25.2,0.234,0.03,,6.195287864050603e-07,1,16-46671724-T-C
+VPS35,F584S,584,α-solenoid (retromer cargo recognition),False,,PENDING,0.486,30.0,0.976,0.0,,6.19491942268307e-07,1,16-46663059-A-G
+VPS35,N443D,443,α-solenoid (retromer cargo recognition),False,,PENDING,0.486,24.7,0.803,0.09,Uncertain significance,9.9149421896e-06,16,16-46672306-T-C
+VPS35,S465Y,465,α-solenoid (retromer cargo recognition),False,,PENDING,0.482,27.8,,,,6.199958584276657e-07,1,16-46671835-G-T
+VPS35,L306F,306,α-solenoid (retromer cargo recognition),False,,PENDING,0.478,25.3,1.0,0.0,,1.2634845387e-06,2,16-46674657-T-A
+VPS35,C640G,640,α-solenoid (retromer cargo recognition),False,,PENDING,0.477,24.8,0.986,0.3,,1.2389854196e-06,2,16-46662392-A-C
+VPS35,T449I,449,α-solenoid (retromer cargo recognition),False,,PENDING,0.477,25.0,,,,1.239506032e-06,2,16-46672287-G-A
+VPS35,Q155H,155,α-solenoid (retromer cargo recognition),False,,PENDING,0.472,22.8,0.938,0.05,,6.195909708247003e-07,1,16-46680712-C-G
+VPS35,M68V,68,α-solenoid (retromer cargo recognition),False,,PENDING,0.472,22.5,0.156,0.09,,6.202035011728048e-07,1,16-46681498-T-C
+VPS35,N645D,645,α-solenoid (retromer cargo recognition),False,,PENDING,0.468,27.4,0.988,0.02,,6.194942448984649e-07,1,16-46662377-T-C
+VPS35,I327T,327,α-solenoid (retromer cargo recognition),False,,PENDING,0.467,26.7,0.909,0.04,,6.200412203403282e-07,1,16-46674595-A-G
+VPS35,R778C,778,α-solenoid (retromer cargo recognition),False,,PENDING,0.463,32.0,0.921,0.0,,1.42513693707e-05,23,16-46660531-G-A
+VPS35,R400I,400,α-solenoid (retromer cargo recognition),False,,PENDING,0.463,25.6,,,,6.199474284580667e-07,1,16-46672434-C-A
+VPS35,H290Y,290,α-solenoid (retromer cargo recognition),False,,PENDING,0.463,24.4,0.418,0.04,,3.1001445907e-06,5,16-46676629-G-A
+VPS35,R751G,751,α-solenoid (retromer cargo recognition),False,,PENDING,0.462,24.5,0.566,0.03,,6.196063269241255e-07,1,16-46660612-G-C
+VPS35,D364G,364,α-solenoid (retromer cargo recognition),False,,PENDING,0.46,28.5,0.845,0.01,,6.195671703747762e-07,1,16-46674383-T-C
+VPS35,S125F,125,α-solenoid (retromer cargo recognition),False,,PENDING,0.459,25.1,0.398,0.01,,6.196024878279092e-07,1,16-46680803-G-A
+VPS35,V738L,738,α-solenoid (retromer cargo recognition),False,,PENDING,0.457,29.2,0.388,0.03,,6.199658770781256e-07,1,16-46660651-C-G
+VPS35,R668Q,668,α-solenoid (retromer cargo recognition),False,,PENDING,0.457,29.2,0.982,0.01,,1.8585518164e-06,3,16-46662307-C-T
+VPS35,D502Y,502,α-solenoid (retromer cargo recognition),False,,PENDING,0.455,26.5,0.878,0.0,,6.195364628185191e-07,1,16-46671725-C-A
+VPS35,E378G,378,α-solenoid (retromer cargo recognition),False,,PENDING,0.455,25.6,0.42,0.04,,1.2391573729e-06,2,16-46674341-T-C
+VPS35,M342V,342,α-solenoid (retromer cargo recognition),False,,PENDING,0.455,25.3,0.669,0.0,,6.199497344755287e-07,1,16-46674450-T-C
+VPS35,T601I,601,α-solenoid (retromer cargo recognition),False,,PENDING,0.454,26.4,0.816,0.01,Uncertain significance,1.2390023057e-06,2,16-46663008-G-A
+VPS35,K38T,38,α-solenoid (retromer cargo recognition),False,,PENDING,0.454,26.8,0.568,0.01,,6.199105345116592e-07,1,16-46682165-T-G
+VPS35,L655F,655,α-solenoid (retromer cargo recognition),False,,PENDING,0.453,26.1,0.97,0.02,,6.195057583060235e-07,1,16-46662347-G-A
+VPS35,T634S,634,α-solenoid (retromer cargo recognition),False,,PENDING,0.452,24.2,0.701,0.07,,6.195019204559534e-07,1,16-46662409-G-C
+VPS35,D504Y,504,α-solenoid (retromer cargo recognition),False,,PENDING,0.45,28.1,1.0,0.0,,6.19525715892941e-07,1,16-46671719-C-A
+VPS35,L774M,774,α-solenoid (retromer cargo recognition),False,,PENDING,0.443,22.8,0.795,0.02,Conflicting classifications of pathogenicity,6.38191353312e-05,103,16-46660543-G-T
+VPS35,R526P,526,α-solenoid (retromer cargo recognition),False,,PENDING,0.438,24.8,0.042,0.03,,6.195387657796524e-07,1,16-46669000-C-G
+VPS35,S71F,71,α-solenoid (retromer cargo recognition),False,,PENDING,0.437,24.2,0.765,0.96,,6.200604434920316e-07,1,16-46681488-G-A
+VPS35,C438Y,438,α-solenoid (retromer cargo recognition),False,,PENDING,0.436,20.3,0.275,1.0,Uncertain significance,1.73516004372e-05,28,16-46672320-C-T
+VPS35,M49V,49,α-solenoid (retromer cargo recognition),False,,PENDING,0.434,23.4,0.249,0.0,,6.197153771215956e-07,1,16-46682133-T-C
+VPS35,R526H,526,α-solenoid (retromer cargo recognition),False,,PENDING,0.433,27.9,0.739,0.01,,4.3367713604e-06,7,16-46669000-C-T
+VPS35,Q741P,741,α-solenoid (retromer cargo recognition),False,,PENDING,0.43,24.6,0.435,0.04,Uncertain significance,1.2393570215e-06,2,16-46660641-T-G
+VPS35,E207G,207,α-solenoid (retromer cargo recognition),False,,PENDING,0.429,24.8,0.003,0.0,,6.195188073519536e-07,1,16-46679043-T-C
+VPS35,G693A,693,α-solenoid (retromer cargo recognition),False,,PENDING,0.428,25.1,0.853,0.05,,4.337255038e-06,7,16-46661851-C-G
+VPS35,R514Q,514,α-solenoid (retromer cargo recognition),False,,PENDING,0.428,31.0,0.773,0.02,Uncertain significance,6.195564223838301e-07,1,16-46669036-C-T
+VPS35,Y729S,729,α-solenoid (retromer cargo recognition),False,,PENDING,0.427,27.2,0.97,0.03,,1.2409426696e-06,2,16-46661743-T-G
+VPS35,G245V,245,α-solenoid (retromer cargo recognition),False,,PENDING,0.427,24.6,0.983,0.06,,2.4788338574e-06,4,16-46677385-C-A
+VPS35,T773A,773,α-solenoid (retromer cargo recognition),False,,PENDING,0.424,23.9,0.06,0.04,,6.195556546844603e-07,1,16-46660546-T-C
+VPS35,R312C,312,α-solenoid (retromer cargo recognition),False,,PENDING,0.423,24.9,0.133,0.0,Uncertain significance,1.05609872162e-05,17,16-46674641-G-A
+VPS35,N645S,645,α-solenoid (retromer cargo recognition),False,,PENDING,0.422,24.0,0.719,0.05,,1.238993095e-06,2,16-46662376-T-C
+VPS35,M68L,68,α-solenoid (retromer cargo recognition),False,,PENDING,0.422,25.6,0.592,0.01,,1.2404070023e-06,2,16-46681498-T-A
+VPS35,M711V,711,α-solenoid (retromer cargo recognition),False,,PENDING,0.421,23.6,0.489,0.06,,6.195134341488195e-07,1,16-46661798-T-C
+VPS35,S465C,465,α-solenoid (retromer cargo recognition),False,,PENDING,0.42,28.4,0.784,0.03,Uncertain significance,8.0599461595e-06,13,16-46671835-G-C
+VPS35,V464A,464,α-solenoid (retromer cargo recognition),False,,PENDING,0.42,22.9,0.034,0.12,Uncertain significance,1.2398979316e-06,2,16-46671838-A-G
+VPS35,Q745H,745,α-solenoid (retromer cargo recognition),False,,PENDING,0.419,22.2,0.976,0.1,,6.196255231188479e-07,1,16-46660628-C-G
+VPS35,S500P,500,α-solenoid (retromer cargo recognition),False,,PENDING,0.419,24.0,0.92,0.06,,6.194973150986364e-07,1,16-46671731-A-G
+VPS35,Y729C,729,α-solenoid (retromer cargo recognition),False,,PENDING,0.416,23.1,0.034,0.08,,1.2409426696e-06,2,16-46661743-T-C
+VPS35,R312L,312,α-solenoid (retromer cargo recognition),False,,PENDING,0.415,27.8,0.814,0.0,Uncertain significance,4.9733181481e-06,8,16-46674640-C-A
+VPS35,Q566R,566,α-solenoid (retromer cargo recognition),False,,PENDING,0.414,24.6,0.767,0.06,,6.195456747657807e-07,1,16-46663113-T-C
+VPS35,K239T,239,α-solenoid (retromer cargo recognition),False,,PENDING,0.414,22.8,,,,6.195748477394811e-07,1,16-46678947-T-G
+VPS35,P503T,503,α-solenoid (retromer cargo recognition),False,,PENDING,0.413,21.8,0.292,0.89,,6.195349275206088e-07,1,16-46671722-G-T
+VPS35,D473H,473,α-solenoid (retromer cargo recognition),False,,PENDING,0.413,26.5,0.975,0.02,,6.196907990788916e-07,1,16-46671812-C-G
+VPS35,P316R,316,α-solenoid (retromer cargo recognition),False,,PENDING,0.413,23.2,0.408,0.19,,6.2084345308e-06,10,16-46674628-G-C
+VPS35,V98I,98,α-solenoid (retromer cargo recognition),False,,PENDING,0.406,25.1,0.606,0.02,,1.2393938868e-06,2,16-46681408-C-T
+VPS35,M40V,40,α-solenoid (retromer cargo recognition),False,,PENDING,0.405,23.5,0.098,0.0,,1.8594733971e-06,3,16-46682160-T-C
+VPS35,L661I,661,α-solenoid (retromer cargo recognition),False,,PENDING,0.404,27.0,0.905,0.01,,6.195126665559804e-07,1,16-46662329-G-T
+VPS35,R526S,526,α-solenoid (retromer cargo recognition),False,,PENDING,0.403,25.5,0.123,0.03,,6.195318569476161e-07,1,16-46669001-G-T
+VPS35,D665E,665,α-solenoid (retromer cargo recognition),False,,PENDING,0.402,21.4,0.943,0.01,,6.195241806482949e-07,1,16-46662315-A-T
+VPS35,L571F,571,α-solenoid (retromer cargo recognition),False,,PENDING,0.401,23.9,,,,6.195472101169581e-07,1,16-46663097-C-G
+VPS35,E554G,554,α-solenoid (retromer cargo recognition),False,,PENDING,0.4,29.8,0.686,0.02,,1.8588074634e-06,3,16-46663149-T-C
+VPS35,H202Y,202,α-solenoid (retromer cargo recognition),False,,PENDING,0.4,27.1,0.912,0.01,,6.19577150985995e-07,1,16-46679059-G-A
+VPS35,N708H,708,α-solenoid (retromer cargo recognition),False,,PENDING,0.399,24.4,0.869,0.06,Benign/Likely benign,0.0002273648108659,367,16-46661807-T-G
+VPS35,V717M,717,α-solenoid (retromer cargo recognition),False,,PENDING,0.397,26.5,0.981,0.0,,4.337104549e-06,7,16-46661780-C-T
+VPS35,Q718H,718,α-solenoid (retromer cargo recognition),False,,PENDING,0.395,23.0,0.484,0.02,,1.2392449032e-06,2,16-46661775-C-G
+VPS35,Y427C,427,α-solenoid (retromer cargo recognition),False,,PENDING,0.394,25.3,0.907,0.15,,6.196332019297856e-07,1,16-46672353-T-C
+VPS35,D346N,346,α-solenoid (retromer cargo recognition),False,,PENDING,0.394,27.3,0.811,0.02,,1.859547163e-06,3,16-46674438-C-T
+VPS35,M57L,57,α-solenoid (retromer cargo recognition),False,,PENDING,0.393,21.1,0.0,0.53,,5.5781505084e-06,9,16-46682109-T-A
+VPS35,S27L,27,α-solenoid (retromer cargo recognition),False,,PENDING,0.392,24.0,0.115,0.08,,1.30139906596e-05,21,16-46683530-G-A
+VPS35,L661V,661,α-solenoid (retromer cargo recognition),False,,PENDING,0.391,24.5,,,,6.195579577882773e-07,1,16-46662329-G-C
+VPS35,R89W,89,α-solenoid (retromer cargo recognition),False,,PENDING,0.386,29.2,0.907,0.0,Uncertain significance,1.8589917572e-06,3,16-46681435-T-A
+VPS35,G680C,680,α-solenoid (retromer cargo recognition),False,,PENDING,0.383,28.9,0.998,0.0,,1.2391742638e-06,2,16-46662272-C-A
+VPS35,R254S,254,α-solenoid (retromer cargo recognition),False,,PENDING,0.383,22.5,0.876,0.0,,2.4784160938e-06,4,16-46677357-C-G
+VPS35,A626V,626,α-solenoid (retromer cargo recognition),False,,PENDING,0.382,25.2,0.498,0.1,,6.195095962036452e-07,1,16-46662433-G-A
+VPS35,D502V,502,α-solenoid (retromer cargo recognition),False,,PENDING,0.38,23.4,0.015,0.11,,1.8585863592e-06,3,16-46671724-T-A
+VPS35,M57T,57,α-solenoid (retromer cargo recognition),False,,PENDING,0.379,19.4,0.0,0.8,,6.197683801609663e-07,1,16-46682108-A-G
+VPS35,Q506H,506,α-solenoid (retromer cargo recognition),False,,PENDING,0.378,22.5,0.503,0.08,,6.195226454112577e-07,1,16-46671711-C-A
+VPS35,M263I,263,α-solenoid (retromer cargo recognition),False,,PENDING,0.377,28.1,0.647,0.05,,6.196754387921782e-07,1,16-46677330-C-T
+VPS35,P531S,531,α-solenoid (retromer cargo recognition),False,,PENDING,0.376,27.1,0.841,0.04,,1.2390667844e-06,2,16-46668986-G-A
+VPS35,A513T,513,α-solenoid (retromer cargo recognition),False,,PENDING,0.376,24.2,0.486,0.22,,6.195479777954005e-07,1,16-46669040-C-T
+VPS35,H387N,387,α-solenoid (retromer cargo recognition),False,,PENDING,0.376,22.4,0.003,0.59,,6.195802220079852e-07,1,16-46674315-G-T
+VPS35,D486G,486,α-solenoid (retromer cargo recognition),False,,PENDING,0.372,28.0,0.419,0.0,,6.195318569476161e-07,1,16-46671772-T-C
+VPS35,P479L,479,α-solenoid (retromer cargo recognition),False,,PENDING,0.372,22.6,0.006,0.7,,6.195809897682395e-07,1,16-46671793-G-A
+VPS35,S437G,437,α-solenoid (retromer cargo recognition),False,,PENDING,0.368,23.2,0.345,0.07,,6.19658543356269e-07,1,16-46672324-T-C
+VPS35,Y729H,729,α-solenoid (retromer cargo recognition),False,,PENDING,0.367,24.6,0.176,0.03,,1.2410258319e-06,2,16-46661744-A-G
+VPS35,A535E,535,α-solenoid (retromer cargo recognition),False,,PENDING,0.367,23.0,0.091,0.32,,6.195349275206088e-07,1,16-46668973-G-T
+VPS35,R400T,400,α-solenoid (retromer cargo recognition),False,,PENDING,0.367,24.4,,,,6.199474284580667e-07,1,16-46672434-C-G
+VPS35,Q331H,331,α-solenoid (retromer cargo recognition),False,,PENDING,0.367,24.1,0.99,0.0,Uncertain significance,1.2409519093e-06,2,16-46674582-C-A
+VPS35,G315E,315,α-solenoid (retromer cargo recognition),False,,PENDING,0.367,24.2,0.826,0.14,,6.207293818528524e-07,1,16-46674631-C-T
+VPS35,P475S,475,α-solenoid (retromer cargo recognition),False,,PENDING,0.366,24.5,0.562,0.1,,1.2393094072e-06,2,16-46671806-G-A
+VPS35,F641L,641,α-solenoid (retromer cargo recognition),False,,PENDING,0.365,23.6,0.26,0.09,,6.195034555902752e-07,1,16-46662389-A-G
+VPS35,H387Y,387,α-solenoid (retromer cargo recognition),False,,PENDING,0.365,26.6,,,,6.196255231188479e-07,1,16-46674315-G-A
+VPS35,M342I,342,α-solenoid (retromer cargo recognition),False,,PENDING,0.365,25.7,0.755,0.02,,6.199997024001429e-07,1,16-46674448-C-T
+VPS35,R365H,365,α-solenoid (retromer cargo recognition),False,,PENDING,0.363,27.5,0.965,0.03,,1.30112975237e-05,21,16-46674380-C-T
+VPS35,M342I,342,α-solenoid (retromer cargo recognition),False,,PENDING,0.363,25.4,0.755,0.02,,4.960360519e-06,8,16-46674448-C-A
+VPS35,T390I,390,α-solenoid (retromer cargo recognition),False,,PENDING,0.362,23.4,0.124,0.35,,6.20315070430573e-07,1,16-46672464-G-A
+VPS35,K87T,87,α-solenoid (retromer cargo recognition),False,,PENDING,0.362,25.0,0.88,0.15,Uncertain significance,6.196746707978311e-07,1,16-46681440-T-G
+VPS35,Y430H,430,α-solenoid (retromer cargo recognition),False,,PENDING,0.36,28.0,0.992,0.05,,7.4355984231e-06,12,16-46672345-A-G
+VPS35,Y614F,614,α-solenoid (retromer cargo recognition),False,,PENDING,0.359,25.8,0.623,0.06,,6.195518162161492e-07,1,16-46662469-T-A
+VPS35,T466M,466,α-solenoid (retromer cargo recognition),False,,PENDING,0.358,25.1,0.759,0.07,,6.8196500155e-06,11,16-46671832-G-A
+VPS35,V293I,293,α-solenoid (retromer cargo recognition),False,,PENDING,0.357,25.2,0.953,0.0,,6.2012427290429e-07,1,16-46676620-C-T
+VPS35,H45Y,45,α-solenoid (retromer cargo recognition),False,,PENDING,0.357,22.7,0.2,0.38,,2.4793347449e-06,4,16-46682145-G-A
+VPS35,F282L,282,α-solenoid (retromer cargo recognition),False,,PENDING,0.355,23.4,0.286,0.15,,1.8594342113e-06,3,16-46676653-A-G
+VPS35,H646R,646,α-solenoid (retromer cargo recognition),False,,PENDING,0.354,25.2,0.738,0.03,,3.097409822e-06,5,16-46662373-T-C
+VPS35,S489I,489,α-solenoid (retromer cargo recognition),False,,PENDING,0.352,24.0,0.045,0.0,Uncertain significance,1.239069855e-06,2,16-46671763-C-A
+VPS35,L289V,289,α-solenoid (retromer cargo recognition),False,,PENDING,0.352,25.4,0.944,0.02,,6.199051545113598e-07,1,16-46676632-A-C
+VPS35,P755R,755,α-solenoid (retromer cargo recognition),False,,PENDING,0.351,24.7,,,,6.196593113106414e-07,1,16-46660599-G-C
+VPS35,A536G,536,α-solenoid (retromer cargo recognition),False,,PENDING,0.351,27.0,0.71,0.17,,6.195264835181174e-07,1,16-46668970-G-C
+VPS35,A19T,19,α-solenoid (retromer cargo recognition),False,,PENDING,0.35,24.5,0.321,0.03,,6.195571900851023e-07,1,16-46683555-C-T
+VPS35,A626G,626,α-solenoid (retromer cargo recognition),False,,PENDING,0.348,25.3,,,,6.195548869869931e-07,1,16-46662433-G-C
+VPS35,A69V,69,α-solenoid (retromer cargo recognition),False,,PENDING,0.346,25.2,0.438,0.03,,6.201796536420671e-07,1,16-46681494-G-A
+VPS35,Y76C,76,α-solenoid (retromer cargo recognition),False,,PENDING,0.344,23.5,0.025,0.07,,3.7195692738e-06,6,16-46681473-T-C
+VPS35,G693S,693,α-solenoid (retromer cargo recognition),False,,PENDING,0.34,23.9,0.656,0.23,Uncertain significance,1.8588120703e-06,3,16-46661852-C-T
+VPS35,S642I,642,α-solenoid (retromer cargo recognition),False,,PENDING,0.339,25.6,0.619,0.01,,1.2390898141e-06,2,16-46662385-C-A
+VPS35,L324F,324,α-solenoid (retromer cargo recognition),False,,PENDING,0.338,26.6,,,,6.20775621893018e-07,1,16-46674605-G-A
+VPS35,V696I,696,α-solenoid (retromer cargo recognition),False,,PENDING,0.333,25.6,0.823,0.03,,6.195226454112577e-07,1,16-46661843-C-T
+VPS35,A287V,287,α-solenoid (retromer cargo recognition),False,,PENDING,0.333,24.9,0.257,0.03,,6.198867095049709e-07,1,16-46676637-G-A
+VPS35,L133V,133,α-solenoid (retromer cargo recognition),False,,PENDING,0.333,24.3,0.8,0.0,,6.195571900851023e-07,1,16-46680780-A-C
+VPS35,A623V,623,α-solenoid (retromer cargo recognition),False,,PENDING,0.332,28.1,0.784,0.01,,6.195080610388902e-07,1,16-46662442-G-A
+VPS35,K555E,555,α-solenoid (retromer cargo recognition),False,,PENDING,0.332,24.7,0.553,0.28,,1.8586577517e-06,3,16-46663147-T-C
+VPS35,R499L,499,α-solenoid (retromer cargo recognition),False,,PENDING,0.332,13.3,0.001,0.19,,6.195226454112577e-07,1,16-46671733-C-A
+VPS35,V491M,491,α-solenoid (retromer cargo recognition),False,,PENDING,0.332,22.6,0.212,0.23,,1.2390483612e-06,2,16-46671758-C-T
+VPS35,I460M,460,α-solenoid (retromer cargo recognition),False,,PENDING,0.332,21.8,,,,6.201488853443935e-07,1,16-46671849-T-C
+VPS35,Q277R,277,α-solenoid (retromer cargo recognition),False,,PENDING,0.331,22.3,0.006,0.4,,6.198137087916855e-07,1,16-46676667-T-C
+VPS35,S569I,569,α-solenoid (retromer cargo recognition),False,,PENDING,0.328,24.2,0.331,0.02,,6.195088286203166e-07,1,16-46663104-C-A
+VPS35,R284W,284,α-solenoid (retromer cargo recognition),False,,PENDING,0.328,31.0,0.903,0.01,Uncertain significance,5.5790426362e-06,9,16-46676647-G-A
+VPS35,T173I,173,α-solenoid (retromer cargo recognition),False,,PENDING,0.325,23.3,0.381,0.15,,3.7275600882e-06,6,16-46679145-G-A
+VPS35,Q505H,505,α-solenoid (retromer cargo recognition),False,,PENDING,0.323,22.4,0.797,0.12,,6.195149693402042e-07,1,16-46671714-C-A
+VPS35,A358T,358,α-solenoid (retromer cargo recognition),False,,PENDING,0.323,25.6,0.975,0.05,,6.196854228919232e-07,1,16-46674402-C-T
+VPS35,A591S,591,α-solenoid (retromer cargo recognition),False,,PENDING,0.321,23.7,0.462,0.09,,1.2389669988e-06,2,16-46663039-C-A
+VPS35,D128N,128,α-solenoid (retromer cargo recognition),False,,PENDING,0.321,24.3,0.622,0.08,,6.196055591010762e-07,1,16-46680795-C-T
+VPS35,M49I,49,α-solenoid (retromer cargo recognition),False,,PENDING,0.321,23.7,,,,6.197960375199729e-07,1,16-46682131-C-T
+VPS35,Y430C,430,α-solenoid (retromer cargo recognition),False,,PENDING,0.32,27.8,0.992,0.0,,2.478757052e-06,4,16-46672344-T-C
+VPS35,H311Y,311,α-solenoid (retromer cargo recognition),False,,PENDING,0.32,22.6,0.173,0.72,,6.223255559234191e-07,1,16-46674644-G-A
+VPS35,E688G,688,α-solenoid (retromer cargo recognition),False,,PENDING,0.319,24.4,0.023,0.08,,6.195510485281946e-07,1,16-46662247-T-C
+VPS35,H75R,75,α-solenoid (retromer cargo recognition),False,,PENDING,0.319,19.2,0.0,1.0,,6.19896700413843e-07,1,16-46681476-T-C
+VPS35,D17G,17,α-solenoid (retromer cargo recognition),False,,PENDING,0.319,24.3,0.037,0.06,,6.195541192914283e-07,1,16-46683560-T-C
+VPS35,F494L,494,α-solenoid (retromer cargo recognition),False,,PENDING,0.317,20.3,0.006,1.0,,2.4782349019e-06,4,16-46671749-A-G
+VPS35,T763A,763,α-solenoid (retromer cargo recognition),False,,PENDING,0.316,21.8,0.006,0.67,,3.7175089715e-06,6,16-46660576-T-C
+VPS35,G595R,595,α-solenoid (retromer cargo recognition),False,,PENDING,0.316,22.7,0.015,0.25,,2.4781796283e-06,4,16-46663027-C-G
+VPS35,I176M,176,α-solenoid (retromer cargo recognition),False,,PENDING,0.314,21.4,0.78,0.05,,6.204528561306326e-07,1,16-46679135-G-C
+VPS35,M359I,359,α-solenoid (retromer cargo recognition),False,,PENDING,0.312,22.5,0.005,0.23,,1.8590032768e-06,3,16-46674397-C-T
+VPS35,T683K,683,α-solenoid (retromer cargo recognition),False,,PENDING,0.31,22.2,0.0,0.92,,6.195617963326898e-07,1,16-46662262-G-T
+VPS35,A307T,307,α-solenoid (retromer cargo recognition),False,,PENDING,0.31,25.8,0.822,0.02,,1.2574187707e-06,2,16-46674656-C-T
+VPS35,Q741L,741,α-solenoid (retromer cargo recognition),False,,PENDING,0.309,23.4,,,,6.197238262740592e-07,1,16-46660641-T-A
+VPS35,P472S,472,α-solenoid (retromer cargo recognition),False,,PENDING,0.309,22.4,0.031,0.67,,6.197261306283528e-07,1,16-46671815-G-A
+VPS35,T82R,82,α-solenoid (retromer cargo recognition),False,,PENDING,0.309,22.6,0.368,0.45,,6.197729895493878e-07,1,16-46681455-G-C
+VPS35,I766M,766,α-solenoid (retromer cargo recognition),False,,PENDING,0.308,23.8,0.969,0.01,,6.195756154864164e-07,1,16-46660565-A-C
+VPS35,Q709H,709,α-solenoid (retromer cargo recognition),False,,PENDING,0.308,18.8,0.209,0.01,,6.195318569476161e-07,1,16-46661802-C-G
+VPS35,P479S,479,α-solenoid (retromer cargo recognition),False,,PENDING,0.308,22.4,0.08,0.55,,6.196201480644306e-07,1,16-46671794-G-A
+VPS35,T414A,414,α-solenoid (retromer cargo recognition),False,,PENDING,0.307,24.0,0.287,0.01,,6.196385772106846e-07,1,16-46672393-T-C
+VPS35,I355M,355,α-solenoid (retromer cargo recognition),False,,PENDING,0.307,22.4,0.793,0.11,,6.196332019297856e-07,1,16-46674409-A-C
+VPS35,Q474E,474,α-solenoid (retromer cargo recognition),False,,PENDING,0.306,24.0,0.814,0.11,Conflicting classifications of pathogenicity,0.0001047343651424,169,16-46671809-G-C
+VPS35,F596I,596,α-solenoid (retromer cargo recognition),False,,PENDING,0.305,25.4,0.857,0.06,,6.194965475457405e-07,1,16-46663024-A-T
+VPS35,S62R,62,α-solenoid (retromer cargo recognition),False,,PENDING,0.303,23.0,0.933,0.28,,1.2405993583e-06,2,16-46682092-A-T
+VPS35,A19G,19,α-solenoid (retromer cargo recognition),False,,PENDING,0.303,27.5,0.707,0.01,,1.2392495104e-06,2,16-46683554-G-C
+VPS35,R89G,89,α-solenoid (retromer cargo recognition),False,,PENDING,0.302,23.4,0.345,0.05,,6.196639190768495e-07,1,16-46681435-T-C
+VPS35,L754V,754,α-solenoid (retromer cargo recognition),False,,PENDING,0.301,22.7,0.246,0.07,,6.196070947490777e-07,1,16-46660603-G-C
+VPS35,Q456R,456,α-solenoid (retromer cargo recognition),False,,PENDING,0.298,27.9,0.524,0.11,,2.4793470391e-06,4,16-46672266-T-C
+VPS35,F380L,380,α-solenoid (retromer cargo recognition),False,,PENDING,0.298,22.7,0.096,0.54,,3.0976631229e-06,5,16-46674336-A-G
+VPS35,A287G,287,α-solenoid (retromer cargo recognition),False,,PENDING,0.298,24.1,0.109,0.16,,1.239773419e-06,2,16-46676637-G-C
+VPS35,P755L,755,α-solenoid (retromer cargo recognition),False,,PENDING,0.295,23.4,0.271,0.12,,8.6746068234e-06,14,16-46660599-G-A
+VPS35,I706L,706,α-solenoid (retromer cargo recognition),False,,PENDING,0.293,27.1,0.899,0.01,Uncertain significance,6.1955872549e-06,10,16-46661813-T-G
+VPS35,T334I,334,α-solenoid (retromer cargo recognition),False,,PENDING,0.293,23.7,0.018,0.13,,1.8621973929e-06,3,16-46674574-G-A
+VPS35,L655V,655,α-solenoid (retromer cargo recognition),False,,PENDING,0.292,22.3,,,Uncertain significance,6.195510485281946e-07,1,16-46662347-G-C
+VPS35,I560M,560,α-solenoid (retromer cargo recognition),False,,PENDING,0.291,22.0,0.573,0.21,,6.195111313760086e-07,1,16-46663130-A-C
+VPS35,S392I,392,α-solenoid (retromer cargo recognition),False,,PENDING,0.291,24.1,0.521,0.08,,6.201911925408365e-07,1,16-46672458-C-A
+VPS35,G315R,315,α-solenoid (retromer cargo recognition),False,,PENDING,0.291,26.0,0.877,0.03,,5.5883890661e-06,9,16-46674632-C-T
+VPS35,V79I,79,α-solenoid (retromer cargo recognition),False,,PENDING,0.291,21.3,0.003,0.32,,6.198321494539278e-07,1,16-46681465-C-T
+VPS35,Q765H,765,α-solenoid (retromer cargo recognition),False,,PENDING,0.289,21.1,0.844,0.17,Uncertain significance,1.92072248905e-05,31,16-46660568-C-G
+VPS35,P479R,479,α-solenoid (retromer cargo recognition),False,,PENDING,0.289,22.7,0.011,0.51,,6.195809897682395e-07,1,16-46671793-G-C
+VPS35,N735S,735,α-solenoid (retromer cargo recognition),False,,PENDING,0.288,24.0,0.637,0.22,,6.219462439422435e-07,1,16-46661725-T-C
+VPS35,P580S,580,α-solenoid (retromer cargo recognition),False,,PENDING,0.288,22.8,0.114,0.38,,6.195157369387497e-07,1,16-46663072-G-A
+VPS35,R499C,499,α-solenoid (retromer cargo recognition),False,,PENDING,0.287,22.5,0.581,0.06,Conflicting classifications of pathogenicity,1.98261985866e-05,32,16-46671734-G-A
+VPS35,D314G,314,α-solenoid (retromer cargo recognition),False,,PENDING,0.286,23.8,0.096,0.11,,6.209066727598308e-07,1,16-46674634-T-C
+VPS35,D753G,753,α-solenoid (retromer cargo recognition),False,,PENDING,0.285,23.6,0.316,0.05,,1.2393032637e-06,2,16-46660605-T-C
+VPS35,L445M,445,α-solenoid (retromer cargo recognition),False,,PENDING,0.284,23.6,0.984,0.01,,6.196915671132164e-07,1,16-46672300-G-T
+VPS35,M607V,607,α-solenoid (retromer cargo recognition),False,,PENDING,0.283,21.5,0.006,0.39,not provided,6.194965475457405e-07,1,16-46662991-T-C
+VPS35,E792G,792,α-solenoid (retromer cargo recognition),False,,PENDING,0.281,25.0,0.058,0.0,,1.2391619795e-06,2,16-46660488-T-C
+VPS35,P755A,755,α-solenoid (retromer cargo recognition),False,,PENDING,0.281,20.9,0.003,0.58,,6.195978809752471e-07,1,16-46660600-G-C
+VPS35,T683A,683,α-solenoid (retromer cargo recognition),False,,PENDING,0.279,20.7,0.0,0.86,,1.8586992079e-06,3,16-46662263-T-C
+VPS35,D551G,551,α-solenoid (retromer cargo recognition),False,,PENDING,0.278,24.9,0.316,0.03,,6.197053920566163e-07,1,16-46663158-T-C
+VPS35,R204Q,204,α-solenoid (retromer cargo recognition),False,,PENDING,0.278,26.6,0.497,0.02,,6.195418364211298e-07,1,16-46679052-C-T
+VPS35,S642R,642,α-solenoid (retromer cargo recognition),False,,PENDING,0.277,24.2,0.689,0.01,,6.19491942268307e-07,1,16-46662384-A-C
+VPS35,V377M,377,α-solenoid (retromer cargo recognition),False,,PENDING,0.277,23.8,0.776,0.13,,6.195479777954005e-07,1,16-46674345-C-T
+VPS35,T82K,82,α-solenoid (retromer cargo recognition),False,,PENDING,0.277,22.9,0.234,0.29,,6.197729895493878e-07,1,16-46681455-G-T
+VPS35,E688A,688,α-solenoid (retromer cargo recognition),False,,PENDING,0.275,23.3,0.238,0.1,,1.239102097e-06,2,16-46662247-T-G
+VPS35,F494I,494,α-solenoid (retromer cargo recognition),False,,PENDING,0.275,22.5,0.239,0.37,Uncertain significance,1.2391174509e-06,2,16-46671749-A-T
+VPS35,T683M,683,α-solenoid (retromer cargo recognition),False,,PENDING,0.274,23.5,0.178,0.1,Uncertain significance,2.4784283789e-06,4,16-46662262-G-A
+VPS35,R284L,284,α-solenoid (retromer cargo recognition),False,,PENDING,0.274,23.1,0.272,0.09,,6.199343613498203e-07,1,16-46676646-C-A
+VPS35,M180T,180,α-solenoid (retromer cargo recognition),False,,PENDING,0.274,23.8,0.03,0.01,,1.2396612253e-06,2,16-46679124-A-G
+VPS35,S47A,47,α-solenoid (retromer cargo recognition),False,,PENDING,0.274,23.8,0.036,0.01,,6.197230581597695e-07,1,16-46682139-A-C
+VPS35,K702R,702,α-solenoid (retromer cargo recognition),False,,PENDING,0.273,24.1,0.499,0.3,,1.8586807827e-06,3,16-46661824-T-C
+VPS35,R312H,312,α-solenoid (retromer cargo recognition),False,,PENDING,0.273,24.4,0.133,0.02,Uncertain significance,6.2170419065e-06,10,16-46674640-C-T
+VPS35,V742F,742,α-solenoid (retromer cargo recognition),False,,PENDING,0.27,22.3,0.034,0.42,,6.196846548728283e-07,1,16-46660639-C-A
+VPS35,E689K,689,α-solenoid (retromer cargo recognition),False,,PENDING,0.269,26.1,0.54,0.33,,6.195172721415473e-07,1,16-46662245-C-T
+VPS35,P281A,281,α-solenoid (retromer cargo recognition),False,,PENDING,0.269,22.1,0.001,0.26,,6.197937326457755e-07,1,16-46676656-G-C
+VPS35,R126S,126,α-solenoid (retromer cargo recognition),False,,PENDING,0.269,22.2,0.543,0.25,,6.8158385216e-06,11,16-46680799-C-A
+VPS35,K552I,552,α-solenoid (retromer cargo recognition),False,,PENDING,0.265,25.2,0.604,0.15,,3.0984923975e-06,5,16-46663155-T-A
+VPS35,D712E,712,α-solenoid (retromer cargo recognition),False,,PENDING,0.262,16.1,0.125,0.45,,6.19560260909217e-07,1,16-46661793-G-C
+VPS35,K559N,559,α-solenoid (retromer cargo recognition),False,,PENDING,0.261,25.4,0.99,0.07,,1.8587199367e-06,3,16-46663133-C-A
+VPS35,A389P,389,α-solenoid (retromer cargo recognition),False,,PENDING,0.261,21.1,0.006,0.26,,6.204574757059875e-07,1,16-46672468-C-G
+VPS35,P479T,479,α-solenoid (retromer cargo recognition),False,,PENDING,0.26,22.0,0.005,0.58,Uncertain significance,9.2949818252e-06,15,16-46671794-G-T
+VPS35,Q741E,741,α-solenoid (retromer cargo recognition),False,,PENDING,0.258,22.6,0.012,0.15,,2.4792794222e-06,4,16-46660642-G-C
+VPS35,K14N,14,α-solenoid (retromer cargo recognition),False,,PENDING,0.258,23.8,0.771,0.0,,6.195832930604193e-07,1,16-46683568-C-A
+VPS35,R780W,780,α-solenoid (retromer cargo recognition),False,,PENDING,0.257,25.2,0.679,0.0,,6.1961630879e-06,10,16-46660525-G-A
+VPS35,H290Q,290,α-solenoid (retromer cargo recognition),False,,PENDING,0.257,16.7,0.012,0.57,,6.200219983805025e-07,1,16-46676627-G-C
+VPS35,T683R,683,α-solenoid (retromer cargo recognition),False,,PENDING,0.255,23.1,0.006,0.51,,6.195617963326898e-07,1,16-46662262-G-C
+VPS35,L625V,625,α-solenoid (retromer cargo recognition),False,,PENDING,0.255,21.0,,,,6.195533515977661e-07,1,16-46662437-G-C
+VPS35,L794F,794,α-solenoid (retromer cargo recognition),False,,PENDING,0.252,26.2,0.708,0.01,,6.196477921949164e-07,1,16-46660483-G-A
+VPS35,S453C,453,α-solenoid (retromer cargo recognition),False,,PENDING,0.251,27.3,0.705,0.0,,1.2394860595e-06,2,16-46672275-G-C
+VPS35,F425L,425,α-solenoid (retromer cargo recognition),False,,PENDING,0.251,17.0,0.001,1.0,,6.196355056101799e-07,1,16-46672358-A-C
+VPS35,E166K,166,α-solenoid (retromer cargo recognition),False,,PENDING,0.249,23.1,0.16,0.24,,1.11537017277e-05,18,16-46680681-C-T
+VPS35,F85L,85,α-solenoid (retromer cargo recognition),False,,PENDING,0.249,22.6,0.311,0.12,,6.196785107886029e-07,1,16-46681445-A-C
+VPS35,Y76H,76,α-solenoid (retromer cargo recognition),False,,PENDING,0.249,21.3,0.007,1.0,,1.2398364407e-06,2,16-46681474-A-G
+VPS35,E775D,775,α-solenoid (retromer cargo recognition),False,,PENDING,0.248,17.6,0.0,0.48,Uncertain significance,1.85877291247e-05,30,16-46660538-C-G
+VPS35,Q566H,566,α-solenoid (retromer cargo recognition),False,,PENDING,0.248,20.5,0.092,0.06,,1.239016122e-06,2,16-46663112-C-G
+VPS35,N381I,381,α-solenoid (retromer cargo recognition),False,,PENDING,0.247,23.3,0.387,0.07,,1.8586162973e-06,3,16-46674332-T-A
+VPS35,I568L,568,α-solenoid (retromer cargo recognition),False,,PENDING,0.246,23.8,0.823,0.17,,1.2390713903e-06,2,16-46663108-T-G
+VPS35,P8L,8,α-solenoid (retromer cargo recognition),False,,PENDING,0.246,25.3,0.024,0.0,,1.2396212709e-06,2,16-46683587-G-A
+VPS35,A603T,603,α-solenoid (retromer cargo recognition),False,,PENDING,0.245,22.7,0.991,0.15,,3.7170529717e-06,6,16-46663003-C-T
+VPS35,R400S,400,α-solenoid (retromer cargo recognition),False,,PENDING,0.245,22.8,0.543,0.49,,6.198920891851147e-07,1,16-46672433-T-G
+VPS35,L589V,589,α-solenoid (retromer cargo recognition),False,,PENDING,0.243,16.7,0.081,0.18,,1.2390974909e-06,2,16-46663045-G-C
+VPS35,S679P,679,α-solenoid (retromer cargo recognition),False,,PENDING,0.238,27.2,0.997,0.01,Uncertain significance,4.9562978437e-06,8,16-46662275-A-G
+VPS35,E426G,426,α-solenoid (retromer cargo recognition),False,,PENDING,0.238,23.3,0.022,0.31,,6.196646870445464e-07,1,16-46672356-T-C
+VPS35,V533L,533,α-solenoid (retromer cargo recognition),False,,PENDING,0.237,23.5,0.04,0.04,,6.195441394222132e-07,1,16-46668980-C-G
+VPS35,G51S,51,α-solenoid (retromer cargo recognition),False,,PENDING,0.236,21.7,0.026,1.0,Conflicting classifications of pathogenicity,0.0002299366341739,371,16-46682127-C-T
+VPS35,H422Y,422,α-solenoid (retromer cargo recognition),False,,PENDING,0.235,20.1,0.0,1.0,,1.2393831342e-06,2,16-46672369-G-A
+VPS35,V372I,372,α-solenoid (retromer cargo recognition),False,,PENDING,0.234,22.1,0.41,0.31,,6.195510485281946e-07,1,16-46674360-C-T
+VPS35,T375K,375,α-solenoid (retromer cargo recognition),False,,PENDING,0.233,22.5,0.16,0.48,,6.195733122513187e-07,1,16-46674350-G-T
+VPS35,K552R,552,α-solenoid (retromer cargo recognition),False,,PENDING,0.232,24.4,0.747,0.36,,1.8589595031e-06,3,16-46663155-T-C
+VPS35,V348I,348,α-solenoid (retromer cargo recognition),False,,PENDING,0.232,21.4,0.203,0.47,,1.2396827403e-06,2,16-46674432-C-T
+VPS35,A301T,301,α-solenoid (retromer cargo recognition),False,,PENDING,0.232,24.6,,,,6.228309910735863e-07,1,16-46676596-C-T
+VPS35,M57V,57,α-solenoid (retromer cargo recognition),False,,PENDING,0.232,17.3,0.003,1.0,Uncertain significance,3.7190390003e-06,6,16-46682109-T-C
+VPS35,T567S,567,α-solenoid (retromer cargo recognition),False,,PENDING,0.231,22.8,0.178,0.08,,6.195019204559534e-07,1,16-46663111-T-A
+VPS35,Q21R,21,α-solenoid (retromer cargo recognition),False,,PENDING,0.231,21.7,0.0,0.68,,4.3367874813e-06,7,16-46683548-T-C
+VPS35,P316S,316,α-solenoid (retromer cargo recognition),False,,PENDING,0.23,22.1,0.007,0.44,Uncertain significance,0.0001614174939313,260,16-46674629-G-A
+VPS35,V348L,348,α-solenoid (retromer cargo recognition),False,,PENDING,0.229,22.7,0.198,0.16,,1.2396812035e-06,2,16-46674432-C-A
+VPS35,K90R,90,α-solenoid (retromer cargo recognition),False,,PENDING,0.228,23.2,0.395,0.18,,6.196531677289588e-07,1,16-46681431-T-C
+VPS35,R751Q,751,α-solenoid (retromer cargo recognition),False,,PENDING,0.227,22.8,0.031,0.33,,2.4785635237e-06,4,16-46660611-C-T
+VPS35,E431V,431,α-solenoid (retromer cargo recognition),False,,PENDING,0.226,23.3,0.253,0.25,Uncertain significance,3.09838487393e-05,50,16-46672341-T-A
+VPS35,A287T,287,α-solenoid (retromer cargo recognition),False,,PENDING,0.224,23.9,0.175,0.02,,6.198728764704934e-07,1,16-46676638-C-T
+VPS35,R778H,778,α-solenoid (retromer cargo recognition),False,,PENDING,0.223,24.8,0.78,0.08,,7.4356813562e-06,12,16-46660530-C-T
+VPS35,I460L,460,α-solenoid (retromer cargo recognition),False,,PENDING,0.223,22.7,0.005,0.28,,6.201065839196441e-07,1,16-46671851-T-G
+VPS35,K659R,659,α-solenoid (retromer cargo recognition),False,,PENDING,0.219,24.4,0.207,0.05,,1.85863472127e-05,30,16-46662334-T-C
+VPS35,Q474H,474,α-solenoid (retromer cargo recognition),False,,PENDING,0.219,18.7,0.272,0.04,,2.4786188144e-06,4,16-46671807-T-G
+VPS35,V335M,335,α-solenoid (retromer cargo recognition),False,,PENDING,0.219,26.5,0.932,0.0,,2.4832103937e-06,4,16-46674572-C-T
+VPS35,G595D,595,α-solenoid (retromer cargo recognition),False,,PENDING,0.218,22.1,0.015,0.24,,6.195111313760086e-07,1,16-46663026-C-T
+VPS35,E426A,426,α-solenoid (retromer cargo recognition),False,,PENDING,0.215,22.6,0.062,0.53,Uncertain significance,1.48730400121e-05,24,16-46672356-T-G
+VPS35,I721T,721,α-solenoid (retromer cargo recognition),False,,PENDING,0.213,22.9,0.076,0.08,,1.2393278381e-06,2,16-46661767-A-G
+VPS35,V742I,742,α-solenoid (retromer cargo recognition),False,,PENDING,0.212,21.3,0.003,0.39,,5.5771618938e-06,9,16-46660639-C-T
+VPS35,F635L,635,α-solenoid (retromer cargo recognition),False,,PENDING,0.212,15.7,0.013,1.0,,4.3365832927e-06,7,16-46662405-A-C
+VPS35,E593D,593,α-solenoid (retromer cargo recognition),False,,PENDING,0.212,18.9,0.096,0.09,,6.8152388741e-06,11,16-46663031-T-A
+VPS35,M697V,697,α-solenoid (retromer cargo recognition),False,,PENDING,0.211,22.5,0.006,0.33,,1.2390406851e-06,2,16-46661840-T-C
+VPS35,A674S,674,α-solenoid (retromer cargo recognition),False,,PENDING,0.211,18.9,0.161,1.0,,1.8585863592e-06,3,16-46662290-C-A
+VPS35,I266V,266,α-solenoid (retromer cargo recognition),False,,PENDING,0.211,21.8,0.217,0.51,,3.7184535695e-06,6,16-46677323-T-C
+VPS35,K733N,733,α-solenoid (retromer cargo recognition),False,,PENDING,0.209,22.8,0.254,0.02,,6.212546112623521e-07,1,16-46661730-C-A
+VPS35,S759F,759,α-solenoid (retromer cargo recognition),False,,PENDING,0.208,24.8,0.082,0.04,,6.1956256404728e-07,1,16-46660587-G-A
+VPS35,K559R,559,α-solenoid (retromer cargo recognition),False,,PENDING,0.208,24.3,0.503,0.14,,1.2390314738e-06,2,16-46663134-T-C
+VPS35,F484L,484,α-solenoid (retromer cargo recognition),False,,PENDING,0.208,22.7,0.169,0.18,,6.195211101818295e-07,1,16-46671777-A-T
+VPS35,D470E,470,α-solenoid (retromer cargo recognition),False,,PENDING,0.206,22.3,0.976,0.31,,6.197391889597182e-07,1,16-46671819-A-T
+VPS35,S783T,783,α-solenoid (retromer cargo recognition),False,,PENDING,0.205,22.6,0.007,0.16,,3.0977514042e-06,5,16-46660516-A-T
+VPS35,G692R,692,α-solenoid (retromer cargo recognition),False,,PENDING,0.205,29.4,0.789,0.0,Uncertain significance,6.8158976475e-06,11,16-46661855-C-T
+VPS35,I560V,560,α-solenoid (retromer cargo recognition),False,,PENDING,0.205,23.8,0.669,0.12,,1.2390652491e-06,2,16-46663132-T-C
+VPS35,E170G,170,α-solenoid (retromer cargo recognition),False,,PENDING,0.205,23.3,0.003,0.06,,6.230211291385736e-07,1,16-46679154-T-C
+VPS35,K749R,749,α-solenoid (retromer cargo recognition),False,,PENDING,0.204,22.4,0.425,0.79,,6.195410687579069e-07,1,16-46660617-T-C
+VPS35,D504E,504,α-solenoid (retromer cargo recognition),False,,PENDING,0.204,18.3,0.998,0.08,,6.195180397457993e-07,1,16-46671717-G-T
+VPS35,M359V,359,α-solenoid (retromer cargo recognition),False,,PENDING,0.204,22.1,0.009,0.18,,2.4785297361e-06,4,16-46674399-T-C
+VPS35,S759Y,759,α-solenoid (retromer cargo recognition),False,,PENDING,0.203,24.3,0.11,0.03,,6.1956256404728e-07,1,16-46660587-G-T
+VPS35,L373I,373,α-solenoid (retromer cargo recognition),False,,PENDING,0.203,24.6,0.811,0.01,,6.195594932003346e-07,1,16-46674357-G-T
+VPS35,N756H,756,α-solenoid (retromer cargo recognition),False,,PENDING,0.202,25.2,0.532,0.01,,6.195441394222132e-07,1,16-46660597-T-G
+VPS35,D367N,367,α-solenoid (retromer cargo recognition),False,,PENDING,0.202,23.1,0.186,0.1,Uncertain significance,1.2391512309e-06,2,16-46674375-C-T
+VPS35,D321G,321,α-solenoid (retromer cargo recognition),False,,PENDING,0.2,26.6,0.292,0.01,,3.7243161845e-06,6,16-46674613-T-C
+VPS35,I631L,631,α-solenoid (retromer cargo recognition),False,,PENDING,0.197,23.0,0.065,0.14,,6.195011528916455e-07,1,16-46662419-T-G
+VPS35,A603S,603,α-solenoid (retromer cargo recognition),False,,PENDING,0.197,22.1,0.997,0.14,,6.195088286203166e-07,1,16-46663003-C-A
+VPS35,Q558R,558,α-solenoid (retromer cargo recognition),False,,PENDING,0.197,22.4,0.024,0.32,,1.2391205218e-06,2,16-46663137-T-C
+VPS35,I322M,322,α-solenoid (retromer cargo recognition),False,,PENDING,0.192,18.3,0.438,0.1,,4.3409237485e-06,7,16-46674609-A-C
+VPS35,N151S,151,α-solenoid (retromer cargo recognition),False,,PENDING,0.192,22.6,0.168,0.08,,6.196186123517253e-07,1,16-46680725-T-C
+VPS35,M57I,57,α-solenoid (retromer cargo recognition),False,,PENDING,0.191,20.2,0.018,0.51,,6.198198555571808e-07,1,16-46682107-C-G
+VPS35,M57I,57,α-solenoid (retromer cargo recognition),False,,PENDING,0.191,21.0,0.018,0.51,Conflicting classifications of pathogenicity,7.2524227431e-05,117,16-46682107-C-T
+VPS35,N598K,598,α-solenoid (retromer cargo recognition),False,,PENDING,0.19,23.1,0.845,0.11,,6.19493477353177e-07,1,16-46663016-A-C
+VPS35,E374K,374,α-solenoid (retromer cargo recognition),False,,PENDING,0.187,21.8,0.026,0.68,Uncertain significance,2.2925348868e-05,37,16-46674354-C-T
+VPS35,I298V,298,α-solenoid (retromer cargo recognition),False,,PENDING,0.186,22.4,0.217,0.11,,3.726703445e-06,6,16-46676605-T-C
+VPS35,R211G,211,α-solenoid (retromer cargo recognition),False,,PENDING,0.186,23.8,0.511,0.02,,6.196255231188479e-07,1,16-46679032-G-C
+VPS35,E764Q,764,α-solenoid (retromer cargo recognition),False,,PENDING,0.185,23.5,0.144,0.02,,6.195356951686129e-07,1,16-46660573-C-G
+VPS35,I298L,298,α-solenoid (retromer cargo recognition),False,,PENDING,0.184,23.0,0.318,0.08,,3.7264303281e-06,6,16-46676605-T-G
+VPS35,I721V,721,α-solenoid (retromer cargo recognition),False,,PENDING,0.182,18.6,0.001,1.0,,6.196508639172344e-07,1,16-46661768-T-C
+VPS35,Y507F,507,α-solenoid (retromer cargo recognition),False,,PENDING,0.182,20.5,0.094,1.0,not provided,1.2391343407e-06,2,16-46671709-T-A
+VPS35,H771D,771,α-solenoid (retromer cargo recognition),False,,PENDING,0.181,22.4,0.0,0.46,,3.7172878667e-06,6,16-46660552-G-C
+VPS35,R695K,695,α-solenoid (retromer cargo recognition),False,,PENDING,0.181,22.8,0.06,0.19,,1.8586047825e-06,3,16-46661845-C-T
+VPS35,I572M,572,α-solenoid (retromer cargo recognition),False,,PENDING,0.18,19.4,0.03,0.18,Uncertain significance,3.0978550451e-06,5,16-46663094-G-C
+VPS35,N384S,384,α-solenoid (retromer cargo recognition),False,,PENDING,0.18,22.2,0.253,0.36,Uncertain significance,1.67288525618e-05,27,16-46674323-T-C
+VPS35,E787G,787,α-solenoid (retromer cargo recognition),False,,PENDING,0.178,23.6,0.0,0.07,,6.195694735642097e-07,1,16-46660503-T-C
+VPS35,P713L,713,α-solenoid (retromer cargo recognition),False,,PENDING,0.178,24.3,0.047,0.05,,1.2392710112e-06,2,16-46661791-G-A
+VPS35,M436V,436,α-solenoid (retromer cargo recognition),False,,PENDING,0.178,20.2,0.029,0.77,,1.8590124925e-06,3,16-46672327-T-C
+VPS35,E170V,170,α-solenoid (retromer cargo recognition),False,,PENDING,0.178,26.3,0.024,0.04,,6.230211291385736e-07,1,16-46679154-T-A
+VPS35,T375A,375,α-solenoid (retromer cargo recognition),False,,PENDING,0.177,20.9,0.01,0.61,,1.8585794505e-06,3,16-46674351-T-C
+VPS35,R237C,237,α-solenoid (retromer cargo recognition),False,,PENDING,0.177,23.9,0.003,0.07,,8.054492982e-06,13,16-46678954-G-A
+VPS35,A69T,69,α-solenoid (retromer cargo recognition),False,,PENDING,0.177,23.2,0.22,0.11,,3.1013291056e-06,5,16-46681495-C-T
+VPS35,E752K,752,α-solenoid (retromer cargo recognition),False,,PENDING,0.175,23.1,0.117,0.15,,6.195909708247003e-07,1,16-46660609-C-T
+VPS35,L445V,445,α-solenoid (retromer cargo recognition),False,,PENDING,0.174,17.3,0.203,0.08,,6.196915671132164e-07,1,16-46672300-G-C
+VPS35,Q741H,741,α-solenoid (retromer cargo recognition),False,,PENDING,0.173,23.5,0.638,0.04,,6.197061601271141e-07,1,16-46660640-C-G
+VPS35,R237H,237,α-solenoid (retromer cargo recognition),False,,PENDING,0.173,23.3,0.436,0.17,,3.7176886386e-06,6,16-46678953-C-T
+VPS35,A22G,22,α-solenoid (retromer cargo recognition),False,,PENDING,0.171,25.1,0.186,0.0,,6.195740799944486e-07,1,16-46683545-G-C
+VPS35,D486N,486,α-solenoid (retromer cargo recognition),False,,PENDING,0.17,25.0,0.185,0.0,,6.195349275206088e-07,1,16-46671773-C-T
+VPS35,D326N,326,α-solenoid (retromer cargo recognition),False,,PENDING,0.169,28.8,0.932,0.0,,6.206569529715814e-07,1,16-46674599-C-T
+VPS35,N234D,234,α-solenoid (retromer cargo recognition),False,,PENDING,0.169,20.6,0.0,1.0,,6.195157369387497e-07,1,16-46678963-T-C
+VPS35,R89K,89,α-solenoid (retromer cargo recognition),False,,PENDING,0.169,22.3,0.026,0.39,,2.4787416915e-06,4,16-46681434-C-T
+VPS35,E782K,782,α-solenoid (retromer cargo recognition),False,,PENDING,0.168,22.9,0.003,0.22,,1.2391619795e-06,2,16-46660519-C-T
+VPS35,S671N,671,α-solenoid (retromer cargo recognition),False,,PENDING,0.168,22.1,0.246,0.3,,6.195172721415473e-07,1,16-46662298-C-T
+VPS35,I460V,460,α-solenoid (retromer cargo recognition),False,,PENDING,0.167,18.1,0.005,1.0,Uncertain significance,2.54262304435e-05,41,16-46671851-T-C
+VPS35,E545V,545,α-solenoid (retromer cargo recognition),False,,PENDING,0.166,23.4,0.02,0.27,,6.195095962036452e-07,1,16-46668943-T-A
+VPS35,N443S,443,α-solenoid (retromer cargo recognition),False,,PENDING,0.166,19.0,0.328,0.51,,1.05348219243e-05,17,16-46672305-T-C
+VPS35,N708D,708,α-solenoid (retromer cargo recognition),False,,PENDING,0.165,21.6,0.015,0.81,,6.195226454112577e-07,1,16-46661807-T-C
+VPS35,I706V,706,α-solenoid (retromer cargo recognition),False,,PENDING,0.165,21.7,0.203,0.47,,6.195134341488195e-07,1,16-46661813-T-C
+VPS35,H387Q,387,α-solenoid (retromer cargo recognition),False,,PENDING,0.165,17.7,0.124,0.57,Uncertain significance,6.204721048151117e-07,1,16-46672472-A-C
+VPS35,A577T,577,α-solenoid (retromer cargo recognition),False,,PENDING,0.164,24.2,0.563,0.06,,6.195518162161492e-07,1,16-46663081-C-T
+VPS35,E545D,545,α-solenoid (retromer cargo recognition),False,,PENDING,0.164,14.5,0.0,0.63,,3.0979049488e-06,5,16-46668942-C-G
+VPS35,K120Q,120,α-solenoid (retromer cargo recognition),False,,PENDING,0.164,23.8,0.204,0.04,,6.19565634924667e-07,1,16-46680819-T-G
+VPS35,S760G,760,α-solenoid (retromer cargo recognition),False,,PENDING,0.163,22.6,0.076,0.1,,6.195226454112577e-07,1,16-46660585-T-C
+VPS35,E545D,545,α-solenoid (retromer cargo recognition),False,,PENDING,0.163,15.3,0.0,0.63,,6.195356951686129e-07,1,16-46668942-C-A
+VPS35,I218L,218,α-solenoid (retromer cargo recognition),False,,PENDING,0.163,22.4,0.035,0.49,,6.195165045391975e-07,1,16-46679011-T-G
+VPS35,A737P,737,α-solenoid (retromer cargo recognition),False,,PENDING,0.162,24.3,,,,6.226874943179766e-07,1,16-46661720-C-G
+VPS35,Q538H,538,α-solenoid (retromer cargo recognition),False,,PENDING,0.162,22.8,0.014,0.04,,6.195341598745072e-07,1,16-46668963-C-A
+VPS35,E545G,545,α-solenoid (retromer cargo recognition),False,,PENDING,0.161,23.4,0.0,0.37,,6.195095962036452e-07,1,16-46668943-T-C
+VPS35,I327V,327,α-solenoid (retromer cargo recognition),False,,PENDING,0.161,16.3,0.136,0.81,,1.2402670046e-06,2,16-46674596-T-C
+VPS35,H771Y,771,α-solenoid (retromer cargo recognition),False,,PENDING,0.157,23.6,0.021,0.03,,6.195479777954005e-07,1,16-46660552-G-A
+VPS35,P713R,713,α-solenoid (retromer cargo recognition),False,,PENDING,0.156,23.1,0.152,0.08,,6.195902030397095e-07,1,16-46661791-G-C
+VPS35,M638I,638,α-solenoid (retromer cargo recognition),False,,PENDING,0.153,19.6,0.01,0.64,,6.194957799947467e-07,1,16-46662396-C-T
+VPS35,F421Y,421,α-solenoid (retromer cargo recognition),False,,PENDING,0.153,20.9,0.039,1.0,Uncertain significance,1.8590700931e-06,3,16-46672371-A-T
+VPS35,S177N,177,α-solenoid (retromer cargo recognition),False,,PENDING,0.151,16.8,0.001,0.35,,6.202796716983753e-07,1,16-46679133-C-T
+VPS35,A92S,92,α-solenoid (retromer cargo recognition),False,,PENDING,0.151,22.1,0.017,0.23,,1.8592014357e-06,3,16-46681426-C-A
+VPS35,I20M,20,α-solenoid (retromer cargo recognition),False,,PENDING,0.15,15.2,0.012,0.02,,6.195426040862552e-07,1,16-46683550-T-C
+VPS35,N522D,522,α-solenoid (retromer cargo recognition),False,,PENDING,0.148,22.6,0.003,0.49,,4.3365618003e-06,7,16-46669013-T-C
+VPS35,P784S,784,α-solenoid (retromer cargo recognition),False,,PENDING,0.147,21.6,0.001,0.62,,6.196117017387543e-07,1,16-46660513-G-A
+VPS35,H75Q,75,α-solenoid (retromer cargo recognition),False,,PENDING,0.147,20.3,,,,6.198974689586342e-07,1,16-46681475-G-C
+VPS35,E734A,734,α-solenoid (retromer cargo recognition),False,,PENDING,0.146,24.8,0.05,0.04,,6.214862719897381e-07,1,16-46661728-T-G
+VPS35,I355V,355,α-solenoid (retromer cargo recognition),False,,PENDING,0.146,19.2,0.017,0.88,Uncertain significance,1.8590816136e-06,3,16-46674411-T-C
+VPS35,A519T,519,α-solenoid (retromer cargo recognition),False,,PENDING,0.145,22.6,0.005,0.43,,6.195333922303078e-07,1,16-46669022-C-T
+VPS35,M461I,461,α-solenoid (retromer cargo recognition),False,,PENDING,0.144,23.7,0.007,0.01,,1.2402439311e-06,2,16-46671846-C-T
+VPS35,K701R,701,α-solenoid (retromer cargo recognition),False,,PENDING,0.143,23.1,0.091,0.13,,1.2390268682e-06,2,16-46661827-T-C
+VPS35,V250I,250,α-solenoid (retromer cargo recognition),False,,PENDING,0.142,21.5,0.04,0.19,,1.2391619795e-06,2,16-46677371-C-T
+VPS35,A22T,22,α-solenoid (retromer cargo recognition),False,,PENDING,0.142,22.4,0.031,0.35,Uncertain significance,4.9566049238e-06,8,16-46683546-C-T
+VPS35,I568V,568,α-solenoid (retromer cargo recognition),False,,PENDING,0.14,20.6,0.117,0.25,,2.4781427806e-06,4,16-46663108-T-C
+VPS35,A737T,737,α-solenoid (retromer cargo recognition),False,,PENDING,0.139,23.5,0.0,0.31,,6.226874943179766e-07,1,16-46661720-C-T
+VPS35,N511S,511,α-solenoid (retromer cargo recognition),False,,PENDING,0.139,20.3,0.009,0.57,,1.8587590924e-06,3,16-46669045-T-C
+VPS35,E207Q,207,α-solenoid (retromer cargo recognition),False,,PENDING,0.139,23.6,0.065,0.03,,1.2390806021e-06,2,16-46679044-C-G
+VPS35,E787K,787,α-solenoid (retromer cargo recognition),False,,PENDING,0.136,23.0,0.003,0.17,not provided,1.2392832976e-06,2,16-46660504-C-T
+VPS35,P123R,123,α-solenoid (retromer cargo recognition),False,,PENDING,0.134,22.1,0.073,0.32,,6.196017200143747e-07,1,16-46680809-G-C
+VPS35,M638L,638,α-solenoid (retromer cargo recognition),False,,PENDING,0.132,22.6,0.003,0.34,Uncertain significance,2.47821647716e-05,40,16-46662398-T-A
+VPS35,E170K,170,α-solenoid (retromer cargo recognition),False,,PENDING,0.132,24.4,0.007,0.34,,6.234981488339962e-07,1,16-46679155-C-T
+VPS35,A188S,188,α-solenoid (retromer cargo recognition),False,,PENDING,0.131,22.3,0.136,0.27,,6.196209159236379e-07,1,16-46679101-C-A
+VPS35,P123L,123,α-solenoid (retromer cargo recognition),False,,PENDING,0.131,22.5,0.001,0.25,,1.2392940485e-06,2,16-46680809-G-A
+VPS35,V602I,602,α-solenoid (retromer cargo recognition),False,,PENDING,0.13,19.6,0.118,0.29,Uncertain significance,6.194965475457405e-07,1,16-46663006-C-T
+VPS35,E431K,431,α-solenoid (retromer cargo recognition),False,,PENDING,0.129,21.4,0.265,0.82,,4.9574588066e-06,8,16-46672342-C-T
+VPS35,A86T,86,α-solenoid (retromer cargo recognition),False,,PENDING,0.129,22.1,0.215,0.6,,6.196954073133974e-07,1,16-46681444-C-T
+VPS35,I632V,632,α-solenoid (retromer cargo recognition),False,,PENDING,0.128,21.4,0.005,0.33,,3.7172372006e-06,6,16-46662416-T-C
+VPS35,V394I,394,α-solenoid (retromer cargo recognition),False,,PENDING,0.128,22.6,0.21,0.11,Uncertain significance,3.7207963992e-06,6,16-46672453-C-T
+VPS35,A393S,393,α-solenoid (retromer cargo recognition),False,,PENDING,0.127,22.6,0.046,0.42,,6.201458086825374e-07,1,16-46672456-C-A
+VPS35,E785D,785,α-solenoid (retromer cargo recognition),False,,PENDING,0.126,18.7,0.001,0.39,Uncertain significance,8.6739081408e-06,14,16-46660508-T-G
+VPS35,N252S,252,α-solenoid (retromer cargo recognition),False,,PENDING,0.126,18.2,0.003,1.0,Uncertain significance,6.195802220079852e-07,1,16-46677364-T-C
+VPS35,E787D,787,α-solenoid (retromer cargo recognition),False,,PENDING,0.125,15.0,0.0,0.74,,1.2392356889e-06,2,16-46660502-C-G
+VPS35,R781W,781,α-solenoid (retromer cargo recognition),False,,PENDING,0.125,24.3,0.28,0.01,Uncertain significance,9.2950970222e-06,15,16-46660522-G-A
+VPS35,N411S,411,α-solenoid (retromer cargo recognition),False,,PENDING,0.125,19.6,0.246,0.93,,3.0983119157e-06,5,16-46672401-T-C
+VPS35,N292S,292,α-solenoid (retromer cargo recognition),False,,PENDING,0.124,20.8,0.001,0.66,,1.8601490351e-06,3,16-46676622-T-C
+VPS35,N546H,546,α-solenoid (retromer cargo recognition),False,,PENDING,0.123,23.6,0.454,0.38,,3.7174490864e-06,6,16-46668941-T-G
+VPS35,R284Q,284,α-solenoid (retromer cargo recognition),False,,PENDING,0.123,23.2,0.131,0.2,Uncertain significance,3.0998985713e-06,5,16-46676646-C-T
+VPS35,N37T,37,α-solenoid (retromer cargo recognition),False,,PENDING,0.123,23.3,0.003,0.04,,6.202665905806315e-07,1,16-46682168-T-G
+VPS35,K127R,127,α-solenoid (retromer cargo recognition),False,,PENDING,0.122,22.6,0.005,0.4,Uncertain significance,3.7175089715e-06,6,16-46680797-T-C
+VPS35,A320E,320,α-solenoid (retromer cargo recognition),False,,PENDING,0.121,16.4,0.031,1.0,,6.206469375418161e-07,1,16-46674616-G-T
+VPS35,N686S,686,α-solenoid (retromer cargo recognition),False,,PENDING,0.12,21.0,0.0,0.41,,6.195372304703279e-07,1,16-46662253-T-C
+VPS35,R211Q,211,α-solenoid (retromer cargo recognition),False,,PENDING,0.12,22.4,0.147,0.56,,6.195287864050603e-07,1,16-46679031-C-T
+VPS35,I740V,740,α-solenoid (retromer cargo recognition),False,,PENDING,0.119,17.1,,,,6.198021839349754e-07,1,16-46660645-T-C
+VPS35,I628V,628,α-solenoid (retromer cargo recognition),False,,PENDING,0.119,22.1,0.095,0.35,,6.19491942268307e-07,1,16-46662428-T-C
+VPS35,G595S,595,α-solenoid (retromer cargo recognition),False,,PENDING,0.117,22.9,0.027,0.19,,6.195003853292397e-07,1,16-46663027-C-T
+VPS35,D502E,502,α-solenoid (retromer cargo recognition),False,,PENDING,0.117,17.9,0.003,0.2,,6.195188073519536e-07,1,16-46671723-G-T
+VPS35,A22S,22,α-solenoid (retromer cargo recognition),False,,PENDING,0.117,22.4,0.031,0.06,,3.0981045796e-06,5,16-46683546-C-A
+VPS35,T3I,3,α-solenoid (retromer cargo recognition),False,,PENDING,0.117,24.0,0.007,0.03,Uncertain significance,1.8618044608e-06,3,16-46683602-G-A
+VPS35,I160M,160,α-solenoid (retromer cargo recognition),False,,PENDING,0.116,17.9,0.029,0.21,,4.3372657876e-06,7,16-46680697-G-C
+VPS35,R542Q,542,α-solenoid (retromer cargo recognition),False,,PENDING,0.115,22.4,0.022,0.22,,1.8586876921e-06,3,16-46668952-C-T
+VPS35,K555N,555,α-solenoid (retromer cargo recognition),False,,PENDING,0.114,23.7,,,,6.196347377148118e-07,1,16-46663145-C-A
+VPS35,R499H,499,α-solenoid (retromer cargo recognition),False,,PENDING,0.114,10.2,0.0,0.66,Uncertain significance,2.35418605256e-05,38,16-46671733-C-T
+VPS35,L490V,490,α-solenoid (retromer cargo recognition),False,,PENDING,0.114,21.2,0.038,0.14,,6.195395334371682e-07,1,16-46671761-G-C
+VPS35,T3A,3,α-solenoid (retromer cargo recognition),False,,PENDING,0.113,22.2,0.007,0.3,,1.30351066457e-05,21,16-46683603-T-C
+VPS35,E313Q,313,α-solenoid (retromer cargo recognition),False,,PENDING,0.112,22.7,0.02,0.06,,6.212445765348469e-07,1,16-46674638-C-G
+VPS35,S62N,62,α-solenoid (retromer cargo recognition),False,,PENDING,0.111,21.3,0.152,0.48,,1.8607143654e-06,3,16-46682093-C-T
+VPS35,N708S,708,α-solenoid (retromer cargo recognition),False,,PENDING,0.11,21.1,0.003,0.57,Uncertain significance,9.9130010247e-06,16,16-46661806-T-C
+VPS35,M461L,461,α-solenoid (retromer cargo recognition),False,,PENDING,0.109,18.6,0.0,1.0,,6.200942791341996e-07,1,16-46671848-T-G
+VPS35,P123H,123,α-solenoid (retromer cargo recognition),False,,PENDING,0.109,22.8,0.421,0.07,,1.85880516e-06,3,16-46680809-G-T
+VPS35,N411D,411,α-solenoid (retromer cargo recognition),False,,PENDING,0.108,22.8,0.057,0.31,,2.4788676532e-06,4,16-46672402-T-C
+VPS35,N410D,410,α-solenoid (retromer cargo recognition),False,,PENDING,0.108,22.3,0.02,0.55,,6.196808148059098e-07,1,16-46672405-T-C
+VPS35,K382R,382,α-solenoid (retromer cargo recognition),False,,PENDING,0.106,22.8,0.031,0.4,Benign,0.0008772603703823,1416,16-46674329-T-C
+VPS35,N381S,381,α-solenoid (retromer cargo recognition),False,,PENDING,0.106,22.0,0.007,0.39,Uncertain significance,7.43500872993e-05,120,16-46674332-T-C
+VPS35,D169H,169,α-solenoid (retromer cargo recognition),False,,PENDING,0.106,23.9,0.142,0.06,Uncertain significance,1.2394353628e-06,2,16-46680672-C-G
+VPS35,M180V,180,α-solenoid (retromer cargo recognition),False,,PENDING,0.105,21.4,0.0,0.16,,6.198936262537349e-07,1,16-46679125-T-C
+VPS35,V25L,25,α-solenoid (retromer cargo recognition),False,,PENDING,0.105,21.5,0.029,0.34,,6.1959327419109e-07,1,16-46683537-C-G
+VPS35,R780Q,780,α-solenoid (retromer cargo recognition),False,,PENDING,0.102,23.0,0.003,0.07,Uncertain significance,1.61103833899e-05,26,16-46660524-C-T
+VPS35,K685R,685,α-solenoid (retromer cargo recognition),False,,PENDING,0.102,18.9,0.0,0.31,Uncertain significance,1.8585379996e-06,3,16-46662256-T-C
+VPS35,E501Q,501,α-solenoid (retromer cargo recognition),False,,PENDING,0.1,22.3,0.018,0.08,,6.195211101818295e-07,1,16-46671728-C-G
+VPS35,P167S,167,α-solenoid (retromer cargo recognition),False,,PENDING,0.1,20.8,0.0,0.85,,6.197276668740688e-07,1,16-46680678-G-A
+VPS35,N410K,410,α-solenoid (retromer cargo recognition),False,,PENDING,0.098,16.1,0.02,0.92,,6.196992475611736e-07,1,16-46672403-G-T
+VPS35,S786T,786,α-solenoid (retromer cargo recognition),False,,PENDING,0.097,21.3,0.001,0.29,,4.3372496632e-06,7,16-46660507-A-T
+VPS35,N686T,686,α-solenoid (retromer cargo recognition),False,,PENDING,0.095,22.5,0.072,0.16,,1.2390744609e-06,2,16-46662253-T-G
+VPS35,K768R,768,α-solenoid (retromer cargo recognition),False,,PENDING,0.092,22.5,0.0,0.42,,6.195218777955924e-07,1,16-46660560-T-C
+VPS35,S177R,177,α-solenoid (retromer cargo recognition),False,,PENDING,0.088,18.8,0.0,0.41,,6.202742852889548e-07,1,16-46679134-T-G
+VPS35,D502N,502,α-solenoid (retromer cargo recognition),False,,PENDING,0.087,22.3,0.006,0.36,,6.195364628185191e-07,1,16-46671725-C-T
+VPS35,L796V,796,α-solenoid (retromer cargo recognition),False,,PENDING,0.086,23.2,0.007,0.04,,1.2393232303e-06,2,16-46660477-G-C
+VPS35,Y447F,447,α-solenoid (retromer cargo recognition),False,,PENDING,0.085,22.9,0.275,0.15,,6.1964932805e-06,10,16-46672293-T-A
+VPS35,L779S,779,α-solenoid (retromer cargo recognition),False,,PENDING,0.084,20.8,0.003,0.85,,6.195495131579926e-07,1,16-46660527-A-G
+VPS35,V476E,476,α-solenoid (retromer cargo recognition),False,,PENDING,0.084,15.7,0.001,1.0,,6.196001843930149e-07,1,16-46671802-A-T
+VPS35,S442G,442,α-solenoid (retromer cargo recognition),False,,PENDING,0.084,22.7,0.124,0.18,,2.4785420224e-06,4,16-46672309-T-C
+VPS35,A737V,737,α-solenoid (retromer cargo recognition),False,,PENDING,0.083,25.1,0.013,0.12,Uncertain significance,5.73468123275e-05,92,16-46661719-G-A
+VPS35,T244A,244,α-solenoid (retromer cargo recognition),False,,PENDING,0.083,20.8,0.0,0.12,,6.196477921949164e-07,1,16-46677389-T-C
+VPS35,D169E,169,α-solenoid (retromer cargo recognition),False,,PENDING,0.083,9.44,0.0,0.96,,1.2482804936e-06,2,16-46679156-A-C
+VPS35,I728V,728,α-solenoid (retromer cargo recognition),False,,PENDING,0.081,16.6,0.003,1.0,,1.2409673091e-06,2,16-46661747-T-C
+VPS35,I790L,790,α-solenoid (retromer cargo recognition),False,,PENDING,0.08,22.1,0.0,0.4,,6.195587254933546e-07,1,16-46660495-T-G
+VPS35,S547A,547,α-solenoid (retromer cargo recognition),False,,PENDING,0.08,19.3,0.0,0.42,,1.8586715702e-06,3,16-46668938-A-C
+VPS35,R781Q,781,α-solenoid (retromer cargo recognition),False,,PENDING,0.079,22.3,0.0,0.42,Uncertain significance,3.7176932456e-06,6,16-46660521-C-T
+VPS35,L613V,613,α-solenoid (retromer cargo recognition),False,,PENDING,0.079,16.7,,,,6.196431846685405e-07,1,16-46662473-G-C
+VPS35,M180L,180,α-solenoid (retromer cargo recognition),False,,PENDING,0.079,23.4,0.001,0.03,,6.198936262537349e-07,1,16-46679125-T-A
+VPS35,S392N,392,α-solenoid (retromer cargo recognition),False,,PENDING,0.077,21.8,0.022,0.3,,1.240382385e-06,2,16-46672458-C-T
+VPS35,L779V,779,α-solenoid (retromer cargo recognition),False,,PENDING,0.075,16.7,0.02,0.3,,6.195495131579926e-07,1,16-46660528-A-C
+VPS35,D736N,736,α-solenoid (retromer cargo recognition),False,,PENDING,0.074,23.3,0.011,0.16,,1.8661753234e-06,3,16-46661723-C-T
+VPS35,S489G,489,α-solenoid (retromer cargo recognition),False,,PENDING,0.074,19.5,0.0,1.0,,7.4342625335e-06,12,16-46671764-T-C
+VPS35,N234K,234,α-solenoid (retromer cargo recognition),False,,PENDING,0.074,22.7,0.068,0.01,,6.195134341488195e-07,1,16-46678961-A-C
+VPS35,P167Q,167,α-solenoid (retromer cargo recognition),False,,PENDING,0.072,21.1,0.0,0.69,,6.197007836736111e-07,1,16-46680677-G-T
+VPS35,N410S,410,α-solenoid (retromer cargo recognition),False,,PENDING,0.071,18.6,0.029,0.63,,1.2393585575e-06,2,16-46672404-T-C
+VPS35,V476A,476,α-solenoid (retromer cargo recognition),False,,PENDING,0.07,15.3,0.0,0.89,Uncertain significance,9.2327177775e-05,149,16-46671802-A-G
+VPS35,S569N,569,α-solenoid (retromer cargo recognition),False,,PENDING,0.069,22.4,0.003,0.11,,5.5759870736e-06,9,16-46663104-C-T
+VPS35,S453T,453,α-solenoid (retromer cargo recognition),False,,PENDING,0.069,18.7,,,,6.197507114738168e-07,1,16-46672276-A-T
+VPS35,I388V,388,α-solenoid (retromer cargo recognition),False,,PENDING,0.069,19.1,0.054,0.78,,6.204597855194613e-07,1,16-46672471-T-C
+VPS35,T168S,168,α-solenoid (retromer cargo recognition),False,,PENDING,0.068,14.4,0.0,0.84,,6.196547036129588e-07,1,16-46680675-T-A
+VPS35,P713T,713,α-solenoid (retromer cargo recognition),False,,PENDING,0.067,20.1,0.003,0.7,,6.196170766466323e-07,1,16-46661792-G-T
+VPS35,V452L,452,α-solenoid (retromer cargo recognition),False,,PENDING,0.066,20.8,0.001,0.26,,1.2394261456e-06,2,16-46672279-C-G
+VPS35,A320V,320,α-solenoid (retromer cargo recognition),False,,PENDING,0.065,21.7,0.031,0.18,Conflicting classifications of pathogenicity,9.06207521522e-05,146,16-46674616-G-A
+VPS35,V549A,549,α-solenoid (retromer cargo recognition),False,,PENDING,0.057,22.0,0.011,0.55,,1.2391389471e-06,2,16-46668931-A-G
+VPS35,I241V,241,α-solenoid (retromer cargo recognition),False,,PENDING,0.057,16.6,0.011,0.79,Uncertain significance,5.5780606198e-06,9,16-46677398-T-C
+VPS35,S642N,642,α-solenoid (retromer cargo recognition),False,,PENDING,0.056,22.2,,,,6.195449070930457e-07,1,16-46662385-C-T
+VPS35,R637K,637,α-solenoid (retromer cargo recognition),False,,PENDING,0.054,19.8,0.0,0.73,,1.2390007706e-06,2,16-46662400-C-T
+VPS35,V476L,476,α-solenoid (retromer cargo recognition),False,,PENDING,0.054,12.7,0.0,0.34,,1.2393232303e-06,2,16-46671803-C-A
+VPS35,N37S,37,α-solenoid (retromer cargo recognition),False,,PENDING,0.054,20.6,0.003,0.24,Uncertain significance,6.51328399779e-05,105,16-46682168-T-C
+VPS35,D446E,446,α-solenoid (retromer cargo recognition),False,,PENDING,0.053,18.1,0.022,0.83,,6.196577754038e-07,1,16-46672295-A-C
+VPS35,S435N,435,α-solenoid (retromer cargo recognition),False,,PENDING,0.049,19.7,0.001,0.36,Uncertain significance,1.17741689605e-05,19,16-46672329-C-T
+VPS35,K548E,548,α-solenoid (retromer cargo recognition),False,,PENDING,0.045,18.3,0.0,1.0,Uncertain significance,9.9130870096e-06,16,16-46668935-T-C
+VPS35,E450Q,450,α-solenoid (retromer cargo recognition),False,,PENDING,0.045,20.5,0.007,0.6,,6.196846548728283e-07,1,16-46672285-C-G
+VPS35,H771R,771,α-solenoid (retromer cargo recognition),False,,PENDING,0.04,17.9,0.001,0.86,,6.195295540378459e-07,1,16-46660551-T-C
+VPS35,H422R,422,α-solenoid (retromer cargo recognition),False,,PENDING,0.035,17.9,0.0,0.66,,1.2393401257e-06,2,16-46672368-T-C
+VPS35,V549L,549,α-solenoid (retromer cargo recognition),False,,PENDING,0.029,14.5,,,,6.195441394222132e-07,1,16-46668932-C-G
